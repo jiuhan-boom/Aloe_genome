@@ -1,0 +1,55 @@
+Sender: LSF System <lsfadmin@nxt004>
+Subject: Job 78403: <rnaseq> in cluster <xmuhpc> Done
+
+Job <rnaseq> was submitted from host <login02> by user <ycui> in cluster <xmuhpc> at Sat May 10 15:41:42 2025
+Job was executed on host(s) <10*nxt004>, in queue <normal_1day>, as user <ycui> in cluster <xmuhpc> at Sat May 10 15:41:42 2025
+</data/gpfs03/ycui> was used as the home directory.
+</data/gpfs03/ycui/wubin/Aloe/annotation_25.5.10/NR> was used as the working directory.
+Started at Sat May 10 15:41:42 2025
+Terminated at Sat May 10 18:34:11 2025
+Results reported at Sat May 10 18:34:11 2025
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#BSUB -n 10
+#BSUB -J rnaseq
+#BSUB -o %J.out
+#BSUB -e %J.err
+#BSUB -q normal_1day
+cd /data/gpfs03/ycui/wubin/Aloe/annotation_25.5.10/NR
+diamond \
+    blastp \
+    -d /data/gpfs03/ycui/wubin/database/protein_annotation/NR/nr \
+    -q /data/gpfs03/ycui/wubin/Aloe/annotation_25.5.10/rawdata/protein.fasta \
+    -o /data/gpfs03/ycui/wubin/Aloe/annotation_25.5.10/NR/nr.out \
+    -e 1e-5 \
+    -k 1 \
+    -p 20 \
+    --outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore stitle
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   92080.90 sec.
+    Max Memory :                                 6811 MB
+    Average Memory :                             3276.73 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   2 MB
+    Max Processes :                              4
+    Max Threads :                                25
+    Run time :                                   10349 sec.
+    Turnaround time :                            10349 sec.
+
+The output (if any) follows:
+
+
+
+PS:
+
+Read file <78403.err> for stderr output of this job.
+

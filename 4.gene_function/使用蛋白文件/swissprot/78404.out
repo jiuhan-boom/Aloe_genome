@@ -1,0 +1,56 @@
+Sender: LSF System <lsfadmin@nxt046>
+Subject: Job 78404: <rnaseq> in cluster <xmuhpc> Done
+
+Job <rnaseq> was submitted from host <login02> by user <ycui> in cluster <xmuhpc> at Sat May 10 15:44:36 2025
+Job was executed on host(s) <4*nxt046>, in queue <normal_1day>, as user <ycui> in cluster <xmuhpc> at Sat May 10 15:44:36 2025
+                            <6*nxt058>
+</data/gpfs03/ycui> was used as the home directory.
+</data/gpfs03/ycui/wubin/Aloe/annotation_25.5.10/swissprot> was used as the working directory.
+Started at Sat May 10 15:44:36 2025
+Terminated at Sat May 10 15:44:51 2025
+Results reported at Sat May 10 15:44:51 2025
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#BSUB -n 10
+#BSUB -J rnaseq
+#BSUB -o %J.out
+#BSUB -e %J.err
+#BSUB -q normal_1day
+cd /data/gpfs03/ycui/wubin/Aloe/annotation_25.5.10/swissprot
+diamond \
+    blastp \
+    -d /data/gpfs03/ycui/wubin/database/protein_annotation/Swiss-Prot/fordiamond/swissprot_db \
+    -q /data/gpfs03/ycui/wubin/Aloe/annotation_25.5.10/rawdata/protein.fasta \
+    -o /data/gpfs03/ycui/wubin/Aloe/annotation_25.5.10/swissprot/swissprot.out \
+    -e 1e-5 \
+    -k 1 \
+    -p 20 \
+    --outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore stitle
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   196.32 sec.
+    Max Memory :                                 1164 MB
+    Average Memory :                             391.00 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                25
+    Run time :                                   15 sec.
+    Turnaround time :                            15 sec.
+
+The output (if any) follows:
+
+
+
+PS:
+
+Read file <78404.err> for stderr output of this job.
+
