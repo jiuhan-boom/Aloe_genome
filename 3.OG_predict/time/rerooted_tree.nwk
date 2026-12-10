@@ -1,0 +1,40 @@
+(
+  (Ananas_comosus, Musa_acuminata)'B(1.08,1.236)',
+  (
+    (
+      (
+        (
+          (
+            (
+              (Angraecum_sesquipedale, Phalaenopsis_equestris),
+              Cymbidium_ensifolium
+            ),
+            Dendrobium_catenatum
+          ),
+          Gastrodia_elata
+        ),
+        Vanilla_planifolia
+      ),
+      Apostasia_Shenzhenica
+    ),
+    (
+      Iris_pallida,
+      (
+        Aloe,
+        (
+          Allium_cepa,
+          (
+            Agave_tequilana,
+            (
+              (
+                (Asparagus_kiusianus, Asparagus_officinalis),
+                Asparagus_setaceus
+              ),
+              Dracaena_cambodiana
+            )
+          )
+        )
+      )'B(0.492,0.719)'
+    )'B(0.658,1.01)'
+  )'B(0.925,1.185)'
+)'U(1.3)'
