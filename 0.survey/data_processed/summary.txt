@@ -1,0 +1,14 @@
+GenomeScope version 2.0
+input file = aloe31.histo
+output directory = aloe31
+p = 2
+k = 31
+
+property                      min               max               
+Homozygous (aa)               91.4045%          97.455%           
+Heterozygous (ab)             2.54501%          8.59549%          
+Genome Haploid Length         6,565,178,526 bp  6,880,307,371 bp  
+Genome Repeat Length          4,632,536,623 bp  4,854,898,576 bp  
+Genome Unique Length          1,932,641,903 bp  2,025,408,796 bp  
+Model Fit                     35.7813%          83.6339%          
+Read Error Rate               0.912259%         0.912259%         

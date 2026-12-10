@@ -1,0 +1,19 @@
+
+Formula: y_transform ~ x^transform_exp * length * predict2_0(r1, k, d, 
+    kmercov, bias, x)
+
+Parameters:
+         Estimate Std. Error t value Pr(>|t|)    
+d       1.937e-01  1.145e-01   1.692 0.090817 .  
+r1      5.570e-02  1.513e-02   3.683 0.000237 ***
+kmercov 1.844e+01  2.161e-01  85.333  < 2e-16 ***
+bias    1.447e+00  8.610e-02  16.807  < 2e-16 ***
+length  2.453e+09  2.202e+08  11.138  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 72250000 on 1995 degrees of freedom
+
+Number of iterations to convergence: 17 
+Achieved convergence tolerance: 1.49e-08
+
