@@ -1,0 +1,2663 @@
+############### Parameters ###############
+# MATCH_SCORE: 50
+# MATCH_SIZE: 5
+# GAP_PENALTY: -1
+# OVERLAP_WINDOW: 5
+# E_VALUE: 1e-05
+# MAX GAPS: 25
+############### Statistics ###############
+# Number of collinear genes: 4542, Percentage: 5.20
+# Number of all genes: 87425
+##########################################
+## Alignment 0: score=587.0 e_value=1.4e-23 N=13 Chr1&Chr1 plus
+  0-  0:	Chr1_fragment320_00073	Chr1_fragment328_00007	      0
+  0-  1:	Chr1_fragment320_00077	Chr1_fragment328_00008	  8e-69
+  0-  2:	Chr1_fragment320_00089	Chr1_fragment328_00013	      0
+  0-  3:	Chr1_fragment320_00098	Chr1_fragment328_00021	  2e-65
+  0-  4:	Chr1_fragment320_00100	Chr1_fragment328_00022	 9e-169
+  0-  5:	Chr1_fragment320_00101	Chr1_fragment328_00023	      0
+  0-  6:	Chr1_fragment320_00105	Chr1_fragment328_00024	 6e-178
+  0-  7:	Chr1_fragment320_00108	Chr1_fragment328_00027	      0
+  0-  8:	Chr1_fragment321_00012	Chr1_fragment328_00036	 1e-132
+  0-  9:	Chr1_fragment321_00013	Chr1_fragment328_00039	  9e-53
+  0- 10:	Chr1_fragment321_00031	Chr1_fragment329_00013	  9e-77
+  0- 11:	Chr1_fragment321_00032	Chr1_fragment329_00014	      0
+  0- 12:	Chr1_fragment322_00001	Chr1_fragment329_00020	      0
+## Alignment 1: score=544.0 e_value=7.9e-26 N=12 Chr1&Chr1 plus
+  1-  0:	Chr1_fragment247_00033	Chr1_fragment255_00017	 4e-129
+  1-  1:	Chr1_fragment247_00048	Chr1_fragment255_00029	      0
+  1-  2:	Chr1_fragment247_00056	Chr1_fragment255_00032	  2e-70
+  1-  3:	Chr1_fragment247_00057	Chr1_fragment255_00033	 2e-107
+  1-  4:	Chr1_fragment247_00059	Chr1_fragment255_00034	      0
+  1-  5:	Chr1_fragment247_00060	Chr1_fragment255_00042	  1e-79
+  1-  6:	Chr1_fragment247_00061	Chr1_fragment255_00043	      0
+  1-  7:	Chr1_fragment247_00062	Chr1_fragment255_00044	      0
+  1-  8:	Chr1_fragment247_00069	Chr1_fragment255_00047	 2e-164
+  1-  9:	Chr1_fragment247_00068	Chr1_fragment255_00046	      0
+  1- 10:	Chr1_fragment247_00077	Chr1_fragment255_00057	      0
+  1- 11:	Chr1_fragment248_00014	Chr1_fragment255_00071	 9e-110
+## Alignment 2: score=460.0 e_value=2.2e-15 N=10 Chr1&Chr1 plus
+  2-  0:	Chr1_fragment114_00029	Chr1_fragment127_00012	      0
+  2-  1:	Chr1_fragment114_00032	Chr1_fragment127_00018	 2e-174
+  2-  2:	Chr1_fragment114_00033	Chr1_fragment127_00019	 8e-146
+  2-  3:	Chr1_fragment114_00040	Chr1_fragment127_00029	  4e-74
+  2-  4:	Chr1_fragment114_00041	Chr1_fragment127_00031	      0
+  2-  5:	Chr1_fragment114_00046	Chr1_fragment127_00043	      0
+  2-  6:	Chr1_fragment115_00001	Chr1_fragment127_00048	 1e-114
+  2-  7:	Chr1_fragment115_00005	Chr1_fragment127_00051	      0
+  2-  8:	Chr1_fragment115_00011	Chr1_fragment127_00053	  6e-50
+  2-  9:	Chr1_fragment115_00014	Chr1_fragment127_00055	  4e-19
+## Alignment 3: score=458.0 e_value=1.4e-13 N=10 Chr1&Chr1 plus
+  3-  0:	Chr1_fragment391_00004	Chr1_fragment393_00015	      0
+  3-  1:	Chr1_fragment391_00006	Chr1_fragment393_00016	 4e-161
+  3-  2:	Chr1_fragment391_00010	Chr1_fragment393_00018	      0
+  3-  3:	Chr1_fragment391_00013	Chr1_fragment393_00021	 6e-122
+  3-  4:	Chr1_fragment391_00032	Chr1_fragment393_00030	      0
+  3-  5:	Chr1_fragment391_00033	Chr1_fragment393_00036	      0
+  3-  6:	Chr1_fragment391_00046	Chr1_fragment394_00001	      0
+  3-  7:	Chr1_fragment391_00047	Chr1_fragment394_00002	 2e-178
+  3-  8:	Chr1_fragment391_00048	Chr1_fragment394_00004	  7e-69
+  3-  9:	Chr1_fragment391_00049	Chr1_fragment394_00005	      0
+## Alignment 4: score=396.0 e_value=1.4e-10 N=9 Chr1&Chr1 plus
+  4-  0:	Chr1_fragment198_00001	Chr1_fragment208_00084	  7e-26
+  4-  1:	Chr1_fragment198_00003	Chr1_fragment208_00089	  2e-74
+  4-  2:	Chr1_fragment198_00021	Chr1_fragment209_00002	      0
+  4-  3:	Chr1_fragment198_00026	Chr1_fragment209_00003	      0
+  4-  4:	Chr1_fragment198_00038	Chr1_fragment209_00010	      0
+  4-  5:	Chr1_fragment198_00048	Chr1_fragment209_00016	 9e-140
+  4-  6:	Chr1_fragment198_00054	Chr1_fragment209_00021	      0
+  4-  7:	Chr1_fragment198_00056	Chr1_fragment209_00022	      0
+  4-  8:	Chr1_fragment198_00060	Chr1_fragment209_00026	 7e-150
+## Alignment 5: score=393.0 e_value=4.4e-10 N=9 Chr1&Chr1 plus
+  5-  0:	Chr1_fragment179_00001	Chr1_fragment182_00001	      0
+  5-  1:	Chr1_fragment179_00002	Chr1_fragment182_00002	  1e-89
+  5-  2:	Chr1_fragment179_00011	Chr1_fragment182_00011	  9e-36
+  5-  3:	Chr1_fragment179_00022	Chr1_fragment182_00020	      0
+  5-  4:	Chr1_fragment179_00031	Chr1_fragment182_00029	  2e-93
+  5-  5:	Chr1_fragment179_00034	Chr1_fragment182_00033	 7e-106
+  5-  6:	Chr1_fragment179_00046	Chr1_fragment182_00054	      0
+  5-  7:	Chr1_fragment179_00048	Chr1_fragment182_00055	 2e-136
+  5-  8:	Chr1_fragment179_00052	Chr1_fragment182_00063	 7e-155
+## Alignment 6: score=373.0 e_value=4.8e-13 N=8 Chr1&Chr1 plus
+  6-  0:	Chr1_fragment272_00029	Chr1_fragment279_00003	 8e-140
+  6-  1:	Chr1_fragment272_00040	Chr1_fragment279_00012	 2e-125
+  6-  2:	Chr1_fragment272_00044	Chr1_fragment279_00015	 8e-101
+  6-  3:	Chr1_fragment272_00048	Chr1_fragment279_00016	 3e-135
+  6-  4:	Chr1_fragment272_00050	Chr1_fragment279_00021	  1e-74
+  6-  5:	Chr1_fragment272_00053	Chr1_fragment279_00022	      0
+  6-  6:	Chr1_fragment272_00059	Chr1_fragment279_00024	      0
+  6-  7:	Chr1_fragment272_00060	Chr1_fragment279_00025	      0
+## Alignment 7: score=322.0 e_value=1.3e-06 N=7 Chr1&Chr1 plus
+  7-  0:	Chr1_fragment333_00001	Chr1_fragment338_00011	      0
+  7-  1:	Chr1_fragment333_00010	Chr1_fragment338_00017	      0
+  7-  2:	Chr1_fragment333_00017	Chr1_fragment338_00024	      0
+  7-  3:	Chr1_fragment333_00018	Chr1_fragment338_00029	 1e-180
+  7-  4:	Chr1_fragment333_00020	Chr1_fragment338_00032	      0
+  7-  5:	Chr1_fragment333_00028	Chr1_fragment338_00034	 3e-150
+  7-  6:	Chr1_fragment333_00030	Chr1_fragment338_00036	      0
+## Alignment 8: score=288.0 e_value=1.6e-06 N=6 Chr1&Chr1 plus
+  8-  0:	Chr1_fragment84_00005	Chr1_fragment123_00008	 2e-142
+  8-  1:	Chr1_fragment84_00007	Chr1_fragment123_00012	  4e-95
+  8-  2:	Chr1_fragment84_00013	Chr1_fragment123_00015	      0
+  8-  3:	Chr1_fragment84_00016	Chr1_fragment123_00016	      0
+  8-  4:	Chr1_fragment84_00018	Chr1_fragment123_00017	  2e-64
+  8-  5:	Chr1_fragment84_00020	Chr1_fragment123_00018	  2e-75
+## Alignment 9: score=274.0 e_value=2.9e-06 N=6 Chr1&Chr1 plus
+  9-  0:	Chr1_fragment60_00003	Chr1_fragment69_00013	 2e-163
+  9-  1:	Chr1_fragment60_00006	Chr1_fragment69_00015	 2e-124
+  9-  2:	Chr1_fragment60_00008	Chr1_fragment69_00016	      0
+  9-  3:	Chr1_fragment60_00010	Chr1_fragment69_00018	 1e-137
+  9-  4:	Chr1_fragment60_00011	Chr1_fragment69_00020	      0
+  9-  5:	Chr1_fragment60_00026	Chr1_fragment70_00018	 7e-156
+## Alignment 10: score=273.0 e_value=2.9e-07 N=6 Chr1&Chr1 plus
+ 10-  0:	Chr1_fragment194_00001	Chr1_fragment194_00036	 3e-117
+ 10-  1:	Chr1_fragment194_00019	Chr1_fragment196_00003	      0
+ 10-  2:	Chr1_fragment194_00021	Chr1_fragment196_00004	      0
+ 10-  3:	Chr1_fragment194_00026	Chr1_fragment196_00009	      0
+ 10-  4:	Chr1_fragment194_00030	Chr1_fragment196_00014	  8e-95
+ 10-  5:	Chr1_fragment194_00031	Chr1_fragment196_00017	      0
+## Alignment 11: score=1350.0 e_value=6.3e-54 N=29 Chr1&Chr1 minus
+ 11-  0:	Chr1_fragment209_00055	Chr1_fragment211_00110	      0
+ 11-  1:	Chr1_fragment209_00061	Chr1_fragment211_00107	      0
+ 11-  2:	Chr1_fragment209_00062	Chr1_fragment211_00106	 7e-139
+ 11-  3:	Chr1_fragment209_00064	Chr1_fragment211_00105	      0
+ 11-  4:	Chr1_fragment209_00068	Chr1_fragment211_00097	      0
+ 11-  5:	Chr1_fragment209_00072	Chr1_fragment211_00089	      0
+ 11-  6:	Chr1_fragment209_00073	Chr1_fragment211_00086	      0
+ 11-  7:	Chr1_fragment209_00074	Chr1_fragment211_00085	 3e-108
+ 11-  8:	Chr1_fragment209_00078	Chr1_fragment211_00079	  1e-92
+ 11-  9:	Chr1_fragment209_00085	Chr1_fragment211_00072	 2e-132
+ 11- 10:	Chr1_fragment209_00086	Chr1_fragment211_00071	  5e-92
+ 11- 11:	Chr1_fragment209_00090	Chr1_fragment211_00070	  1e-59
+ 11- 12:	Chr1_fragment209_00091	Chr1_fragment211_00068	      0
+ 11- 13:	Chr1_fragment209_00094	Chr1_fragment211_00062	  5e-75
+ 11- 14:	Chr1_fragment209_00097	Chr1_fragment211_00054	  6e-92
+ 11- 15:	Chr1_fragment209_00099	Chr1_fragment211_00051	      0
+ 11- 16:	Chr1_fragment209_00114	Chr1_fragment211_00043	  7e-93
+ 11- 17:	Chr1_fragment209_00115	Chr1_fragment211_00042	 9e-121
+ 11- 18:	Chr1_fragment209_00118	Chr1_fragment211_00041	      0
+ 11- 19:	Chr1_fragment209_00122	Chr1_fragment211_00036	      0
+ 11- 20:	Chr1_fragment209_00127	Chr1_fragment211_00031	 5e-118
+ 11- 21:	Chr1_fragment209_00128	Chr1_fragment211_00030	      0
+ 11- 22:	Chr1_fragment210_00001	Chr1_fragment211_00025	 1e-101
+ 11- 23:	Chr1_fragment210_00004	Chr1_fragment211_00019	  9e-38
+ 11- 24:	Chr1_fragment210_00012	Chr1_fragment211_00015	      0
+ 11- 25:	Chr1_fragment210_00014	Chr1_fragment211_00014	      0
+ 11- 26:	Chr1_fragment210_00016	Chr1_fragment211_00011	      0
+ 11- 27:	Chr1_fragment210_00018	Chr1_fragment211_00008	      0
+ 11- 28:	Chr1_fragment210_00022	Chr1_fragment211_00002	 8e-119
+## Alignment 12: score=750.0 e_value=1.2e-26 N=17 Chr1&Chr1 minus
+ 12-  0:	Chr1_fragment107_00003	Chr1_fragment113_00107	  5e-74
+ 12-  1:	Chr1_fragment107_00007	Chr1_fragment113_00101	 1e-108
+ 12-  2:	Chr1_fragment107_00025	Chr1_fragment113_00087	  6e-46
+ 12-  3:	Chr1_fragment107_00046	Chr1_fragment113_00078	      0
+ 12-  4:	Chr1_fragment107_00050	Chr1_fragment113_00077	  5e-66
+ 12-  5:	Chr1_fragment107_00055	Chr1_fragment113_00071	  4e-96
+ 12-  6:	Chr1_fragment107_00059	Chr1_fragment113_00070	      0
+ 12-  7:	Chr1_fragment107_00064	Chr1_fragment113_00068	 4e-151
+ 12-  8:	Chr1_fragment107_00065	Chr1_fragment113_00065	      0
+ 12-  9:	Chr1_fragment107_00070	Chr1_fragment113_00063	      0
+ 12- 10:	Chr1_fragment107_00077	Chr1_fragment113_00059	      0
+ 12- 11:	Chr1_fragment107_00080	Chr1_fragment113_00058	      0
+ 12- 12:	Chr1_fragment107_00087	Chr1_fragment113_00039	 1e-137
+ 12- 13:	Chr1_fragment107_00088	Chr1_fragment113_00038	      0
+ 12- 14:	Chr1_fragment107_00091	Chr1_fragment113_00035	  3e-77
+ 12- 15:	Chr1_fragment107_00096	Chr1_fragment113_00028	      0
+ 12- 16:	Chr1_fragment107_00099	Chr1_fragment113_00022	      0
+## Alignment 13: score=639.0 e_value=1e-22 N=14 Chr1&Chr1 minus
+ 13-  0:	Chr1_fragment134_00005	Chr1_fragment145_00034	 1e-172
+ 13-  1:	Chr1_fragment134_00008	Chr1_fragment145_00032	      0
+ 13-  2:	Chr1_fragment134_00009	Chr1_fragment145_00031	      0
+ 13-  3:	Chr1_fragment134_00021	Chr1_fragment145_00023	      0
+ 13-  4:	Chr1_fragment134_00026	Chr1_fragment145_00019	      0
+ 13-  5:	Chr1_fragment134_00037	Chr1_fragment145_00009	  8e-74
+ 13-  6:	Chr1_fragment134_00039	Chr1_fragment145_00006	 9e-116
+ 13-  7:	Chr1_fragment134_00043	Chr1_fragment145_00004	      0
+ 13-  8:	Chr1_fragment134_00046	Chr1_fragment145_00001	  1e-61
+ 13-  9:	Chr1_fragment135_00002	Chr1_fragment144_00013	  4e-83
+ 13- 10:	Chr1_fragment135_00003	Chr1_fragment144_00010	 3e-124
+ 13- 11:	Chr1_fragment135_00004	Chr1_fragment144_00008	      0
+ 13- 12:	Chr1_fragment135_00013	Chr1_fragment144_00001	 1e-110
+ 13- 13:	Chr1_fragment136_00004	Chr1_fragment143_00002	      0
+## Alignment 14: score=555.0 e_value=3e-19 N=12 Chr1&Chr1 minus
+ 14-  0:	Chr1_fragment14_00030	Chr1_fragment45_00053	  3e-86
+ 14-  1:	Chr1_fragment15_00003	Chr1_fragment45_00051	      0
+ 14-  2:	Chr1_fragment15_00005	Chr1_fragment45_00047	 7e-175
+ 14-  3:	Chr1_fragment15_00007	Chr1_fragment45_00046	      0
+ 14-  4:	Chr1_fragment15_00020	Chr1_fragment45_00036	 1e-170
+ 14-  5:	Chr1_fragment15_00027	Chr1_fragment45_00029	  8e-84
+ 14-  6:	Chr1_fragment15_00037	Chr1_fragment45_00025	  6e-89
+ 14-  7:	Chr1_fragment15_00041	Chr1_fragment45_00023	  6e-48
+ 14-  8:	Chr1_fragment15_00042	Chr1_fragment45_00021	      0
+ 14-  9:	Chr1_fragment15_00045	Chr1_fragment45_00017	  5e-81
+ 14- 10:	Chr1_fragment15_00046	Chr1_fragment45_00012	      0
+ 14- 11:	Chr1_fragment15_00048	Chr1_fragment45_00011	 2e-175
+## Alignment 15: score=491.0 e_value=1.3e-17 N=11 Chr1&Chr1 minus
+ 15-  0:	Chr1_fragment239_00055	Chr1_fragment206_00098	      0
+ 15-  1:	Chr1_fragment239_00057	Chr1_fragment206_00097	 4e-133
+ 15-  2:	Chr1_fragment239_00069	Chr1_fragment206_00096	 3e-125
+ 15-  3:	Chr1_fragment239_00070	Chr1_fragment206_00095	 4e-170
+ 15-  4:	Chr1_fragment240_00003	Chr1_fragment206_00071	      0
+ 15-  5:	Chr1_fragment240_00009	Chr1_fragment206_00061	      0
+ 15-  6:	Chr1_fragment240_00013	Chr1_fragment206_00052	 6e-120
+ 15-  7:	Chr1_fragment240_00016	Chr1_fragment206_00047	      0
+ 15-  8:	Chr1_fragment240_00018	Chr1_fragment206_00045	 2e-122
+ 15-  9:	Chr1_fragment240_00019	Chr1_fragment206_00044	 3e-131
+ 15- 10:	Chr1_fragment240_00022	Chr1_fragment206_00043	 7e-112
+## Alignment 16: score=490.0 e_value=2.3e-22 N=11 Chr1&Chr1 minus
+ 16-  0:	Chr1_fragment217_00001	Chr1_fragment218_00042	  2e-73
+ 16-  1:	Chr1_fragment217_00003	Chr1_fragment218_00039	      0
+ 16-  2:	Chr1_fragment217_00004	Chr1_fragment218_00038	  2e-84
+ 16-  3:	Chr1_fragment217_00016	Chr1_fragment218_00029	      0
+ 16-  4:	Chr1_fragment217_00022	Chr1_fragment218_00024	      0
+ 16-  5:	Chr1_fragment217_00025	Chr1_fragment218_00021	  5e-91
+ 16-  6:	Chr1_fragment217_00029	Chr1_fragment218_00016	 3e-141
+ 16-  7:	Chr1_fragment217_00030	Chr1_fragment218_00015	  3e-73
+ 16-  8:	Chr1_fragment217_00032	Chr1_fragment218_00014	 9e-103
+ 16-  9:	Chr1_fragment217_00033	Chr1_fragment218_00001	 8e-107
+ 16- 10:	Chr1_fragment217_00045	Chr1_fragment217_00046	      0
+## Alignment 17: score=438.0 e_value=9e-12 N=10 Chr1&Chr1 minus
+ 17-  0:	Chr1_fragment9_00003	Chr1_fragment50_00051	      0
+ 17-  1:	Chr1_fragment9_00004	Chr1_fragment50_00044	  3e-42
+ 17-  2:	Chr1_fragment9_00013	Chr1_fragment50_00043	 8e-106
+ 17-  3:	Chr1_fragment9_00018	Chr1_fragment50_00037	  2e-97
+ 17-  4:	Chr1_fragment9_00023	Chr1_fragment50_00035	  3e-33
+ 17-  5:	Chr1_fragment9_00024	Chr1_fragment50_00028	  4e-83
+ 17-  6:	Chr1_fragment9_00027	Chr1_fragment50_00025	      0
+ 17-  7:	Chr1_fragment9_00028	Chr1_fragment50_00021	      0
+ 17-  8:	Chr1_fragment9_00030	Chr1_fragment50_00013	      0
+ 17-  9:	Chr1_fragment9_00035	Chr1_fragment49_00021	 1e-124
+## Alignment 18: score=437.0 e_value=2.1e-14 N=10 Chr1&Chr1 minus
+ 18-  0:	Chr1_fragment82_00032	Chr1_fragment88_00058	  6e-70
+ 18-  1:	Chr1_fragment82_00036	Chr1_fragment88_00056	      0
+ 18-  2:	Chr1_fragment82_00047	Chr1_fragment88_00046	  1e-80
+ 18-  3:	Chr1_fragment82_00048	Chr1_fragment88_00045	  3e-64
+ 18-  4:	Chr1_fragment83_00001	Chr1_fragment88_00033	  5e-99
+ 18-  5:	Chr1_fragment83_00008	Chr1_fragment88_00027	      0
+ 18-  6:	Chr1_fragment83_00010	Chr1_fragment88_00023	      0
+ 18-  7:	Chr1_fragment83_00025	Chr1_fragment88_00014	 3e-101
+ 18-  8:	Chr1_fragment83_00033	Chr1_fragment88_00008	      0
+ 18-  9:	Chr1_fragment83_00043	Chr1_fragment88_00002	      0
+## Alignment 19: score=407.0 e_value=1.7e-10 N=9 Chr1&Chr1 minus
+ 19-  0:	Chr1_fragment314_00003	Chr1_fragment319_00040	      0
+ 19-  1:	Chr1_fragment314_00008	Chr1_fragment319_00029	  1e-45
+ 19-  2:	Chr1_fragment314_00018	Chr1_fragment319_00026	 3e-180
+ 19-  3:	Chr1_fragment314_00023	Chr1_fragment319_00024	      0
+ 19-  4:	Chr1_fragment314_00028	Chr1_fragment319_00021	      0
+ 19-  5:	Chr1_fragment314_00030	Chr1_fragment319_00017	      0
+ 19-  6:	Chr1_fragment314_00033	Chr1_fragment319_00015	 1e-109
+ 19-  7:	Chr1_fragment314_00034	Chr1_fragment319_00012	 2e-123
+ 19-  8:	Chr1_fragment314_00043	Chr1_fragment319_00006	      0
+## Alignment 20: score=407.0 e_value=3.8e-14 N=9 Chr1&Chr1 minus
+ 20-  0:	Chr1_fragment373_00033	Chr1_fragment381_00005	 8e-132
+ 20-  1:	Chr1_fragment373_00034	Chr1_fragment379_00016	  3e-81
+ 20-  2:	Chr1_fragment374_00001	Chr1_fragment379_00015	 1e-149
+ 20-  3:	Chr1_fragment374_00002	Chr1_fragment379_00014	      0
+ 20-  4:	Chr1_fragment374_00009	Chr1_fragment379_00012	      0
+ 20-  5:	Chr1_fragment374_00011	Chr1_fragment379_00011	 5e-102
+ 20-  6:	Chr1_fragment374_00017	Chr1_fragment379_00010	  6e-43
+ 20-  7:	Chr1_fragment374_00021	Chr1_fragment379_00008	 6e-105
+ 20-  8:	Chr1_fragment374_00026	Chr1_fragment379_00002	  2e-79
+## Alignment 21: score=391.0 e_value=1.2e-11 N=9 Chr1&Chr1 minus
+ 21-  0:	Chr1_fragment399_00033	Chr1_fragment135_00009	  2e-61
+ 21-  1:	Chr1_fragment399_00037	Chr1_fragment135_00004	      0
+ 21-  2:	Chr1_fragment399_00040	Chr1_fragment135_00002	  7e-24
+ 21-  3:	Chr1_fragment399_00044	Chr1_fragment134_00045	 1e-116
+ 21-  4:	Chr1_fragment399_00046	Chr1_fragment134_00043	      0
+ 21-  5:	Chr1_fragment399_00047	Chr1_fragment134_00039	  1e-98
+ 21-  6:	Chr1_fragment399_00048	Chr1_fragment134_00026	      0
+ 21-  7:	Chr1_fragment400_00001	Chr1_fragment134_00009	      0
+ 21-  8:	Chr1_fragment400_00018	Chr1_fragment133_00013	  9e-97
+## Alignment 22: score=385.0 e_value=2.8e-08 N=9 Chr1&Chr1 minus
+ 22-  0:	Chr1_fragment229_00106	Chr1_fragment236_00135	      0
+ 22-  1:	Chr1_fragment229_00109	Chr1_fragment236_00122	      0
+ 22-  2:	Chr1_fragment229_00115	Chr1_fragment236_00118	  9e-56
+ 22-  3:	Chr1_fragment229_00123	Chr1_fragment236_00114	 2e-119
+ 22-  4:	Chr1_fragment229_00126	Chr1_fragment236_00106	      0
+ 22-  5:	Chr1_fragment229_00127	Chr1_fragment236_00103	  4e-70
+ 22-  6:	Chr1_fragment229_00131	Chr1_fragment236_00091	  7e-85
+ 22-  7:	Chr1_fragment229_00135	Chr1_fragment236_00079	  2e-78
+ 22-  8:	Chr1_fragment229_00145	Chr1_fragment236_00068	  2e-74
+## Alignment 23: score=368.0 e_value=8.4e-09 N=8 Chr1&Chr1 minus
+ 23-  0:	Chr1_fragment228_00125	Chr1_fragment230_00020	  2e-51
+ 23-  1:	Chr1_fragment229_00001	Chr1_fragment230_00018	  8e-95
+ 23-  2:	Chr1_fragment229_00002	Chr1_fragment230_00016	  3e-80
+ 23-  3:	Chr1_fragment229_00006	Chr1_fragment230_00012	      0
+ 23-  4:	Chr1_fragment229_00007	Chr1_fragment230_00009	      0
+ 23-  5:	Chr1_fragment229_00011	Chr1_fragment230_00007	      0
+ 23-  6:	Chr1_fragment229_00020	Chr1_fragment230_00005	      0
+ 23-  7:	Chr1_fragment229_00031	Chr1_fragment230_00003	      0
+## Alignment 24: score=357.0 e_value=1.1e-09 N=8 Chr1&Chr1 minus
+ 24-  0:	Chr1_fragment208_00007	Chr1_fragment212_00039	      0
+ 24-  1:	Chr1_fragment208_00013	Chr1_fragment212_00036	 6e-165
+ 24-  2:	Chr1_fragment208_00021	Chr1_fragment212_00030	      0
+ 24-  3:	Chr1_fragment208_00029	Chr1_fragment212_00026	 3e-107
+ 24-  4:	Chr1_fragment208_00037	Chr1_fragment212_00012	      0
+ 24-  5:	Chr1_fragment208_00040	Chr1_fragment212_00009	      0
+ 24-  6:	Chr1_fragment208_00044	Chr1_fragment212_00007	      0
+ 24-  7:	Chr1_fragment208_00048	Chr1_fragment212_00003	 6e-137
+## Alignment 25: score=322.0 e_value=1.1e-08 N=7 Chr1&Chr1 minus
+ 25-  0:	Chr1_fragment26_00036	Chr1_fragment33_00107	      0
+ 25-  1:	Chr1_fragment26_00038	Chr1_fragment33_00106	      0
+ 25-  2:	Chr1_fragment27_00001	Chr1_fragment33_00081	  5e-86
+ 25-  3:	Chr1_fragment27_00002	Chr1_fragment33_00080	  1e-82
+ 25-  4:	Chr1_fragment27_00004	Chr1_fragment33_00078	      0
+ 25-  5:	Chr1_fragment27_00005	Chr1_fragment33_00077	      0
+ 25-  6:	Chr1_fragment27_00008	Chr1_fragment33_00076	      0
+## Alignment 26: score=321.0 e_value=1.1e-08 N=7 Chr1&Chr1 minus
+ 26-  0:	Chr1_fragment420_00049	Chr1_fragment427_00016	      0
+ 26-  1:	Chr1_fragment420_00051	Chr1_fragment427_00015	      0
+ 26-  2:	Chr1_fragment420_00052	Chr1_fragment427_00014	  8e-29
+ 26-  3:	Chr1_fragment420_00053	Chr1_fragment427_00013	      0
+ 26-  4:	Chr1_fragment420_00055	Chr1_fragment427_00012	      0
+ 26-  5:	Chr1_fragment420_00059	Chr1_fragment427_00010	 8e-100
+ 26-  6:	Chr1_fragment421_00025	Chr1_fragment427_00002	      0
+## Alignment 27: score=312.0 e_value=1.1e-07 N=7 Chr1&Chr1 minus
+ 27-  0:	Chr1_fragment381_00034	Chr1_fragment384_00025	      0
+ 27-  1:	Chr1_fragment382_00004	Chr1_fragment384_00024	      0
+ 27-  2:	Chr1_fragment382_00009	Chr1_fragment384_00010	 5e-154
+ 27-  3:	Chr1_fragment382_00016	Chr1_fragment384_00006	      0
+ 27-  4:	Chr1_fragment382_00025	Chr1_fragment383_00027	      0
+ 27-  5:	Chr1_fragment382_00026	Chr1_fragment383_00025	 1e-154
+ 27-  6:	Chr1_fragment382_00032	Chr1_fragment383_00017	      0
+## Alignment 28: score=307.0 e_value=7.3e-10 N=7 Chr1&Chr1 minus
+ 28-  0:	Chr1_fragment83_00081	Chr1_fragment87_00064	      0
+ 28-  1:	Chr1_fragment83_00099	Chr1_fragment87_00063	      0
+ 28-  2:	Chr1_fragment83_00100	Chr1_fragment87_00062	      0
+ 28-  3:	Chr1_fragment83_00102	Chr1_fragment87_00060	      0
+ 28-  4:	Chr1_fragment83_00109	Chr1_fragment87_00048	      0
+ 28-  5:	Chr1_fragment83_00111	Chr1_fragment87_00043	      0
+ 28-  6:	Chr1_fragment83_00115	Chr1_fragment87_00032	      0
+## Alignment 29: score=295.0 e_value=2.9e-06 N=6 Chr1&Chr1 minus
+ 29-  0:	Chr1_fragment113_00246	Chr1_fragment127_00009	 4e-171
+ 29-  1:	Chr1_fragment113_00248	Chr1_fragment127_00008	 8e-140
+ 29-  2:	Chr1_fragment113_00249	Chr1_fragment127_00007	  9e-73
+ 29-  3:	Chr1_fragment113_00250	Chr1_fragment127_00006	      0
+ 29-  4:	Chr1_fragment113_00253	Chr1_fragment127_00005	      0
+ 29-  5:	Chr1_fragment113_00255	Chr1_fragment127_00002	      0
+## Alignment 30: score=288.0 e_value=8.8e-06 N=6 Chr1&Chr1 minus
+ 30-  0:	Chr1_fragment234_00076	Chr1_fragment235_00104	      0
+ 30-  1:	Chr1_fragment234_00079	Chr1_fragment235_00102	 9e-118
+ 30-  2:	Chr1_fragment234_00080	Chr1_fragment235_00100	  2e-76
+ 30-  3:	Chr1_fragment234_00081	Chr1_fragment235_00098	 3e-115
+ 30-  4:	Chr1_fragment234_00082	Chr1_fragment235_00092	      0
+ 30-  5:	Chr1_fragment234_00087	Chr1_fragment235_00088	  1e-89
+## Alignment 31: score=282.0 e_value=2.6e-06 N=6 Chr1&Chr1 minus
+ 31-  0:	Chr1_fragment183_00005	Chr1_fragment185_00020	 3e-112
+ 31-  1:	Chr1_fragment183_00007	Chr1_fragment185_00017	 4e-142
+ 31-  2:	Chr1_fragment183_00018	Chr1_fragment185_00006	      0
+ 31-  3:	Chr1_fragment183_00021	Chr1_fragment185_00004	 2e-130
+ 31-  4:	Chr1_fragment183_00024	Chr1_fragment185_00002	      0
+ 31-  5:	Chr1_fragment183_00027	Chr1_fragment185_00001	      0
+## Alignment 32: score=279.0 e_value=1e-05 N=6 Chr1&Chr1 minus
+ 32-  0:	Chr1_fragment21_00007	Chr1_fragment40_00010	      0
+ 32-  1:	Chr1_fragment21_00008	Chr1_fragment40_00009	      0
+ 32-  2:	Chr1_fragment21_00014	Chr1_fragment40_00008	      0
+ 32-  3:	Chr1_fragment21_00016	Chr1_fragment40_00002	 1e-111
+ 32-  4:	Chr1_fragment21_00017	Chr1_fragment39_00020	      0
+ 32-  5:	Chr1_fragment22_00001	Chr1_fragment39_00009	 5e-123
+## Alignment 33: score=259.0 e_value=6.3e-08 N=6 Chr1&Chr1 minus
+ 33-  0:	Chr1_fragment157_00010	Chr1_fragment164_00007	  2e-58
+ 33-  1:	Chr1_fragment157_00028	Chr1_fragment163_00020	 2e-101
+ 33-  2:	Chr1_fragment157_00029	Chr1_fragment163_00019	      0
+ 33-  3:	Chr1_fragment157_00036	Chr1_fragment163_00010	      0
+ 33-  4:	Chr1_fragment157_00042	Chr1_fragment163_00004	 1e-121
+ 33-  5:	Chr1_fragment157_00054	Chr1_fragment162_00053	  1e-29
+## Alignment 34: score=258.0 e_value=4e-07 N=6 Chr1&Chr1 minus
+ 34-  0:	Chr1_fragment251_00012	Chr1_fragment258_00009	 5e-153
+ 34-  1:	Chr1_fragment252_00004	Chr1_fragment257_00032	  2e-88
+ 34-  2:	Chr1_fragment252_00023	Chr1_fragment257_00014	 3e-120
+ 34-  3:	Chr1_fragment252_00025	Chr1_fragment257_00012	      0
+ 34-  4:	Chr1_fragment252_00029	Chr1_fragment257_00009	      0
+ 34-  5:	Chr1_fragment252_00032	Chr1_fragment257_00004	 1e-117
+## Alignment 35: score=375.0 e_value=1.5e-11 N=9 Chr1&Chr2 plus
+ 35-  0:	Chr1_fragment303_00011	Chr2_fragment77_00026	      0
+ 35-  1:	Chr1_fragment303_00023	Chr2_fragment78_00008	  1e-94
+ 35-  2:	Chr1_fragment303_00039	Chr2_fragment78_00017	  6e-31
+ 35-  3:	Chr1_fragment303_00048	Chr2_fragment78_00028	      0
+ 35-  4:	Chr1_fragment303_00051	Chr2_fragment78_00037	  2e-11
+ 35-  5:	Chr1_fragment303_00057	Chr2_fragment78_00052	 1e-141
+ 35-  6:	Chr1_fragment303_00060	Chr2_fragment78_00057	 7e-120
+ 35-  7:	Chr1_fragment303_00062	Chr2_fragment78_00071	  6e-80
+ 35-  8:	Chr1_fragment303_00063	Chr2_fragment78_00072	 9e-146
+## Alignment 36: score=340.0 e_value=4.1e-11 N=9 Chr1&Chr2 plus
+ 36-  0:	Chr1_fragment417_00021	Chr2_fragment7_00016	      0
+ 36-  1:	Chr1_fragment417_00028	Chr2_fragment8_00005	      0
+ 36-  2:	Chr1_fragment417_00036	Chr2_fragment8_00024	      0
+ 36-  3:	Chr1_fragment417_00045	Chr2_fragment8_00047	      0
+ 36-  4:	Chr1_fragment417_00048	Chr2_fragment8_00055	 5e-115
+ 36-  5:	Chr1_fragment417_00051	Chr2_fragment8_00057	  7e-48
+ 36-  6:	Chr1_fragment417_00053	Chr2_fragment8_00062	  6e-76
+ 36-  7:	Chr1_fragment417_00073	Chr2_fragment8_00085	  6e-81
+ 36-  8:	Chr1_fragment418_00009	Chr2_fragment9_00007	  3e-99
+## Alignment 37: score=303.0 e_value=3.5e-06 N=8 Chr1&Chr2 plus
+ 37-  0:	Chr1_fragment276_00005	Chr2_fragment85_00021	      0
+ 37-  1:	Chr1_fragment276_00014	Chr2_fragment85_00024	 9e-120
+ 37-  2:	Chr1_fragment276_00025	Chr2_fragment87_00006	  5e-71
+ 37-  3:	Chr1_fragment276_00030	Chr2_fragment87_00021	 3e-150
+ 37-  4:	Chr1_fragment276_00050	Chr2_fragment87_00028	      0
+ 37-  5:	Chr1_fragment276_00051	Chr2_fragment87_00032	      0
+ 37-  6:	Chr1_fragment276_00058	Chr2_fragment87_00050	  3e-68
+ 37-  7:	Chr1_fragment277_00008	Chr2_fragment88_00006	      0
+## Alignment 38: score=306.0 e_value=2.9e-08 N=8 Chr1&Chr2 minus
+ 38-  0:	Chr1_fragment259_00002	Chr2_fragment102_00016	  2e-54
+ 38-  1:	Chr1_fragment259_00019	Chr2_fragment102_00004	 1e-113
+ 38-  2:	Chr1_fragment259_00041	Chr2_fragment101_00090	  9e-97
+ 38-  3:	Chr1_fragment259_00062	Chr2_fragment101_00088	 3e-168
+ 38-  4:	Chr1_fragment259_00071	Chr2_fragment101_00081	 1e-119
+ 38-  5:	Chr1_fragment259_00075	Chr2_fragment101_00077	  9e-38
+ 38-  6:	Chr1_fragment259_00078	Chr2_fragment101_00063	      0
+ 38-  7:	Chr1_fragment259_00092	Chr2_fragment101_00050	 1e-156
+## Alignment 39: score=293.0 e_value=7.5e-10 N=7 Chr1&Chr2 minus
+ 39-  0:	Chr1_fragment330_00024	Chr2_fragment57_00026	      0
+ 39-  1:	Chr1_fragment330_00027	Chr2_fragment57_00019	  1e-61
+ 39-  2:	Chr1_fragment330_00045	Chr2_fragment57_00010	      0
+ 39-  3:	Chr1_fragment330_00049	Chr2_fragment57_00006	      0
+ 39-  4:	Chr1_fragment330_00050	Chr2_fragment56_00090	  3e-96
+ 39-  5:	Chr1_fragment330_00051	Chr2_fragment56_00089	  1e-71
+ 39-  6:	Chr1_fragment331_00022	Chr2_fragment56_00080	  1e-66
+## Alignment 40: score=293.0 e_value=4.5e-09 N=8 Chr1&Chr2 minus
+ 40-  0:	Chr1_fragment269_00032	Chr2_fragment35_00014	      0
+ 40-  1:	Chr1_fragment269_00037	Chr2_fragment35_00006	 8e-116
+ 40-  2:	Chr1_fragment271_00003	Chr2_fragment34_00148	  2e-69
+ 40-  3:	Chr1_fragment271_00004	Chr2_fragment34_00147	 4e-113
+ 40-  4:	Chr1_fragment272_00005	Chr2_fragment34_00129	      0
+ 40-  5:	Chr1_fragment272_00024	Chr2_fragment34_00119	  7e-17
+ 40-  6:	Chr1_fragment272_00026	Chr2_fragment34_00097	  2e-61
+ 40-  7:	Chr1_fragment272_00048	Chr2_fragment34_00075	  1e-49
+## Alignment 41: score=399.0 e_value=5.1e-11 N=10 Chr1&Chr3 plus
+ 41-  0:	Chr1_fragment80_00055	Chr3_fragment39_00007	  2e-24
+ 41-  1:	Chr1_fragment80_00066	Chr3_fragment39_00024	  3e-43
+ 41-  2:	Chr1_fragment80_00070	Chr3_fragment39_00027	  5e-85
+ 41-  3:	Chr1_fragment80_00078	Chr3_fragment39_00046	  6e-66
+ 41-  4:	Chr1_fragment80_00080	Chr3_fragment40_00003	  9e-28
+ 41-  5:	Chr1_fragment80_00086	Chr3_fragment40_00006	  3e-91
+ 41-  6:	Chr1_fragment80_00106	Chr3_fragment41_00023	      0
+ 41-  7:	Chr1_fragment80_00111	Chr3_fragment41_00030	 3e-132
+ 41-  8:	Chr1_fragment81_00013	Chr3_fragment41_00037	  1e-71
+ 41-  9:	Chr1_fragment81_00019	Chr3_fragment41_00053	  2e-52
+## Alignment 42: score=296.0 e_value=2.7e-06 N=7 Chr1&Chr3 plus
+ 42-  0:	Chr1_fragment108_00020	Chr3_fragment67_00018	 1e-111
+ 42-  1:	Chr1_fragment109_00008	Chr3_fragment67_00023	 5e-117
+ 42-  2:	Chr1_fragment109_00014	Chr3_fragment67_00027	  3e-55
+ 42-  3:	Chr1_fragment110_00001	Chr3_fragment67_00032	 2e-121
+ 42-  4:	Chr1_fragment111_00009	Chr3_fragment68_00013	      0
+ 42-  5:	Chr1_fragment112_00012	Chr3_fragment68_00016	  3e-59
+ 42-  6:	Chr1_fragment112_00014	Chr3_fragment69_00007	 4e-108
+## Alignment 43: score=291.0 e_value=1.7e-08 N=7 Chr1&Chr3 plus
+ 43-  0:	Chr1_fragment51_00068	Chr3_fragment95_00157	  1e-45
+ 43-  1:	Chr1_fragment51_00079	Chr3_fragment95_00177	 3e-125
+ 43-  2:	Chr1_fragment51_00089	Chr3_fragment95_00185	  5e-76
+ 43-  3:	Chr1_fragment51_00096	Chr3_fragment95_00191	  7e-48
+ 43-  4:	Chr1_fragment51_00110	Chr3_fragment95_00193	      0
+ 43-  5:	Chr1_fragment51_00111	Chr3_fragment95_00200	 2e-141
+ 43-  6:	Chr1_fragment51_00115	Chr3_fragment95_00208	 7e-174
+## Alignment 44: score=282.0 e_value=4.2e-07 N=7 Chr1&Chr3 plus
+ 44-  0:	Chr1_fragment155_00006	Chr3_fragment161_00029	  1e-71
+ 44-  1:	Chr1_fragment155_00015	Chr3_fragment161_00033	  7e-83
+ 44-  2:	Chr1_fragment155_00028	Chr3_fragment162_00012	      0
+ 44-  3:	Chr1_fragment155_00029	Chr3_fragment162_00014	      0
+ 44-  4:	Chr1_fragment155_00047	Chr3_fragment163_00009	  7e-09
+ 44-  5:	Chr1_fragment156_00018	Chr3_fragment163_00021	      0
+ 44-  6:	Chr1_fragment156_00026	Chr3_fragment163_00029	 7e-124
+## Alignment 45: score=277.0 e_value=4.5e-07 N=7 Chr1&Chr3 plus
+ 45-  0:	Chr1_fragment206_00061	Chr3_fragment201_00004	      0
+ 45-  1:	Chr1_fragment206_00071	Chr3_fragment201_00014	      0
+ 45-  2:	Chr1_fragment206_00078	Chr3_fragment201_00015	  2e-30
+ 45-  3:	Chr1_fragment206_00085	Chr3_fragment201_00023	 3e-146
+ 45-  4:	Chr1_fragment206_00098	Chr3_fragment202_00004	  4e-30
+ 45-  5:	Chr1_fragment206_00117	Chr3_fragment202_00021	      0
+ 45-  6:	Chr1_fragment207_00001	Chr3_fragment202_00043	  3e-92
+## Alignment 46: score=649.0 e_value=2.8e-25 N=17 Chr1&Chr3 minus
+ 46-  0:	Chr1_fragment219_00005	Chr3_fragment207_00092	      0
+ 46-  1:	Chr1_fragment219_00017	Chr3_fragment207_00084	  6e-57
+ 46-  2:	Chr1_fragment219_00039	Chr3_fragment207_00076	 5e-110
+ 46-  3:	Chr1_fragment219_00054	Chr3_fragment207_00057	  3e-24
+ 46-  4:	Chr1_fragment219_00060	Chr3_fragment207_00051	      0
+ 46-  5:	Chr1_fragment220_00002	Chr3_fragment207_00047	  2e-47
+ 46-  6:	Chr1_fragment220_00005	Chr3_fragment207_00036	 2e-128
+ 46-  7:	Chr1_fragment220_00011	Chr3_fragment207_00010	 7e-166
+ 46-  8:	Chr1_fragment220_00014	Chr3_fragment207_00002	 2e-128
+ 46-  9:	Chr1_fragment220_00023	Chr3_fragment206_00032	      0
+ 46- 10:	Chr1_fragment220_00035	Chr3_fragment206_00022	 4e-160
+ 46- 11:	Chr1_fragment220_00059	Chr3_fragment206_00014	  8e-36
+ 46- 12:	Chr1_fragment221_00004	Chr3_fragment206_00003	      0
+ 46- 13:	Chr1_fragment221_00005	Chr3_fragment205_00049	      0
+ 46- 14:	Chr1_fragment221_00006	Chr3_fragment205_00040	  7e-54
+ 46- 15:	Chr1_fragment221_00008	Chr3_fragment205_00036	 2e-179
+ 46- 16:	Chr1_fragment221_00013	Chr3_fragment205_00031	  8e-06
+## Alignment 47: score=450.0 e_value=6.8e-15 N=11 Chr1&Chr3 minus
+ 47-  0:	Chr1_fragment71_00054	Chr3_fragment63_00002	      0
+ 47-  1:	Chr1_fragment71_00067	Chr3_fragment62_00049	 1e-157
+ 47-  2:	Chr1_fragment71_00080	Chr3_fragment62_00044	 9e-178
+ 47-  3:	Chr1_fragment71_00103	Chr3_fragment62_00038	      0
+ 47-  4:	Chr1_fragment72_00001	Chr3_fragment62_00034	 2e-109
+ 47-  5:	Chr1_fragment72_00006	Chr3_fragment62_00026	      0
+ 47-  6:	Chr1_fragment72_00013	Chr3_fragment62_00024	      0
+ 47-  7:	Chr1_fragment72_00023	Chr3_fragment62_00009	 8e-167
+ 47-  8:	Chr1_fragment72_00027	Chr3_fragment62_00002	 6e-118
+ 47-  9:	Chr1_fragment72_00032	Chr3_fragment61_00050	  3e-84
+ 47- 10:	Chr1_fragment72_00043	Chr3_fragment61_00042	 8e-169
+## Alignment 48: score=435.0 e_value=4.8e-14 N=11 Chr1&Chr3 minus
+ 48-  0:	Chr1_fragment10_00003	Chr3_fragment90_00056	      0
+ 48-  1:	Chr1_fragment10_00006	Chr3_fragment90_00045	      0
+ 48-  2:	Chr1_fragment10_00015	Chr3_fragment90_00043	 1e-155
+ 48-  3:	Chr1_fragment11_00004	Chr3_fragment90_00020	  1e-30
+ 48-  4:	Chr1_fragment11_00007	Chr3_fragment90_00018	 9e-124
+ 48-  5:	Chr1_fragment12_00015	Chr3_fragment89_00028	  5e-74
+ 48-  6:	Chr1_fragment12_00035	Chr3_fragment89_00013	 2e-138
+ 48-  7:	Chr1_fragment12_00044	Chr3_fragment89_00005	  4e-70
+ 48-  8:	Chr1_fragment12_00049	Chr3_fragment88_00083	      0
+ 48-  9:	Chr1_fragment12_00052	Chr3_fragment88_00071	 1e-125
+ 48- 10:	Chr1_fragment12_00053	Chr3_fragment88_00061	      0
+## Alignment 49: score=432.0 e_value=8.4e-15 N=11 Chr1&Chr3 minus
+ 49-  0:	Chr1_fragment113_00240	Chr3_fragment187_00100	  2e-50
+ 49-  1:	Chr1_fragment113_00244	Chr3_fragment187_00092	      0
+ 49-  2:	Chr1_fragment113_00253	Chr3_fragment187_00087	      0
+ 49-  3:	Chr1_fragment113_00255	Chr3_fragment187_00072	      0
+ 49-  4:	Chr1_fragment113_00260	Chr3_fragment187_00067	  2e-72
+ 49-  5:	Chr1_fragment114_00015	Chr3_fragment187_00057	  3e-48
+ 49-  6:	Chr1_fragment114_00020	Chr3_fragment187_00042	      0
+ 49-  7:	Chr1_fragment114_00024	Chr3_fragment187_00024	      0
+ 49-  8:	Chr1_fragment114_00040	Chr3_fragment187_00013	  4e-74
+ 49-  9:	Chr1_fragment114_00041	Chr3_fragment187_00006	      0
+ 49- 10:	Chr1_fragment115_00005	Chr3_fragment186_00012	      0
+## Alignment 50: score=430.0 e_value=3.2e-10 N=10 Chr1&Chr3 minus
+ 50-  0:	Chr1_fragment74_00013	Chr3_fragment53_00054	  5e-59
+ 50-  1:	Chr1_fragment74_00020	Chr3_fragment53_00044	  2e-41
+ 50-  2:	Chr1_fragment74_00022	Chr3_fragment53_00033	  7e-79
+ 50-  3:	Chr1_fragment74_00034	Chr3_fragment53_00026	 2e-115
+ 50-  4:	Chr1_fragment74_00040	Chr3_fragment53_00022	 2e-107
+ 50-  5:	Chr1_fragment75_00001	Chr3_fragment53_00011	      0
+ 50-  6:	Chr1_fragment75_00010	Chr3_fragment53_00007	  2e-98
+ 50-  7:	Chr1_fragment75_00012	Chr3_fragment53_00003	      0
+ 50-  8:	Chr1_fragment76_00003	Chr3_fragment52_00028	 9e-125
+ 50-  9:	Chr1_fragment76_00008	Chr3_fragment52_00026	      0
+## Alignment 51: score=379.0 e_value=1e-12 N=10 Chr1&Chr3 minus
+ 51-  0:	Chr1_fragment158_00017	Chr3_fragment138_00022	 4e-139
+ 51-  1:	Chr1_fragment158_00043	Chr3_fragment138_00009	      0
+ 51-  2:	Chr1_fragment158_00048	Chr3_fragment137_00029	 4e-167
+ 51-  3:	Chr1_fragment158_00053	Chr3_fragment137_00013	 2e-175
+ 51-  4:	Chr1_fragment158_00055	Chr3_fragment137_00010	      0
+ 51-  5:	Chr1_fragment158_00065	Chr3_fragment136_00037	      0
+ 51-  6:	Chr1_fragment158_00085	Chr3_fragment136_00034	      0
+ 51-  7:	Chr1_fragment158_00090	Chr3_fragment136_00027	  2e-94
+ 51-  8:	Chr1_fragment158_00114	Chr3_fragment136_00004	 1e-129
+ 51-  9:	Chr1_fragment158_00117	Chr3_fragment135_00172	      0
+## Alignment 52: score=363.0 e_value=2e-13 N=9 Chr1&Chr3 minus
+ 52-  0:	Chr1_fragment183_00007	Chr3_fragment233_00003	 2e-142
+ 52-  1:	Chr1_fragment183_00033	Chr3_fragment231_00009	 7e-128
+ 52-  2:	Chr1_fragment183_00049	Chr3_fragment230_00014	  9e-61
+ 52-  3:	Chr1_fragment183_00053	Chr3_fragment230_00012	      0
+ 52-  4:	Chr1_fragment184_00007	Chr3_fragment230_00010	 5e-139
+ 52-  5:	Chr1_fragment184_00008	Chr3_fragment230_00009	  2e-70
+ 52-  6:	Chr1_fragment184_00015	Chr3_fragment230_00003	  1e-61
+ 52-  7:	Chr1_fragment184_00038	Chr3_fragment230_00001	 5e-124
+ 52-  8:	Chr1_fragment184_00048	Chr3_fragment229_00113	  2e-44
+## Alignment 53: score=292.0 e_value=6.2e-08 N=7 Chr1&Chr3 minus
+ 53-  0:	Chr1_fragment74_00013	Chr3_fragment57_00070	      0
+ 53-  1:	Chr1_fragment74_00019	Chr3_fragment57_00052	  3e-55
+ 53-  2:	Chr1_fragment74_00021	Chr3_fragment57_00045	  4e-56
+ 53-  3:	Chr1_fragment74_00022	Chr3_fragment57_00044	  1e-93
+ 53-  4:	Chr1_fragment74_00034	Chr3_fragment57_00034	 1e-128
+ 53-  5:	Chr1_fragment74_00040	Chr3_fragment57_00027	 1e-108
+ 53-  6:	Chr1_fragment75_00001	Chr3_fragment57_00008	 6e-156
+## Alignment 54: score=285.0 e_value=5.6e-08 N=7 Chr1&Chr3 minus
+ 54-  0:	Chr1_fragment212_00026	Chr3_fragment218_00115	      0
+ 54-  1:	Chr1_fragment212_00036	Chr3_fragment218_00105	  3e-96
+ 54-  2:	Chr1_fragment213_00004	Chr3_fragment218_00095	      0
+ 54-  3:	Chr1_fragment213_00022	Chr3_fragment218_00091	      0
+ 54-  4:	Chr1_fragment213_00038	Chr3_fragment218_00089	 4e-166
+ 54-  5:	Chr1_fragment213_00041	Chr3_fragment218_00078	  3e-96
+ 54-  6:	Chr1_fragment213_00042	Chr3_fragment218_00072	 3e-164
+## Alignment 55: score=269.0 e_value=2.1e-07 N=6 Chr1&Chr3 minus
+ 55-  0:	Chr1_fragment71_00023	Chr3_fragment65_00013	  2e-46
+ 55-  1:	Chr1_fragment71_00037	Chr3_fragment64_00046	  4e-84
+ 55-  2:	Chr1_fragment71_00041	Chr3_fragment64_00041	  5e-44
+ 55-  3:	Chr1_fragment71_00042	Chr3_fragment64_00037	  6e-74
+ 55-  4:	Chr1_fragment71_00049	Chr3_fragment64_00032	  1e-73
+ 55-  5:	Chr1_fragment71_00052	Chr3_fragment64_00031	  3e-65
+## Alignment 56: score=383.0 e_value=8.6e-15 N=8 Chr1&Chr4 minus
+ 56-  0:	Chr1_fragment252_00037	Chr4_fragment281_00022	  1e-88
+ 56-  1:	Chr1_fragment252_00040	Chr4_fragment281_00019	  7e-80
+ 56-  2:	Chr1_fragment252_00041	Chr4_fragment281_00018	      0
+ 56-  3:	Chr1_fragment252_00043	Chr4_fragment281_00016	      0
+ 56-  4:	Chr1_fragment252_00045	Chr4_fragment281_00015	      0
+ 56-  5:	Chr1_fragment253_00008	Chr4_fragment281_00011	 2e-180
+ 56-  6:	Chr1_fragment253_00011	Chr4_fragment281_00009	  1e-66
+ 56-  7:	Chr1_fragment253_00016	Chr4_fragment281_00008	 1e-168
+## Alignment 57: score=256.0 e_value=4.9e-06 N=6 Chr1&Chr4 minus
+ 57-  0:	Chr1_fragment105_00026	Chr4_fragment143_00044	 7e-131
+ 57-  1:	Chr1_fragment105_00027	Chr4_fragment143_00042	      0
+ 57-  2:	Chr1_fragment105_00031	Chr4_fragment143_00034	      0
+ 57-  3:	Chr1_fragment106_00006	Chr4_fragment143_00019	      0
+ 57-  4:	Chr1_fragment106_00019	Chr4_fragment143_00012	      0
+ 57-  5:	Chr1_fragment106_00030	Chr4_fragment143_00004	  3e-30
+## Alignment 58: score=386.0 e_value=1.3e-11 N=8 Chr1&Chr5 minus
+ 58-  0:	Chr1_fragment347_00029	Chr5_fragment94_00050	 4e-101
+ 58-  1:	Chr1_fragment347_00030	Chr5_fragment94_00049	      0
+ 58-  2:	Chr1_fragment347_00032	Chr5_fragment94_00040	 6e-118
+ 58-  3:	Chr1_fragment347_00035	Chr5_fragment94_00037	      0
+ 58-  4:	Chr1_fragment347_00036	Chr5_fragment94_00036	  4e-98
+ 58-  5:	Chr1_fragment347_00037	Chr5_fragment94_00035	      0
+ 58-  6:	Chr1_fragment347_00038	Chr5_fragment94_00034	  2e-39
+ 58-  7:	Chr1_fragment347_00043	Chr5_fragment94_00031	      0
+## Alignment 59: score=399.0 e_value=4.2e-12 N=9 Chr1&Chr6 plus
+ 59-  0:	Chr1_fragment1_00042	Chr6_fragment125_00002	 1e-113
+ 59-  1:	Chr1_fragment1_00044	Chr6_fragment125_00004	      0
+ 59-  2:	Chr1_fragment1_00047	Chr6_fragment125_00017	  1e-31
+ 59-  3:	Chr1_fragment1_00051	Chr6_fragment125_00022	  1e-93
+ 59-  4:	Chr1_fragment1_00052	Chr6_fragment125_00026	 3e-167
+ 59-  5:	Chr1_fragment2_00002	Chr6_fragment125_00029	 9e-135
+ 59-  6:	Chr1_fragment2_00005	Chr6_fragment125_00036	  2e-44
+ 59-  7:	Chr1_fragment2_00007	Chr6_fragment125_00038	 3e-135
+ 59-  8:	Chr1_fragment3_00014	Chr6_fragment126_00016	      0
+## Alignment 60: score=729.0 e_value=6.4e-26 N=16 Chr2&Chr2 plus
+ 60-  0:	Chr2_fragment261_00018	Chr2_fragment264_00010	      0
+ 60-  1:	Chr2_fragment262_00004	Chr2_fragment264_00013	 4e-116
+ 60-  2:	Chr2_fragment262_00008	Chr2_fragment264_00015	      0
+ 60-  3:	Chr2_fragment262_00014	Chr2_fragment265_00006	      0
+ 60-  4:	Chr2_fragment262_00015	Chr2_fragment265_00007	      0
+ 60-  5:	Chr2_fragment262_00025	Chr2_fragment265_00014	 4e-158
+ 60-  6:	Chr2_fragment262_00031	Chr2_fragment265_00022	      0
+ 60-  7:	Chr2_fragment263_00006	Chr2_fragment266_00001	      0
+ 60-  8:	Chr2_fragment263_00012	Chr2_fragment266_00011	 8e-135
+ 60-  9:	Chr2_fragment263_00013	Chr2_fragment266_00012	      0
+ 60- 10:	Chr2_fragment263_00018	Chr2_fragment266_00017	  5e-65
+ 60- 11:	Chr2_fragment263_00020	Chr2_fragment266_00022	      0
+ 60- 12:	Chr2_fragment263_00024	Chr2_fragment266_00027	 5e-161
+ 60- 13:	Chr2_fragment263_00028	Chr2_fragment266_00030	 1e-122
+ 60- 14:	Chr2_fragment263_00029	Chr2_fragment266_00038	 4e-131
+ 60- 15:	Chr2_fragment263_00031	Chr2_fragment266_00043	 1e-122
+## Alignment 61: score=714.0 e_value=3e-28 N=15 Chr2&Chr2 plus
+ 61-  0:	Chr2_fragment2_00003	Chr2_fragment33_00054	  4e-75
+ 61-  1:	Chr2_fragment2_00006	Chr2_fragment33_00056	 6e-163
+ 61-  2:	Chr2_fragment2_00013	Chr2_fragment33_00060	      0
+ 61-  3:	Chr2_fragment2_00017	Chr2_fragment33_00066	 7e-161
+ 61-  4:	Chr2_fragment2_00018	Chr2_fragment33_00067	  5e-97
+ 61-  5:	Chr2_fragment2_00020	Chr2_fragment33_00068	      0
+ 61-  6:	Chr2_fragment2_00021	Chr2_fragment33_00069	 3e-137
+ 61-  7:	Chr2_fragment2_00022	Chr2_fragment33_00070	 1e-165
+ 61-  8:	Chr2_fragment2_00027	Chr2_fragment33_00073	 5e-110
+ 61-  9:	Chr2_fragment2_00029	Chr2_fragment33_00074	      0
+ 61- 10:	Chr2_fragment2_00030	Chr2_fragment33_00076	 1e-174
+ 61- 11:	Chr2_fragment2_00036	Chr2_fragment33_00079	      0
+ 61- 12:	Chr2_fragment2_00038	Chr2_fragment33_00081	      0
+ 61- 13:	Chr2_fragment2_00046	Chr2_fragment33_00087	 4e-109
+ 61- 14:	Chr2_fragment2_00048	Chr2_fragment33_00091	 3e-177
+## Alignment 62: score=597.0 e_value=3.3e-21 N=13 Chr2&Chr2 plus
+ 62-  0:	Chr2_fragment337_00086	Chr2_fragment349_00001	 9e-113
+ 62-  1:	Chr2_fragment337_00096	Chr2_fragment349_00003	 2e-118
+ 62-  2:	Chr2_fragment337_00097	Chr2_fragment349_00006	  5e-50
+ 62-  3:	Chr2_fragment337_00098	Chr2_fragment349_00010	 3e-134
+ 62-  4:	Chr2_fragment337_00108	Chr2_fragment349_00014	      0
+ 62-  5:	Chr2_fragment337_00109	Chr2_fragment349_00015	 1e-176
+ 62-  6:	Chr2_fragment337_00112	Chr2_fragment349_00018	 4e-135
+ 62-  7:	Chr2_fragment337_00116	Chr2_fragment349_00020	 2e-163
+ 62-  8:	Chr2_fragment337_00122	Chr2_fragment349_00022	      0
+ 62-  9:	Chr2_fragment337_00127	Chr2_fragment349_00026	  6e-76
+ 62- 10:	Chr2_fragment337_00131	Chr2_fragment349_00027	      0
+ 62- 11:	Chr2_fragment338_00003	Chr2_fragment349_00039	 2e-145
+ 62- 12:	Chr2_fragment338_00004	Chr2_fragment349_00041	      0
+## Alignment 63: score=469.0 e_value=4.4e-17 N=10 Chr2&Chr2 plus
+ 63-  0:	Chr2_fragment171_00036	Chr2_fragment177_00006	      0
+ 63-  1:	Chr2_fragment171_00037	Chr2_fragment177_00008	  7e-98
+ 63-  2:	Chr2_fragment171_00038	Chr2_fragment177_00009	      0
+ 63-  3:	Chr2_fragment171_00052	Chr2_fragment177_00013	      0
+ 63-  4:	Chr2_fragment171_00053	Chr2_fragment177_00014	      0
+ 63-  5:	Chr2_fragment171_00060	Chr2_fragment177_00018	 7e-173
+ 63-  6:	Chr2_fragment171_00061	Chr2_fragment177_00019	      0
+ 63-  7:	Chr2_fragment171_00065	Chr2_fragment177_00023	      0
+ 63-  8:	Chr2_fragment171_00071	Chr2_fragment177_00031	      0
+ 63-  9:	Chr2_fragment171_00073	Chr2_fragment177_00032	  4e-72
+## Alignment 64: score=365.0 e_value=1.1e-10 N=8 Chr2&Chr2 plus
+ 64-  0:	Chr2_fragment189_00003	Chr2_fragment236_00056	 4e-176
+ 64-  1:	Chr2_fragment189_00004	Chr2_fragment236_00060	 1e-142
+ 64-  2:	Chr2_fragment189_00007	Chr2_fragment236_00061	      0
+ 64-  3:	Chr2_fragment189_00009	Chr2_fragment236_00065	      0
+ 64-  4:	Chr2_fragment189_00010	Chr2_fragment236_00066	 3e-156
+ 64-  5:	Chr2_fragment189_00015	Chr2_fragment236_00071	      0
+ 64-  6:	Chr2_fragment189_00022	Chr2_fragment236_00084	 1e-142
+ 64-  7:	Chr2_fragment189_00033	Chr2_fragment236_00088	      0
+## Alignment 65: score=345.0 e_value=6.9e-09 N=8 Chr2&Chr2 plus
+ 65-  0:	Chr2_fragment166_00001	Chr2_fragment167_00004	      0
+ 65-  1:	Chr2_fragment166_00011	Chr2_fragment167_00016	      0
+ 65-  2:	Chr2_fragment166_00013	Chr2_fragment167_00017	      0
+ 65-  3:	Chr2_fragment166_00017	Chr2_fragment167_00032	      0
+ 65-  4:	Chr2_fragment166_00027	Chr2_fragment167_00043	 9e-120
+ 65-  5:	Chr2_fragment166_00034	Chr2_fragment168_00009	  4e-90
+ 65-  6:	Chr2_fragment166_00037	Chr2_fragment168_00013	      0
+ 65-  7:	Chr2_fragment166_00044	Chr2_fragment168_00023	 2e-128
+## Alignment 66: score=343.0 e_value=0 N=8 Chr2&Chr2 plus
+ 66-  0:	Chr2_fragment369_00042	Chr2_fragment371_00002	  2e-78
+ 66-  1:	Chr2_fragment369_00047	Chr2_fragment371_00003	  5e-64
+ 66-  2:	Chr2_fragment369_00048	Chr2_fragment371_00013	  1e-72
+ 66-  3:	Chr2_fragment369_00058	Chr2_fragment371_00018	      0
+ 66-  4:	Chr2_fragment369_00063	Chr2_fragment372_00010	  5e-79
+ 66-  5:	Chr2_fragment369_00064	Chr2_fragment372_00011	  2e-44
+ 66-  6:	Chr2_fragment369_00067	Chr2_fragment372_00018	  6e-35
+ 66-  7:	Chr2_fragment370_00007	Chr2_fragment372_00035	 1e-165
+## Alignment 67: score=321.0 e_value=2.5e-06 N=7 Chr2&Chr2 plus
+ 67-  0:	Chr2_fragment30_00008	Chr2_fragment36_00001	  2e-99
+ 67-  1:	Chr2_fragment30_00009	Chr2_fragment36_00006	 6e-169
+ 67-  2:	Chr2_fragment30_00010	Chr2_fragment36_00009	      0
+ 67-  3:	Chr2_fragment30_00026	Chr2_fragment36_00013	      0
+ 67-  4:	Chr2_fragment30_00028	Chr2_fragment36_00017	  3e-62
+ 67-  5:	Chr2_fragment30_00030	Chr2_fragment36_00020	      0
+ 67-  6:	Chr2_fragment30_00035	Chr2_fragment36_00022	      0
+## Alignment 68: score=291.0 e_value=8.1e-07 N=6 Chr2&Chr2 plus
+ 68-  0:	Chr2_fragment319_00034	Chr2_fragment330_00049	  5e-62
+ 68-  1:	Chr2_fragment320_00002	Chr2_fragment330_00052	      0
+ 68-  2:	Chr2_fragment320_00004	Chr2_fragment330_00055	 3e-139
+ 68-  3:	Chr2_fragment320_00005	Chr2_fragment330_00057	 9e-124
+ 68-  4:	Chr2_fragment320_00006	Chr2_fragment330_00058	 3e-139
+ 68-  5:	Chr2_fragment320_00009	Chr2_fragment330_00061	  5e-86
+## Alignment 69: score=264.0 e_value=1.2e-06 N=6 Chr2&Chr2 plus
+ 69-  0:	Chr2_fragment13_00058	Chr2_fragment17_00001	      0
+ 69-  1:	Chr2_fragment13_00071	Chr2_fragment17_00017	      0
+ 69-  2:	Chr2_fragment13_00080	Chr2_fragment17_00020	  2e-80
+ 69-  3:	Chr2_fragment13_00083	Chr2_fragment17_00021	 3e-115
+ 69-  4:	Chr2_fragment13_00087	Chr2_fragment17_00022	      0
+ 69-  5:	Chr2_fragment13_00095	Chr2_fragment17_00024	      0
+## Alignment 70: score=263.0 e_value=4.3e-08 N=6 Chr2&Chr2 plus
+ 70-  0:	Chr2_fragment273_00009	Chr2_fragment277_00084	      0
+ 70-  1:	Chr2_fragment273_00026	Chr2_fragment279_00001	 5e-110
+ 70-  2:	Chr2_fragment273_00029	Chr2_fragment279_00009	 2e-108
+ 70-  3:	Chr2_fragment273_00030	Chr2_fragment279_00010	  1e-79
+ 70-  4:	Chr2_fragment273_00033	Chr2_fragment279_00012	  9e-68
+ 70-  5:	Chr2_fragment273_00040	Chr2_fragment279_00019	 1e-126
+## Alignment 71: score=255.0 e_value=6.8e-06 N=6 Chr2&Chr2 plus
+ 71-  0:	Chr2_fragment54_00003	Chr2_fragment55_00005	      0
+ 71-  1:	Chr2_fragment54_00004	Chr2_fragment55_00006	  3e-91
+ 71-  2:	Chr2_fragment54_00009	Chr2_fragment55_00009	  2e-53
+ 71-  3:	Chr2_fragment54_00010	Chr2_fragment55_00011	 1e-102
+ 71-  4:	Chr2_fragment54_00031	Chr2_fragment56_00006	      0
+ 71-  5:	Chr2_fragment54_00049	Chr2_fragment56_00019	      0
+## Alignment 72: score=860.0 e_value=9.4e-31 N=19 Chr2&Chr2 minus
+ 72-  0:	Chr2_fragment192_00001	Chr2_fragment200_00062	 2e-156
+ 72-  1:	Chr2_fragment192_00016	Chr2_fragment200_00053	 3e-142
+ 72-  2:	Chr2_fragment192_00027	Chr2_fragment200_00050	      0
+ 72-  3:	Chr2_fragment192_00031	Chr2_fragment200_00047	 4e-139
+ 72-  4:	Chr2_fragment192_00041	Chr2_fragment200_00042	      0
+ 72-  5:	Chr2_fragment192_00042	Chr2_fragment200_00041	      0
+ 72-  6:	Chr2_fragment192_00044	Chr2_fragment200_00037	 2e-129
+ 72-  7:	Chr2_fragment192_00046	Chr2_fragment200_00024	  1e-95
+ 72-  8:	Chr2_fragment192_00054	Chr2_fragment200_00021	 2e-140
+ 72-  9:	Chr2_fragment192_00061	Chr2_fragment200_00015	  1e-95
+ 72- 10:	Chr2_fragment192_00063	Chr2_fragment200_00011	      0
+ 72- 11:	Chr2_fragment192_00066	Chr2_fragment200_00009	      0
+ 72- 12:	Chr2_fragment192_00067	Chr2_fragment200_00008	  2e-73
+ 72- 13:	Chr2_fragment192_00068	Chr2_fragment200_00006	      0
+ 72- 14:	Chr2_fragment192_00070	Chr2_fragment200_00002	      0
+ 72- 15:	Chr2_fragment192_00073	Chr2_fragment199_00014	  1e-66
+ 72- 16:	Chr2_fragment192_00075	Chr2_fragment199_00010	      0
+ 72- 17:	Chr2_fragment193_00008	Chr2_fragment199_00002	  4e-82
+ 72- 18:	Chr2_fragment194_00001	Chr2_fragment198_00006	      0
+## Alignment 73: score=832.0 e_value=4.9e-41 N=19 Chr2&Chr2 minus
+ 73-  0:	Chr2_fragment272_00001	Chr2_fragment281_00025	 7e-177
+ 73-  1:	Chr2_fragment272_00005	Chr2_fragment281_00019	      0
+ 73-  2:	Chr2_fragment272_00011	Chr2_fragment281_00007	      0
+ 73-  3:	Chr2_fragment272_00013	Chr2_fragment281_00006	 5e-122
+ 73-  4:	Chr2_fragment272_00014	Chr2_fragment281_00005	  5e-90
+ 73-  5:	Chr2_fragment272_00016	Chr2_fragment281_00003	 4e-119
+ 73-  6:	Chr2_fragment272_00017	Chr2_fragment280_00079	      0
+ 73-  7:	Chr2_fragment272_00018	Chr2_fragment280_00078	  1e-75
+ 73-  8:	Chr2_fragment272_00021	Chr2_fragment280_00077	  5e-98
+ 73-  9:	Chr2_fragment272_00024	Chr2_fragment280_00076	 4e-138
+ 73- 10:	Chr2_fragment272_00029	Chr2_fragment280_00065	 6e-174
+ 73- 11:	Chr2_fragment272_00030	Chr2_fragment280_00063	      0
+ 73- 12:	Chr2_fragment272_00033	Chr2_fragment280_00055	 4e-166
+ 73- 13:	Chr2_fragment273_00002	Chr2_fragment280_00032	      0
+ 73- 14:	Chr2_fragment273_00018	Chr2_fragment280_00015	  8e-85
+ 73- 15:	Chr2_fragment273_00020	Chr2_fragment280_00013	 3e-115
+ 73- 16:	Chr2_fragment273_00026	Chr2_fragment279_00022	 2e-142
+ 73- 17:	Chr2_fragment273_00033	Chr2_fragment279_00021	  8e-66
+ 73- 18:	Chr2_fragment273_00040	Chr2_fragment279_00012	 4e-121
+## Alignment 74: score=754.0 e_value=2.3e-33 N=16 Chr2&Chr2 minus
+ 74-  0:	Chr2_fragment46_00082	Chr2_fragment50_00049	      0
+ 74-  1:	Chr2_fragment46_00084	Chr2_fragment50_00042	 2e-162
+ 74-  2:	Chr2_fragment47_00002	Chr2_fragment50_00033	      0
+ 74-  3:	Chr2_fragment47_00008	Chr2_fragment50_00025	      0
+ 74-  4:	Chr2_fragment47_00011	Chr2_fragment50_00021	  2e-95
+ 74-  5:	Chr2_fragment47_00012	Chr2_fragment50_00020	      0
+ 74-  6:	Chr2_fragment47_00014	Chr2_fragment50_00016	      0
+ 74-  7:	Chr2_fragment47_00016	Chr2_fragment50_00007	 6e-133
+ 74-  8:	Chr2_fragment47_00017	Chr2_fragment50_00006	 6e-119
+ 74-  9:	Chr2_fragment47_00021	Chr2_fragment50_00002	      0
+ 74- 10:	Chr2_fragment47_00023	Chr2_fragment50_00001	 2e-138
+ 74- 11:	Chr2_fragment47_00024	Chr2_fragment49_00022	 2e-151
+ 74- 12:	Chr2_fragment47_00026	Chr2_fragment49_00021	  3e-81
+ 74- 13:	Chr2_fragment47_00027	Chr2_fragment49_00019	 1e-118
+ 74- 14:	Chr2_fragment47_00028	Chr2_fragment49_00017	      0
+ 74- 15:	Chr2_fragment47_00033	Chr2_fragment49_00016	      0
+## Alignment 75: score=649.0 e_value=5.2e-25 N=15 Chr2&Chr2 minus
+ 75-  0:	Chr2_fragment89_00001	Chr2_fragment99_00031	 5e-125
+ 75-  1:	Chr2_fragment89_00012	Chr2_fragment99_00027	      0
+ 75-  2:	Chr2_fragment89_00018	Chr2_fragment99_00023	      0
+ 75-  3:	Chr2_fragment89_00032	Chr2_fragment99_00006	      0
+ 75-  4:	Chr2_fragment89_00034	Chr2_fragment99_00005	      0
+ 75-  5:	Chr2_fragment89_00044	Chr2_fragment97_00016	      0
+ 75-  6:	Chr2_fragment89_00047	Chr2_fragment97_00011	      0
+ 75-  7:	Chr2_fragment89_00048	Chr2_fragment97_00009	      0
+ 75-  8:	Chr2_fragment89_00050	Chr2_fragment97_00003	      0
+ 75-  9:	Chr2_fragment89_00068	Chr2_fragment96_00012	      0
+ 75- 10:	Chr2_fragment89_00072	Chr2_fragment96_00010	      0
+ 75- 11:	Chr2_fragment89_00085	Chr2_fragment96_00005	 2e-158
+ 75- 12:	Chr2_fragment89_00086	Chr2_fragment96_00004	  6e-86
+ 75- 13:	Chr2_fragment89_00087	Chr2_fragment96_00003	      0
+ 75- 14:	Chr2_fragment89_00090	Chr2_fragment96_00001	 1e-132
+## Alignment 76: score=628.0 e_value=3.3e-24 N=13 Chr2&Chr2 minus
+ 76-  0:	Chr2_fragment48_00009	Chr2_fragment59_00029	 4e-103
+ 76-  1:	Chr2_fragment48_00010	Chr2_fragment59_00028	  1e-82
+ 76-  2:	Chr2_fragment48_00011	Chr2_fragment59_00027	  8e-71
+ 76-  3:	Chr2_fragment48_00013	Chr2_fragment59_00023	      0
+ 76-  4:	Chr2_fragment48_00016	Chr2_fragment59_00021	 4e-120
+ 76-  5:	Chr2_fragment48_00021	Chr2_fragment59_00018	 9e-174
+ 76-  6:	Chr2_fragment48_00023	Chr2_fragment59_00016	  6e-94
+ 76-  7:	Chr2_fragment48_00024	Chr2_fragment59_00015	 2e-105
+ 76-  8:	Chr2_fragment48_00025	Chr2_fragment59_00014	  4e-69
+ 76-  9:	Chr2_fragment48_00026	Chr2_fragment59_00013	  3e-74
+ 76- 10:	Chr2_fragment48_00035	Chr2_fragment59_00006	      0
+ 76- 11:	Chr2_fragment48_00039	Chr2_fragment59_00002	  7e-55
+ 76- 12:	Chr2_fragment48_00040	Chr2_fragment59_00001	 6e-159
+## Alignment 77: score=518.0 e_value=4.1e-17 N=11 Chr2&Chr2 minus
+ 77-  0:	Chr2_fragment252_00050	Chr2_fragment252_00253	      0
+ 77-  1:	Chr2_fragment252_00051	Chr2_fragment252_00252	 2e-147
+ 77-  2:	Chr2_fragment252_00057	Chr2_fragment252_00243	 1e-176
+ 77-  3:	Chr2_fragment252_00061	Chr2_fragment252_00242	      0
+ 77-  4:	Chr2_fragment252_00062	Chr2_fragment252_00240	      0
+ 77-  5:	Chr2_fragment252_00066	Chr2_fragment252_00235	      0
+ 77-  6:	Chr2_fragment252_00067	Chr2_fragment252_00234	      0
+ 77-  7:	Chr2_fragment252_00071	Chr2_fragment252_00230	      0
+ 77-  8:	Chr2_fragment252_00072	Chr2_fragment252_00229	 2e-128
+ 77-  9:	Chr2_fragment252_00076	Chr2_fragment252_00225	      0
+ 77- 10:	Chr2_fragment252_00080	Chr2_fragment252_00214	      0
+## Alignment 78: score=489.0 e_value=5.7e-15 N=11 Chr2&Chr2 minus
+ 78-  0:	Chr2_fragment3_00003	Chr2_fragment32_00055	      0
+ 78-  1:	Chr2_fragment3_00009	Chr2_fragment32_00047	 5e-124
+ 78-  2:	Chr2_fragment3_00010	Chr2_fragment32_00041	      0
+ 78-  3:	Chr2_fragment3_00012	Chr2_fragment32_00038	      0
+ 78-  4:	Chr2_fragment3_00015	Chr2_fragment32_00036	      0
+ 78-  5:	Chr2_fragment3_00021	Chr2_fragment32_00034	      0
+ 78-  6:	Chr2_fragment3_00034	Chr2_fragment32_00030	      0
+ 78-  7:	Chr2_fragment3_00038	Chr2_fragment32_00025	      0
+ 78-  8:	Chr2_fragment3_00044	Chr2_fragment32_00005	 2e-168
+ 78-  9:	Chr2_fragment3_00046	Chr2_fragment32_00004	      0
+ 78- 10:	Chr2_fragment4_00003	Chr2_fragment31_00003	      0
+## Alignment 79: score=386.0 e_value=9.7e-08 N=9 Chr2&Chr2 minus
+ 79-  0:	Chr2_fragment339_00056	Chr2_fragment385_00017	      0
+ 79-  1:	Chr2_fragment339_00069	Chr2_fragment385_00009	      0
+ 79-  2:	Chr2_fragment340_00005	Chr2_fragment383_00033	 3e-141
+ 79-  3:	Chr2_fragment340_00016	Chr2_fragment383_00027	      0
+ 79-  4:	Chr2_fragment340_00020	Chr2_fragment383_00024	      0
+ 79-  5:	Chr2_fragment340_00024	Chr2_fragment383_00022	      0
+ 79-  6:	Chr2_fragment340_00029	Chr2_fragment383_00019	  1e-60
+ 79-  7:	Chr2_fragment340_00033	Chr2_fragment383_00006	      0
+ 79-  8:	Chr2_fragment340_00037	Chr2_fragment383_00002	      0
+## Alignment 80: score=375.0 e_value=3.6e-10 N=9 Chr2&Chr2 minus
+ 80-  0:	Chr2_fragment274_00023	Chr2_fragment277_00098	      0
+ 80-  1:	Chr2_fragment274_00030	Chr2_fragment277_00090	      0
+ 80-  2:	Chr2_fragment274_00042	Chr2_fragment277_00075	 3e-169
+ 80-  3:	Chr2_fragment274_00046	Chr2_fragment277_00067	      0
+ 80-  4:	Chr2_fragment274_00049	Chr2_fragment277_00062	      0
+ 80-  5:	Chr2_fragment274_00051	Chr2_fragment277_00058	 2e-134
+ 80-  6:	Chr2_fragment274_00056	Chr2_fragment277_00053	 1e-108
+ 80-  7:	Chr2_fragment277_00001	Chr2_fragment277_00028	      0
+ 80-  8:	Chr2_fragment277_00002	Chr2_fragment277_00015	  5e-72
+## Alignment 81: score=373.0 e_value=1e-09 N=8 Chr2&Chr2 minus
+ 81-  0:	Chr2_fragment114_00032	Chr2_fragment114_00106	      0
+ 81-  1:	Chr2_fragment114_00034	Chr2_fragment114_00105	  2e-84
+ 81-  2:	Chr2_fragment114_00039	Chr2_fragment114_00103	      0
+ 81-  3:	Chr2_fragment114_00040	Chr2_fragment114_00102	      0
+ 81-  4:	Chr2_fragment114_00060	Chr2_fragment114_00089	  7e-68
+ 81-  5:	Chr2_fragment114_00061	Chr2_fragment114_00088	  3e-67
+ 81-  6:	Chr2_fragment114_00063	Chr2_fragment114_00086	 5e-102
+ 81-  7:	Chr2_fragment114_00066	Chr2_fragment114_00085	 4e-134
+## Alignment 82: score=371.0 e_value=1.1e-08 N=8 Chr2&Chr2 minus
+ 82-  0:	Chr2_fragment188_00006	Chr2_fragment233_00064	 4e-100
+ 82-  1:	Chr2_fragment188_00007	Chr2_fragment233_00063	      0
+ 82-  2:	Chr2_fragment188_00009	Chr2_fragment233_00060	      0
+ 82-  3:	Chr2_fragment188_00013	Chr2_fragment233_00058	 2e-120
+ 82-  4:	Chr2_fragment188_00021	Chr2_fragment233_00054	      0
+ 82-  5:	Chr2_fragment188_00024	Chr2_fragment233_00051	 9e-144
+ 82-  6:	Chr2_fragment188_00026	Chr2_fragment233_00050	 3e-175
+ 82-  7:	Chr2_fragment188_00030	Chr2_fragment233_00035	      0
+## Alignment 83: score=347.0 e_value=1.3e-07 N=8 Chr2&Chr2 minus
+ 83-  0:	Chr2_fragment301_00005	Chr2_fragment337_00036	  1e-34
+ 83-  1:	Chr2_fragment301_00008	Chr2_fragment337_00032	      0
+ 83-  2:	Chr2_fragment301_00026	Chr2_fragment337_00025	      0
+ 83-  3:	Chr2_fragment301_00034	Chr2_fragment337_00014	      0
+ 83-  4:	Chr2_fragment301_00035	Chr2_fragment337_00008	      0
+ 83-  5:	Chr2_fragment301_00041	Chr2_fragment337_00006	      0
+ 83-  6:	Chr2_fragment301_00043	Chr2_fragment336_00025	      0
+ 83-  7:	Chr2_fragment302_00001	Chr2_fragment336_00021	      0
+## Alignment 84: score=309.0 e_value=0 N=7 Chr2&Chr2 minus
+ 84-  0:	Chr2_fragment61_00062	Chr2_fragment62_00063	      0
+ 84-  1:	Chr2_fragment61_00070	Chr2_fragment62_00056	 5e-178
+ 84-  2:	Chr2_fragment61_00071	Chr2_fragment62_00055	 6e-177
+ 84-  3:	Chr2_fragment61_00078	Chr2_fragment62_00053	  6e-81
+ 84-  4:	Chr2_fragment61_00079	Chr2_fragment62_00052	      0
+ 84-  5:	Chr2_fragment62_00022	Chr2_fragment62_00040	  2e-91
+ 84-  6:	Chr2_fragment62_00026	Chr2_fragment62_00033	  8e-73
+## Alignment 85: score=293.0 e_value=1.1e-10 N=7 Chr2&Chr2 minus
+ 85-  0:	Chr2_fragment341_00036	Chr2_fragment346_00002	      0
+ 85-  1:	Chr2_fragment342_00005	Chr2_fragment344_00020	  6e-75
+ 85-  2:	Chr2_fragment342_00006	Chr2_fragment344_00019	      0
+ 85-  3:	Chr2_fragment342_00008	Chr2_fragment344_00015	  5e-66
+ 85-  4:	Chr2_fragment342_00012	Chr2_fragment344_00008	      0
+ 85-  5:	Chr2_fragment342_00023	Chr2_fragment343_00023	 4e-121
+ 85-  6:	Chr2_fragment343_00016	Chr2_fragment343_00024	      0
+## Alignment 86: score=263.0 e_value=1.7e-08 N=6 Chr2&Chr2 minus
+ 86-  0:	Chr2_fragment210_00085	Chr2_fragment211_00047	      0
+ 86-  1:	Chr2_fragment210_00086	Chr2_fragment211_00046	 2e-117
+ 86-  2:	Chr2_fragment210_00090	Chr2_fragment211_00042	 1e-133
+ 86-  3:	Chr2_fragment210_00092	Chr2_fragment211_00037	      0
+ 86-  4:	Chr2_fragment210_00093	Chr2_fragment211_00024	  4e-84
+ 86-  5:	Chr2_fragment211_00015	Chr2_fragment211_00016	      0
+## Alignment 87: score=873.0 e_value=9.2e-35 N=20 Chr2&Chr3 plus
+ 87-  0:	Chr2_fragment321_00008	Chr3_fragment348_00014	      0
+ 87-  1:	Chr2_fragment321_00017	Chr3_fragment349_00007	      0
+ 87-  2:	Chr2_fragment322_00001	Chr3_fragment349_00012	 7e-134
+ 87-  3:	Chr2_fragment322_00004	Chr3_fragment349_00015	  7e-40
+ 87-  4:	Chr2_fragment322_00011	Chr3_fragment349_00021	  4e-22
+ 87-  5:	Chr2_fragment322_00026	Chr3_fragment349_00034	      0
+ 87-  6:	Chr2_fragment322_00035	Chr3_fragment349_00038	  5e-63
+ 87-  7:	Chr2_fragment322_00054	Chr3_fragment349_00046	 7e-135
+ 87-  8:	Chr2_fragment322_00057	Chr3_fragment349_00047	 1e-108
+ 87-  9:	Chr2_fragment322_00059	Chr3_fragment349_00050	 4e-100
+ 87- 10:	Chr2_fragment322_00071	Chr3_fragment350_00003	      0
+ 87- 11:	Chr2_fragment323_00003	Chr3_fragment350_00005	      0
+ 87- 12:	Chr2_fragment323_00008	Chr3_fragment350_00010	  9e-83
+ 87- 13:	Chr2_fragment323_00017	Chr3_fragment350_00017	 2e-101
+ 87- 14:	Chr2_fragment323_00024	Chr3_fragment350_00027	 1e-169
+ 87- 15:	Chr2_fragment323_00028	Chr3_fragment350_00029	 3e-137
+ 87- 16:	Chr2_fragment324_00003	Chr3_fragment350_00030	  5e-28
+ 87- 17:	Chr2_fragment324_00004	Chr3_fragment350_00032	  4e-27
+ 87- 18:	Chr2_fragment324_00005	Chr3_fragment350_00033	  3e-33
+ 87- 19:	Chr2_fragment324_00018	Chr3_fragment350_00039	 5e-135
+## Alignment 88: score=433.0 e_value=8.1e-13 N=10 Chr2&Chr3 plus
+ 88-  0:	Chr2_fragment364_00003	Chr3_fragment354_00025	 7e-137
+ 88-  1:	Chr2_fragment364_00013	Chr3_fragment354_00029	  6e-99
+ 88-  2:	Chr2_fragment364_00021	Chr3_fragment354_00037	  9e-13
+ 88-  3:	Chr2_fragment364_00028	Chr3_fragment355_00004	  2e-60
+ 88-  4:	Chr2_fragment365_00001	Chr3_fragment355_00007	 3e-132
+ 88-  5:	Chr2_fragment365_00002	Chr3_fragment355_00009	 6e-101
+ 88-  6:	Chr2_fragment365_00009	Chr3_fragment355_00022	 7e-125
+ 88-  7:	Chr2_fragment365_00026	Chr3_fragment355_00029	 2e-171
+ 88-  8:	Chr2_fragment366_00003	Chr3_fragment355_00038	      0
+ 88-  9:	Chr2_fragment366_00009	Chr3_fragment355_00041	      0
+## Alignment 89: score=403.0 e_value=1.1e-13 N=10 Chr2&Chr3 plus
+ 89-  0:	Chr2_fragment291_00085	Chr3_fragment326_00021	  3e-58
+ 89-  1:	Chr2_fragment292_00006	Chr3_fragment327_00004	 1e-173
+ 89-  2:	Chr2_fragment292_00016	Chr3_fragment327_00007	      0
+ 89-  3:	Chr2_fragment292_00021	Chr3_fragment327_00010	  4e-86
+ 89-  4:	Chr2_fragment292_00036	Chr3_fragment327_00012	 8e-113
+ 89-  5:	Chr2_fragment292_00050	Chr3_fragment327_00014	      0
+ 89-  6:	Chr2_fragment292_00060	Chr3_fragment327_00020	      0
+ 89-  7:	Chr2_fragment292_00073	Chr3_fragment328_00004	 4e-115
+ 89-  8:	Chr2_fragment293_00008	Chr3_fragment328_00005	  3e-75
+ 89-  9:	Chr2_fragment293_00012	Chr3_fragment328_00007	 6e-114
+## Alignment 90: score=402.0 e_value=9.1e-12 N=10 Chr2&Chr3 plus
+ 90-  0:	Chr2_fragment333_00015	Chr3_fragment345_00077	  5e-13
+ 90-  1:	Chr2_fragment333_00024	Chr3_fragment346_00002	 1e-167
+ 90-  2:	Chr2_fragment334_00005	Chr3_fragment346_00015	      0
+ 90-  3:	Chr2_fragment335_00005	Chr3_fragment346_00018	      0
+ 90-  4:	Chr2_fragment335_00019	Chr3_fragment346_00020	  4e-98
+ 90-  5:	Chr2_fragment335_00032	Chr3_fragment346_00021	 9e-173
+ 90-  6:	Chr2_fragment336_00008	Chr3_fragment346_00026	  1e-52
+ 90-  7:	Chr2_fragment336_00021	Chr3_fragment346_00037	      0
+ 90-  8:	Chr2_fragment337_00006	Chr3_fragment346_00042	      0
+ 90-  9:	Chr2_fragment337_00008	Chr3_fragment346_00056	  7e-96
+## Alignment 91: score=381.0 e_value=2.2e-10 N=9 Chr2&Chr3 plus
+ 91-  0:	Chr2_fragment288_00030	Chr3_fragment324_00055	      0
+ 91-  1:	Chr2_fragment289_00001	Chr3_fragment324_00060	  6e-69
+ 91-  2:	Chr2_fragment289_00007	Chr3_fragment324_00067	 1e-151
+ 91-  3:	Chr2_fragment289_00027	Chr3_fragment324_00070	      0
+ 91-  4:	Chr2_fragment289_00031	Chr3_fragment324_00075	      0
+ 91-  5:	Chr2_fragment289_00044	Chr3_fragment325_00003	 3e-104
+ 91-  6:	Chr2_fragment289_00047	Chr3_fragment325_00006	      0
+ 91-  7:	Chr2_fragment289_00054	Chr3_fragment325_00009	 1e-105
+ 91-  8:	Chr2_fragment289_00061	Chr3_fragment325_00013	      0
+## Alignment 92: score=327.0 e_value=4.3e-08 N=8 Chr2&Chr3 plus
+ 92-  0:	Chr2_fragment181_00031	Chr3_fragment306_00011	  4e-73
+ 92-  1:	Chr2_fragment181_00036	Chr3_fragment306_00015	      0
+ 92-  2:	Chr2_fragment181_00056	Chr3_fragment306_00040	  2e-87
+ 92-  3:	Chr2_fragment181_00062	Chr3_fragment306_00045	  4e-76
+ 92-  4:	Chr2_fragment181_00071	Chr3_fragment306_00050	      0
+ 92-  5:	Chr2_fragment182_00010	Chr3_fragment306_00051	  2e-36
+ 92-  6:	Chr2_fragment182_00012	Chr3_fragment306_00058	      0
+ 92-  7:	Chr2_fragment182_00022	Chr3_fragment306_00067	  3e-26
+## Alignment 93: score=309.0 e_value=3.3e-07 N=7 Chr2&Chr3 plus
+ 93-  0:	Chr2_fragment366_00036	Chr3_fragment356_00006	      0
+ 93-  1:	Chr2_fragment366_00039	Chr3_fragment356_00009	      0
+ 93-  2:	Chr2_fragment368_00004	Chr3_fragment356_00012	      0
+ 93-  3:	Chr2_fragment368_00008	Chr3_fragment357_00003	  5e-72
+ 93-  4:	Chr2_fragment368_00013	Chr3_fragment357_00013	      0
+ 93-  5:	Chr2_fragment368_00014	Chr3_fragment357_00018	 6e-158
+ 93-  6:	Chr2_fragment369_00005	Chr3_fragment359_00003	  1e-69
+## Alignment 94: score=305.0 e_value=2.8e-08 N=7 Chr2&Chr3 plus
+ 94-  0:	Chr2_fragment179_00008	Chr3_fragment270_00057	  6e-74
+ 94-  1:	Chr2_fragment179_00031	Chr3_fragment270_00062	      0
+ 94-  2:	Chr2_fragment179_00034	Chr3_fragment270_00066	      0
+ 94-  3:	Chr2_fragment179_00035	Chr3_fragment270_00067	      0
+ 94-  4:	Chr2_fragment179_00037	Chr3_fragment270_00069	  1e-52
+ 94-  5:	Chr2_fragment179_00043	Chr3_fragment270_00070	  3e-59
+ 94-  6:	Chr2_fragment179_00058	Chr3_fragment271_00004	 2e-104
+## Alignment 95: score=277.0 e_value=3.3e-06 N=7 Chr2&Chr3 plus
+ 95-  0:	Chr2_fragment155_00033	Chr3_fragment265_00032	  4e-40
+ 95-  1:	Chr2_fragment155_00034	Chr3_fragment265_00051	      0
+ 95-  2:	Chr2_fragment155_00037	Chr3_fragment265_00053	  4e-51
+ 95-  3:	Chr2_fragment155_00043	Chr3_fragment265_00056	      0
+ 95-  4:	Chr2_fragment155_00065	Chr3_fragment266_00003	  1e-93
+ 95-  5:	Chr2_fragment155_00077	Chr3_fragment267_00006	 3e-111
+ 95-  6:	Chr2_fragment156_00007	Chr3_fragment267_00023	      0
+## Alignment 96: score=267.0 e_value=8.6e-09 N=7 Chr2&Chr3 plus
+ 96-  0:	Chr2_fragment257_00016	Chr3_fragment320_00092	  2e-43
+ 96-  1:	Chr2_fragment257_00023	Chr3_fragment320_00093	  5e-57
+ 96-  2:	Chr2_fragment258_00013	Chr3_fragment321_00003	      0
+ 96-  3:	Chr2_fragment258_00018	Chr3_fragment321_00006	 1e-126
+ 96-  4:	Chr2_fragment261_00001	Chr3_fragment321_00015	  7e-64
+ 96-  5:	Chr2_fragment261_00018	Chr3_fragment321_00016	 8e-132
+ 96-  6:	Chr2_fragment262_00025	Chr3_fragment321_00039	  2e-12
+## Alignment 97: score=559.0 e_value=8.6e-19 N=15 Chr2&Chr3 minus
+ 97-  0:	Chr2_fragment337_00051	Chr3_fragment333_00030	  3e-18
+ 97-  1:	Chr2_fragment337_00064	Chr3_fragment333_00024	  2e-81
+ 97-  2:	Chr2_fragment337_00089	Chr3_fragment333_00010	 8e-103
+ 97-  3:	Chr2_fragment337_00099	Chr3_fragment333_00004	 6e-101
+ 97-  4:	Chr2_fragment337_00122	Chr3_fragment332_00068	      0
+ 97-  5:	Chr2_fragment337_00127	Chr3_fragment332_00067	  7e-59
+ 97-  6:	Chr2_fragment338_00003	Chr3_fragment332_00060	 1e-146
+ 97-  7:	Chr2_fragment338_00015	Chr3_fragment332_00056	  2e-64
+ 97-  8:	Chr2_fragment338_00025	Chr3_fragment332_00055	  8e-90
+ 97-  9:	Chr2_fragment338_00042	Chr3_fragment332_00052	      0
+ 97- 10:	Chr2_fragment339_00001	Chr3_fragment332_00045	 1e-115
+ 97- 11:	Chr2_fragment339_00023	Chr3_fragment332_00039	      0
+ 97- 12:	Chr2_fragment339_00031	Chr3_fragment332_00021	  5e-70
+ 97- 13:	Chr2_fragment339_00052	Chr3_fragment332_00013	 8e-151
+ 97- 14:	Chr2_fragment339_00061	Chr3_fragment332_00012	 8e-136
+## Alignment 98: score=553.0 e_value=3.9e-19 N=13 Chr2&Chr3 minus
+ 98-  0:	Chr2_fragment313_00011	Chr3_fragment339_00012	      0
+ 98-  1:	Chr2_fragment313_00017	Chr3_fragment339_00009	      0
+ 98-  2:	Chr2_fragment313_00025	Chr3_fragment339_00007	  5e-93
+ 98-  3:	Chr2_fragment313_00026	Chr3_fragment339_00006	 2e-139
+ 98-  4:	Chr2_fragment314_00005	Chr3_fragment338_00024	      0
+ 98-  5:	Chr2_fragment315_00011	Chr3_fragment338_00012	      0
+ 98-  6:	Chr2_fragment315_00022	Chr3_fragment338_00003	      0
+ 98-  7:	Chr2_fragment315_00023	Chr3_fragment337_00045	  2e-29
+ 98-  8:	Chr2_fragment317_00005	Chr3_fragment337_00043	  4e-46
+ 98-  9:	Chr2_fragment317_00010	Chr3_fragment337_00032	      0
+ 98- 10:	Chr2_fragment317_00021	Chr3_fragment337_00025	      0
+ 98- 11:	Chr2_fragment317_00031	Chr3_fragment337_00021	 2e-169
+ 98- 12:	Chr2_fragment317_00037	Chr3_fragment337_00020	  5e-29
+## Alignment 99: score=431.0 e_value=1.3e-11 N=10 Chr2&Chr3 minus
+ 99-  0:	Chr2_fragment236_00017	Chr3_fragment300_00138	  1e-37
+ 99-  1:	Chr2_fragment236_00019	Chr3_fragment300_00136	      0
+ 99-  2:	Chr2_fragment236_00025	Chr3_fragment300_00125	 4e-100
+ 99-  3:	Chr2_fragment236_00030	Chr3_fragment300_00121	      0
+ 99-  4:	Chr2_fragment236_00037	Chr3_fragment300_00113	      0
+ 99-  5:	Chr2_fragment236_00054	Chr3_fragment300_00103	 4e-154
+ 99-  6:	Chr2_fragment236_00061	Chr3_fragment300_00097	  5e-06
+ 99-  7:	Chr2_fragment236_00066	Chr3_fragment300_00094	 6e-157
+ 99-  8:	Chr2_fragment236_00071	Chr3_fragment300_00093	  7e-85
+ 99-  9:	Chr2_fragment236_00088	Chr3_fragment300_00088	      0
+## Alignment 100: score=383.0 e_value=5.6e-11 N=9 Chr2&Chr3 minus
+100-  0:	Chr2_fragment308_00002	Chr3_fragment343_00017	      0
+100-  1:	Chr2_fragment308_00009	Chr3_fragment343_00013	  6e-19
+100-  2:	Chr2_fragment308_00019	Chr3_fragment343_00003	  2e-84
+100-  3:	Chr2_fragment309_00014	Chr3_fragment342_00051	  3e-62
+100-  4:	Chr2_fragment309_00025	Chr3_fragment342_00050	  7e-85
+100-  5:	Chr2_fragment309_00028	Chr3_fragment342_00047	  6e-88
+100-  6:	Chr2_fragment309_00029	Chr3_fragment342_00044	  2e-96
+100-  7:	Chr2_fragment309_00037	Chr3_fragment342_00037	  7e-28
+100-  8:	Chr2_fragment309_00048	Chr3_fragment342_00032	 8e-112
+## Alignment 101: score=315.0 e_value=5.7e-09 N=7 Chr2&Chr3 minus
+101-  0:	Chr2_fragment320_00014	Chr3_fragment348_00016	      0
+101-  1:	Chr2_fragment320_00028	Chr3_fragment348_00006	 3e-119
+101-  2:	Chr2_fragment320_00029	Chr3_fragment348_00005	 3e-160
+101-  3:	Chr2_fragment320_00032	Chr3_fragment348_00002	      0
+101-  4:	Chr2_fragment320_00043	Chr3_fragment346_00100	      0
+101-  5:	Chr2_fragment320_00044	Chr3_fragment346_00094	  3e-33
+101-  6:	Chr2_fragment320_00050	Chr3_fragment346_00092	  8e-46
+## Alignment 102: score=306.0 e_value=1.2e-07 N=7 Chr2&Chr3 minus
+102-  0:	Chr2_fragment318_00001	Chr3_fragment334_00044	  6e-68
+102-  1:	Chr2_fragment318_00004	Chr3_fragment334_00042	 2e-111
+102-  2:	Chr2_fragment318_00023	Chr3_fragment334_00037	      0
+102-  3:	Chr2_fragment318_00025	Chr3_fragment334_00032	 4e-103
+102-  4:	Chr2_fragment318_00030	Chr3_fragment334_00026	 1e-105
+102-  5:	Chr2_fragment319_00003	Chr3_fragment334_00022	  4e-54
+102-  6:	Chr2_fragment319_00007	Chr3_fragment334_00013	  8e-20
+## Alignment 103: score=301.0 e_value=1.4e-07 N=7 Chr2&Chr3 minus
+103-  0:	Chr2_fragment252_00127	Chr3_fragment297_00034	 2e-160
+103-  1:	Chr2_fragment252_00150	Chr3_fragment297_00024	      0
+103-  2:	Chr2_fragment252_00156	Chr3_fragment297_00021	      0
+103-  3:	Chr2_fragment252_00163	Chr3_fragment297_00018	      0
+103-  4:	Chr2_fragment252_00171	Chr3_fragment297_00012	  2e-81
+103-  5:	Chr2_fragment252_00172	Chr3_fragment297_00010	  2e-79
+103-  6:	Chr2_fragment252_00174	Chr3_fragment297_00001	      0
+## Alignment 104: score=276.0 e_value=2.3e-07 N=7 Chr2&Chr3 minus
+104-  0:	Chr2_fragment253_00054	Chr3_fragment320_00093	  1e-59
+104-  1:	Chr2_fragment253_00066	Chr3_fragment320_00091	  4e-50
+104-  2:	Chr2_fragment253_00075	Chr3_fragment320_00088	  3e-66
+104-  3:	Chr2_fragment253_00089	Chr3_fragment320_00084	 6e-129
+104-  4:	Chr2_fragment254_00010	Chr3_fragment320_00063	  3e-74
+104-  5:	Chr2_fragment254_00017	Chr3_fragment320_00058	  9e-97
+104-  6:	Chr2_fragment254_00023	Chr3_fragment320_00041	      0
+## Alignment 105: score=259.0 e_value=4.1e-06 N=6 Chr2&Chr3 minus
+105-  0:	Chr2_fragment163_00042	Chr3_fragment282_00078	      0
+105-  1:	Chr2_fragment164_00006	Chr3_fragment282_00057	      0
+105-  2:	Chr2_fragment164_00013	Chr3_fragment282_00047	      0
+105-  3:	Chr2_fragment164_00017	Chr3_fragment282_00045	      0
+105-  4:	Chr2_fragment164_00023	Chr3_fragment282_00043	  3e-50
+105-  5:	Chr2_fragment164_00026	Chr3_fragment282_00039	      0
+## Alignment 106: score=648.0 e_value=7.7e-27 N=14 Chr2&Chr4 plus
+106-  0:	Chr2_fragment154_00041	Chr4_fragment40_00134	  1e-70
+106-  1:	Chr2_fragment154_00059	Chr4_fragment41_00025	  2e-99
+106-  2:	Chr2_fragment154_00062	Chr4_fragment41_00027	 2e-156
+106-  3:	Chr2_fragment154_00064	Chr4_fragment41_00032	  1e-85
+106-  4:	Chr2_fragment155_00001	Chr4_fragment41_00035	      0
+106-  5:	Chr2_fragment155_00004	Chr4_fragment41_00037	 1e-115
+106-  6:	Chr2_fragment155_00006	Chr4_fragment41_00038	      0
+106-  7:	Chr2_fragment155_00007	Chr4_fragment41_00040	 2e-110
+106-  8:	Chr2_fragment155_00011	Chr4_fragment41_00042	  1e-90
+106-  9:	Chr2_fragment155_00013	Chr4_fragment41_00046	  3e-84
+106- 10:	Chr2_fragment155_00014	Chr4_fragment41_00049	  3e-68
+106- 11:	Chr2_fragment155_00022	Chr4_fragment41_00050	  3e-54
+106- 12:	Chr2_fragment155_00024	Chr4_fragment41_00051	 1e-107
+106- 13:	Chr2_fragment155_00026	Chr4_fragment41_00053	  1e-71
+## Alignment 107: score=315.0 e_value=2.8e-09 N=7 Chr2&Chr4 plus
+107-  0:	Chr2_fragment155_00011	Chr4_fragment41_00016	  9e-97
+107-  1:	Chr2_fragment155_00013	Chr4_fragment41_00017	  2e-38
+107-  2:	Chr2_fragment155_00017	Chr4_fragment41_00018	  2e-35
+107-  3:	Chr2_fragment155_00018	Chr4_fragment41_00040	  3e-67
+107-  4:	Chr2_fragment155_00021	Chr4_fragment41_00042	 1e-110
+107-  5:	Chr2_fragment155_00024	Chr4_fragment41_00044	 4e-101
+107-  6:	Chr2_fragment155_00030	Chr4_fragment41_00051	 5e-177
+## Alignment 108: score=341.0 e_value=1.5e-12 N=7 Chr2&Chr4 minus
+108-  0:	Chr2_fragment29_00001	Chr4_fragment57_00028	      0
+108-  1:	Chr2_fragment29_00003	Chr4_fragment57_00027	  1e-65
+108-  2:	Chr2_fragment29_00004	Chr4_fragment57_00026	      0
+108-  3:	Chr2_fragment29_00007	Chr4_fragment57_00022	 1e-114
+108-  4:	Chr2_fragment29_00008	Chr4_fragment57_00021	 2e-148
+108-  5:	Chr2_fragment29_00011	Chr4_fragment57_00015	  3e-43
+108-  6:	Chr2_fragment29_00012	Chr4_fragment57_00014	      0
+## Alignment 109: score=278.0 e_value=8.5e-08 N=7 Chr2&Chr5 plus
+109-  0:	Chr2_fragment192_00068	Chr5_fragment103_00009	  5e-33
+109-  1:	Chr2_fragment194_00001	Chr5_fragment103_00015	  1e-82
+109-  2:	Chr2_fragment194_00025	Chr5_fragment103_00023	  1e-39
+109-  3:	Chr2_fragment194_00030	Chr5_fragment103_00030	 3e-125
+109-  4:	Chr2_fragment194_00040	Chr5_fragment103_00035	 1e-138
+109-  5:	Chr2_fragment194_00044	Chr5_fragment104_00001	 3e-138
+109-  6:	Chr2_fragment194_00057	Chr5_fragment104_00013	      0
+## Alignment 110: score=350.0 e_value=1.2e-09 N=8 Chr2&Chr6 minus
+110-  0:	Chr2_fragment100_00002	Chr6_fragment7_00070	  5e-41
+110-  1:	Chr2_fragment100_00007	Chr6_fragment7_00050	 2e-127
+110-  2:	Chr2_fragment100_00009	Chr6_fragment7_00044	      0
+110-  3:	Chr2_fragment100_00011	Chr6_fragment7_00033	 5e-113
+110-  4:	Chr2_fragment100_00017	Chr6_fragment7_00030	      0
+110-  5:	Chr2_fragment100_00018	Chr6_fragment7_00026	 3e-157
+110-  6:	Chr2_fragment100_00024	Chr6_fragment7_00025	      0
+110-  7:	Chr2_fragment100_00029	Chr6_fragment7_00024	      0
+## Alignment 111: score=564.0 e_value=3.7e-19 N=12 Chr3&Chr3 plus
+111-  0:	Chr3_fragment51_00005	Chr3_fragment55_00038	      0
+111-  1:	Chr3_fragment51_00011	Chr3_fragment55_00043	      0
+111-  2:	Chr3_fragment51_00012	Chr3_fragment55_00045	      0
+111-  3:	Chr3_fragment51_00013	Chr3_fragment55_00046	      0
+111-  4:	Chr3_fragment51_00014	Chr3_fragment55_00048	      0
+111-  5:	Chr3_fragment51_00016	Chr3_fragment55_00058	 2e-137
+111-  6:	Chr3_fragment51_00017	Chr3_fragment55_00059	      0
+111-  7:	Chr3_fragment51_00018	Chr3_fragment55_00061	 4e-136
+111-  8:	Chr3_fragment51_00024	Chr3_fragment55_00069	      0
+111-  9:	Chr3_fragment51_00027	Chr3_fragment55_00073	  3e-65
+111- 10:	Chr3_fragment51_00031	Chr3_fragment55_00074	 5e-118
+111- 11:	Chr3_fragment51_00038	Chr3_fragment55_00075	  8e-86
+## Alignment 112: score=545.0 e_value=1.2e-19 N=12 Chr3&Chr3 plus
+112-  0:	Chr3_fragment53_00011	Chr3_fragment57_00008	      0
+112-  1:	Chr3_fragment53_00014	Chr3_fragment57_00017	  7e-97
+112-  2:	Chr3_fragment53_00018	Chr3_fragment57_00022	  5e-86
+112-  3:	Chr3_fragment53_00019	Chr3_fragment57_00024	      0
+112-  4:	Chr3_fragment53_00022	Chr3_fragment57_00027	      0
+112-  5:	Chr3_fragment53_00025	Chr3_fragment57_00033	      0
+112-  6:	Chr3_fragment53_00026	Chr3_fragment57_00034	 1e-150
+112-  7:	Chr3_fragment53_00033	Chr3_fragment57_00044	 4e-109
+112-  8:	Chr3_fragment53_00040	Chr3_fragment57_00052	 5e-107
+112-  9:	Chr3_fragment53_00043	Chr3_fragment57_00062	 7e-129
+112- 10:	Chr3_fragment53_00044	Chr3_fragment57_00064	  5e-64
+112- 11:	Chr3_fragment53_00054	Chr3_fragment57_00070	 2e-128
+## Alignment 113: score=507.0 e_value=9.3e-16 N=11 Chr3&Chr3 plus
+113-  0:	Chr3_fragment134_00005	Chr3_fragment135_00111	 3e-133
+113-  1:	Chr3_fragment134_00007	Chr3_fragment135_00113	      0
+113-  2:	Chr3_fragment134_00008	Chr3_fragment135_00114	      0
+113-  3:	Chr3_fragment134_00012	Chr3_fragment135_00116	      0
+113-  4:	Chr3_fragment134_00020	Chr3_fragment135_00122	 8e-153
+113-  5:	Chr3_fragment134_00025	Chr3_fragment135_00131	  3e-99
+113-  6:	Chr3_fragment134_00037	Chr3_fragment135_00142	      0
+113-  7:	Chr3_fragment134_00038	Chr3_fragment135_00144	 2e-138
+113-  8:	Chr3_fragment134_00043	Chr3_fragment135_00153	      0
+113-  9:	Chr3_fragment134_00046	Chr3_fragment135_00156	      0
+113- 10:	Chr3_fragment134_00049	Chr3_fragment135_00157	  3e-65
+## Alignment 114: score=419.0 e_value=2e-15 N=9 Chr3&Chr3 plus
+114-  0:	Chr3_fragment172_00042	Chr3_fragment189_00001	 4e-116
+114-  1:	Chr3_fragment172_00045	Chr3_fragment189_00004	      0
+114-  2:	Chr3_fragment172_00056	Chr3_fragment189_00013	      0
+114-  3:	Chr3_fragment172_00067	Chr3_fragment189_00029	      0
+114-  4:	Chr3_fragment172_00068	Chr3_fragment189_00030	 6e-150
+114-  5:	Chr3_fragment172_00069	Chr3_fragment189_00031	 9e-102
+114-  6:	Chr3_fragment172_00073	Chr3_fragment189_00033	  6e-54
+114-  7:	Chr3_fragment172_00075	Chr3_fragment189_00035	 9e-109
+114-  8:	Chr3_fragment172_00076	Chr3_fragment189_00036	      0
+## Alignment 115: score=336.0 e_value=7.3e-09 N=7 Chr3&Chr3 plus
+115-  0:	Chr3_fragment226_00041	Chr3_fragment228_00002	 4e-134
+115-  1:	Chr3_fragment226_00044	Chr3_fragment228_00005	 7e-145
+115-  2:	Chr3_fragment226_00049	Chr3_fragment228_00006	 8e-118
+115-  3:	Chr3_fragment226_00051	Chr3_fragment228_00007	      0
+115-  4:	Chr3_fragment226_00053	Chr3_fragment228_00008	 4e-158
+115-  5:	Chr3_fragment226_00054	Chr3_fragment228_00009	  5e-83
+115-  6:	Chr3_fragment226_00060	Chr3_fragment228_00014	 4e-107
+## Alignment 116: score=288.0 e_value=2.3e-08 N=7 Chr3&Chr3 plus
+116-  0:	Chr3_fragment174_00031	Chr3_fragment190_00005	 4e-124
+116-  1:	Chr3_fragment174_00034	Chr3_fragment190_00009	 9e-120
+116-  2:	Chr3_fragment174_00037	Chr3_fragment190_00011	 9e-163
+116-  3:	Chr3_fragment175_00005	Chr3_fragment190_00021	      0
+116-  4:	Chr3_fragment175_00006	Chr3_fragment190_00022	      0
+116-  5:	Chr3_fragment175_00030	Chr3_fragment191_00008	      0
+116-  6:	Chr3_fragment176_00016	Chr3_fragment191_00013	  3e-69
+## Alignment 117: score=950.0 e_value=2e-37 N=21 Chr3&Chr3 minus
+117-  0:	Chr3_fragment223_00003	Chr3_fragment211_00011	  8e-71
+117-  1:	Chr3_fragment223_00006	Chr3_fragment211_00009	      0
+117-  2:	Chr3_fragment223_00014	Chr3_fragment210_00010	      0
+117-  3:	Chr3_fragment224_00002	Chr3_fragment209_00035	  1e-81
+117-  4:	Chr3_fragment224_00003	Chr3_fragment209_00031	      0
+117-  5:	Chr3_fragment224_00008	Chr3_fragment209_00030	      0
+117-  6:	Chr3_fragment224_00010	Chr3_fragment209_00027	 1e-107
+117-  7:	Chr3_fragment224_00014	Chr3_fragment209_00021	      0
+117-  8:	Chr3_fragment224_00015	Chr3_fragment209_00019	      0
+117-  9:	Chr3_fragment224_00016	Chr3_fragment209_00018	      0
+117- 10:	Chr3_fragment224_00018	Chr3_fragment209_00017	  3e-85
+117- 11:	Chr3_fragment224_00022	Chr3_fragment209_00011	  1e-86
+117- 12:	Chr3_fragment224_00024	Chr3_fragment209_00003	      0
+117- 13:	Chr3_fragment224_00039	Chr3_fragment208_00029	      0
+117- 14:	Chr3_fragment224_00041	Chr3_fragment208_00027	      0
+117- 15:	Chr3_fragment224_00049	Chr3_fragment208_00022	 3e-123
+117- 16:	Chr3_fragment224_00050	Chr3_fragment208_00021	      0
+117- 17:	Chr3_fragment224_00059	Chr3_fragment208_00010	 3e-154
+117- 18:	Chr3_fragment224_00060	Chr3_fragment208_00009	      0
+117- 19:	Chr3_fragment224_00065	Chr3_fragment208_00004	      0
+117- 20:	Chr3_fragment224_00069	Chr3_fragment207_00117	      0
+## Alignment 118: score=800.0 e_value=6.2e-31 N=18 Chr3&Chr3 minus
+118-  0:	Chr3_fragment17_00053	Chr3_fragment24_00016	 3e-126
+118-  1:	Chr3_fragment18_00010	Chr3_fragment23_00017	      0
+118-  2:	Chr3_fragment18_00012	Chr3_fragment23_00014	      0
+118-  3:	Chr3_fragment18_00023	Chr3_fragment23_00005	 1e-100
+118-  4:	Chr3_fragment19_00001	Chr3_fragment22_00039	  2e-49
+118-  5:	Chr3_fragment19_00007	Chr3_fragment22_00032	      0
+118-  6:	Chr3_fragment19_00014	Chr3_fragment22_00027	      0
+118-  7:	Chr3_fragment19_00017	Chr3_fragment22_00022	      0
+118-  8:	Chr3_fragment19_00021	Chr3_fragment22_00021	 9e-167
+118-  9:	Chr3_fragment19_00022	Chr3_fragment22_00019	      0
+118- 10:	Chr3_fragment19_00024	Chr3_fragment22_00017	  2e-85
+118- 11:	Chr3_fragment19_00031	Chr3_fragment22_00008	      0
+118- 12:	Chr3_fragment19_00032	Chr3_fragment22_00006	  5e-68
+118- 13:	Chr3_fragment19_00035	Chr3_fragment22_00001	      0
+118- 14:	Chr3_fragment19_00041	Chr3_fragment21_00019	      0
+118- 15:	Chr3_fragment19_00046	Chr3_fragment21_00016	  5e-49
+118- 16:	Chr3_fragment19_00047	Chr3_fragment21_00014	 3e-112
+118- 17:	Chr3_fragment19_00051	Chr3_fragment21_00013	  7e-83
+## Alignment 119: score=753.0 e_value=6.1e-22 N=16 Chr3&Chr3 minus
+119-  0:	Chr3_fragment298_00002	Chr3_fragment304_00044	 2e-101
+119-  1:	Chr3_fragment298_00003	Chr3_fragment304_00043	 8e-137
+119-  2:	Chr3_fragment298_00010	Chr3_fragment304_00041	      0
+119-  3:	Chr3_fragment298_00012	Chr3_fragment304_00039	      0
+119-  4:	Chr3_fragment298_00015	Chr3_fragment304_00037	 9e-126
+119-  5:	Chr3_fragment298_00018	Chr3_fragment304_00035	      0
+119-  6:	Chr3_fragment298_00027	Chr3_fragment304_00031	  3e-61
+119-  7:	Chr3_fragment298_00034	Chr3_fragment304_00026	 1e-130
+119-  8:	Chr3_fragment298_00041	Chr3_fragment304_00025	 8e-180
+119-  9:	Chr3_fragment298_00042	Chr3_fragment304_00024	      0
+119- 10:	Chr3_fragment298_00044	Chr3_fragment304_00023	      0
+119- 11:	Chr3_fragment298_00049	Chr3_fragment304_00019	      0
+119- 12:	Chr3_fragment299_00001	Chr3_fragment304_00014	  5e-82
+119- 13:	Chr3_fragment299_00003	Chr3_fragment304_00011	      0
+119- 14:	Chr3_fragment299_00004	Chr3_fragment304_00007	      0
+119- 15:	Chr3_fragment299_00006	Chr3_fragment304_00004	  4e-84
+## Alignment 120: score=614.0 e_value=2.7e-21 N=13 Chr3&Chr3 minus
+120-  0:	Chr3_fragment219_00062	Chr3_fragment218_00122	 4e-122
+120-  1:	Chr3_fragment219_00064	Chr3_fragment218_00120	      0
+120-  2:	Chr3_fragment219_00072	Chr3_fragment218_00116	  2e-53
+120-  3:	Chr3_fragment219_00074	Chr3_fragment218_00115	      0
+120-  4:	Chr3_fragment219_00076	Chr3_fragment218_00106	      0
+120-  5:	Chr3_fragment219_00077	Chr3_fragment218_00105	 3e-179
+120-  6:	Chr3_fragment219_00082	Chr3_fragment218_00103	 9e-158
+120-  7:	Chr3_fragment219_00083	Chr3_fragment218_00097	      0
+120-  8:	Chr3_fragment219_00088	Chr3_fragment218_00095	      0
+120-  9:	Chr3_fragment219_00089	Chr3_fragment218_00091	      0
+120- 10:	Chr3_fragment219_00092	Chr3_fragment218_00089	      0
+120- 11:	Chr3_fragment219_00093	Chr3_fragment218_00088	      0
+120- 12:	Chr3_fragment219_00094	Chr3_fragment218_00086	 1e-105
+## Alignment 121: score=613.0 e_value=0 N=14 Chr3&Chr3 minus
+121-  0:	Chr3_fragment182_00011	Chr3_fragment187_00032	      0
+121-  1:	Chr3_fragment182_00014	Chr3_fragment187_00030	 2e-164
+121-  2:	Chr3_fragment182_00025	Chr3_fragment187_00025	  4e-69
+121-  3:	Chr3_fragment182_00026	Chr3_fragment187_00024	      0
+121-  4:	Chr3_fragment182_00032	Chr3_fragment187_00013	  9e-40
+121-  5:	Chr3_fragment182_00040	Chr3_fragment187_00006	      0
+121-  6:	Chr3_fragment182_00044	Chr3_fragment187_00001	 8e-123
+121-  7:	Chr3_fragment182_00066	Chr3_fragment186_00020	      0
+121-  8:	Chr3_fragment182_00073	Chr3_fragment186_00018	      0
+121-  9:	Chr3_fragment182_00079	Chr3_fragment186_00012	      0
+121- 10:	Chr3_fragment182_00080	Chr3_fragment186_00011	      0
+121- 11:	Chr3_fragment183_00006	Chr3_fragment186_00004	      0
+121- 12:	Chr3_fragment183_00007	Chr3_fragment185_00009	 3e-119
+121- 13:	Chr3_fragment183_00019	Chr3_fragment185_00007	      0
+## Alignment 122: score=570.0 e_value=1.1e-13 N=12 Chr3&Chr3 minus
+122-  0:	Chr3_fragment335_00003	Chr3_fragment364_00021	 2e-171
+122-  1:	Chr3_fragment335_00006	Chr3_fragment364_00017	      0
+122-  2:	Chr3_fragment335_00008	Chr3_fragment364_00012	      0
+122-  3:	Chr3_fragment335_00010	Chr3_fragment364_00008	      0
+122-  4:	Chr3_fragment335_00013	Chr3_fragment363_00005	      0
+122-  5:	Chr3_fragment335_00018	Chr3_fragment363_00001	  9e-72
+122-  6:	Chr3_fragment335_00020	Chr3_fragment362_00046	      0
+122-  7:	Chr3_fragment335_00022	Chr3_fragment362_00044	      0
+122-  8:	Chr3_fragment335_00025	Chr3_fragment362_00040	      0
+122-  9:	Chr3_fragment335_00026	Chr3_fragment362_00039	      0
+122- 10:	Chr3_fragment335_00027	Chr3_fragment362_00038	  1e-99
+122- 11:	Chr3_fragment335_00029	Chr3_fragment362_00033	      0
+## Alignment 123: score=538.0 e_value=1.9e-20 N=12 Chr3&Chr3 minus
+123-  0:	Chr3_fragment30_00001	Chr3_fragment31_00052	  4e-98
+123-  1:	Chr3_fragment30_00003	Chr3_fragment31_00050	 3e-111
+123-  2:	Chr3_fragment30_00004	Chr3_fragment31_00049	      0
+123-  3:	Chr3_fragment30_00005	Chr3_fragment31_00048	 6e-122
+123-  4:	Chr3_fragment30_00006	Chr3_fragment31_00047	  2e-78
+123-  5:	Chr3_fragment30_00012	Chr3_fragment31_00039	      0
+123-  6:	Chr3_fragment30_00014	Chr3_fragment31_00031	      0
+123-  7:	Chr3_fragment30_00017	Chr3_fragment31_00023	      0
+123-  8:	Chr3_fragment30_00027	Chr3_fragment31_00008	      0
+123-  9:	Chr3_fragment30_00035	Chr3_fragment30_00064	  8e-47
+123- 10:	Chr3_fragment30_00037	Chr3_fragment30_00056	      0
+123- 11:	Chr3_fragment30_00048	Chr3_fragment30_00050	      0
+## Alignment 124: score=514.0 e_value=9e-19 N=11 Chr3&Chr3 minus
+124-  0:	Chr3_fragment275_00001	Chr3_fragment277_00003	  4e-67
+124-  1:	Chr3_fragment275_00002	Chr3_fragment277_00002	 6e-161
+124-  2:	Chr3_fragment275_00012	Chr3_fragment276_00032	  9e-98
+124-  3:	Chr3_fragment275_00014	Chr3_fragment276_00030	      0
+124-  4:	Chr3_fragment275_00019	Chr3_fragment276_00025	      0
+124-  5:	Chr3_fragment275_00023	Chr3_fragment276_00022	      0
+124-  6:	Chr3_fragment275_00024	Chr3_fragment276_00020	      0
+124-  7:	Chr3_fragment275_00026	Chr3_fragment276_00017	      0
+124-  8:	Chr3_fragment275_00031	Chr3_fragment276_00011	      0
+124-  9:	Chr3_fragment275_00032	Chr3_fragment276_00005	 6e-132
+124- 10:	Chr3_fragment275_00035	Chr3_fragment276_00002	 8e-124
+## Alignment 125: score=509.0 e_value=1.7e-14 N=11 Chr3&Chr3 minus
+125-  0:	Chr3_fragment254_00001	Chr3_fragment255_00059	      0
+125-  1:	Chr3_fragment254_00002	Chr3_fragment255_00057	 6e-120
+125-  2:	Chr3_fragment254_00004	Chr3_fragment255_00054	      0
+125-  3:	Chr3_fragment254_00010	Chr3_fragment255_00053	      0
+125-  4:	Chr3_fragment254_00020	Chr3_fragment255_00048	      0
+125-  5:	Chr3_fragment254_00028	Chr3_fragment255_00043	  1e-77
+125-  6:	Chr3_fragment254_00031	Chr3_fragment255_00039	      0
+125-  7:	Chr3_fragment254_00035	Chr3_fragment255_00030	      0
+125-  8:	Chr3_fragment254_00037	Chr3_fragment255_00026	      0
+125-  9:	Chr3_fragment254_00038	Chr3_fragment255_00025	  1e-57
+125- 10:	Chr3_fragment254_00041	Chr3_fragment255_00021	  2e-58
+## Alignment 126: score=469.0 e_value=3.8e-17 N=10 Chr3&Chr3 minus
+126-  0:	Chr3_fragment283_00002	Chr3_fragment284_00050	      0
+126-  1:	Chr3_fragment283_00003	Chr3_fragment284_00048	      0
+126-  2:	Chr3_fragment283_00005	Chr3_fragment284_00044	      0
+126-  3:	Chr3_fragment283_00009	Chr3_fragment284_00035	      0
+126-  4:	Chr3_fragment283_00010	Chr3_fragment284_00034	  4e-69
+126-  5:	Chr3_fragment283_00017	Chr3_fragment284_00033	      0
+126-  6:	Chr3_fragment283_00022	Chr3_fragment284_00032	      0
+126-  7:	Chr3_fragment283_00024	Chr3_fragment284_00030	      0
+126-  8:	Chr3_fragment283_00025	Chr3_fragment284_00026	  3e-63
+126-  9:	Chr3_fragment283_00031	Chr3_fragment284_00023	      0
+## Alignment 127: score=430.0 e_value=1e-11 N=10 Chr3&Chr3 minus
+127-  0:	Chr3_fragment115_00032	Chr3_fragment146_00053	      0
+127-  1:	Chr3_fragment115_00036	Chr3_fragment146_00050	      0
+127-  2:	Chr3_fragment115_00045	Chr3_fragment146_00042	      0
+127-  3:	Chr3_fragment115_00061	Chr3_fragment146_00036	      0
+127-  4:	Chr3_fragment115_00067	Chr3_fragment146_00034	      0
+127-  5:	Chr3_fragment115_00069	Chr3_fragment146_00027	  2e-68
+127-  6:	Chr3_fragment115_00074	Chr3_fragment146_00020	      0
+127-  7:	Chr3_fragment115_00085	Chr3_fragment146_00011	  1e-80
+127-  8:	Chr3_fragment115_00103	Chr3_fragment145_00011	 5e-128
+127-  9:	Chr3_fragment115_00104	Chr3_fragment145_00010	      0
+## Alignment 128: score=411.0 e_value=5.9e-11 N=9 Chr3&Chr3 minus
+128-  0:	Chr3_fragment280_00001	Chr3_fragment282_00024	      0
+128-  1:	Chr3_fragment280_00002	Chr3_fragment282_00022	      0
+128-  2:	Chr3_fragment280_00004	Chr3_fragment282_00019	  8e-47
+128-  3:	Chr3_fragment280_00007	Chr3_fragment282_00012	      0
+128-  4:	Chr3_fragment280_00014	Chr3_fragment282_00010	  6e-93
+128-  5:	Chr3_fragment280_00015	Chr3_fragment282_00009	 2e-141
+128-  6:	Chr3_fragment280_00020	Chr3_fragment282_00001	 6e-169
+128-  7:	Chr3_fragment281_00001	Chr3_fragment281_00010	      0
+128-  8:	Chr3_fragment281_00003	Chr3_fragment281_00004	      0
+## Alignment 129: score=409.0 e_value=1.7e-09 N=9 Chr3&Chr3 minus
+129-  0:	Chr3_fragment207_00013	Chr3_fragment212_00042	  5e-57
+129-  1:	Chr3_fragment207_00019	Chr3_fragment212_00040	  1e-65
+129-  2:	Chr3_fragment207_00020	Chr3_fragment212_00036	      0
+129-  3:	Chr3_fragment207_00022	Chr3_fragment212_00033	      0
+129-  4:	Chr3_fragment207_00025	Chr3_fragment212_00030	      0
+129-  5:	Chr3_fragment207_00026	Chr3_fragment212_00028	  3e-85
+129-  6:	Chr3_fragment207_00036	Chr3_fragment212_00013	      0
+129-  7:	Chr3_fragment207_00047	Chr3_fragment212_00009	      0
+129-  8:	Chr3_fragment207_00051	Chr3_fragment212_00007	      0
+## Alignment 130: score=381.0 e_value=3e-09 N=8 Chr3&Chr3 minus
+130-  0:	Chr3_fragment216_00004	Chr3_fragment217_00021	      0
+130-  1:	Chr3_fragment216_00005	Chr3_fragment217_00018	 7e-100
+130-  2:	Chr3_fragment216_00007	Chr3_fragment217_00015	  1e-85
+130-  3:	Chr3_fragment216_00008	Chr3_fragment217_00014	      0
+130-  4:	Chr3_fragment216_00012	Chr3_fragment217_00012	      0
+130-  5:	Chr3_fragment216_00016	Chr3_fragment217_00009	  1e-91
+130-  6:	Chr3_fragment216_00019	Chr3_fragment217_00006	 6e-107
+130-  7:	Chr3_fragment216_00028	Chr3_fragment217_00001	 3e-103
+## Alignment 131: score=367.0 e_value=0 N=8 Chr3&Chr3 minus
+131-  0:	Chr3_fragment120_00001	Chr3_fragment123_00010	      0
+131-  1:	Chr3_fragment120_00003	Chr3_fragment123_00008	      0
+131-  2:	Chr3_fragment120_00009	Chr3_fragment123_00001	  2e-40
+131-  3:	Chr3_fragment120_00016	Chr3_fragment122_00018	 9e-140
+131-  4:	Chr3_fragment120_00027	Chr3_fragment122_00008	      0
+131-  5:	Chr3_fragment120_00032	Chr3_fragment122_00006	  2e-79
+131-  6:	Chr3_fragment120_00033	Chr3_fragment122_00005	      0
+131-  7:	Chr3_fragment121_00002	Chr3_fragment122_00001	      0
+## Alignment 132: score=365.0 e_value=1.6e-09 N=9 Chr3&Chr3 minus
+132-  0:	Chr3_fragment75_00004	Chr3_fragment82_00010	 9e-129
+132-  1:	Chr3_fragment75_00007	Chr3_fragment82_00005	      0
+132-  2:	Chr3_fragment75_00018	Chr3_fragment80_00019	  4e-60
+132-  3:	Chr3_fragment76_00001	Chr3_fragment79_00048	 6e-107
+132-  4:	Chr3_fragment76_00006	Chr3_fragment79_00037	 1e-141
+132-  5:	Chr3_fragment76_00009	Chr3_fragment79_00034	      0
+132-  6:	Chr3_fragment76_00013	Chr3_fragment79_00021	 1e-149
+132-  7:	Chr3_fragment76_00019	Chr3_fragment79_00013	      0
+132-  8:	Chr3_fragment76_00024	Chr3_fragment79_00004	 1e-111
+## Alignment 133: score=333.0 e_value=2.2e-06 N=7 Chr3&Chr3 minus
+133-  0:	Chr3_fragment255_00003	Chr3_fragment256_00028	      0
+133-  1:	Chr3_fragment255_00005	Chr3_fragment256_00026	 4e-142
+133-  2:	Chr3_fragment255_00007	Chr3_fragment256_00020	 2e-118
+133-  3:	Chr3_fragment255_00011	Chr3_fragment256_00018	  5e-80
+133-  4:	Chr3_fragment255_00012	Chr3_fragment256_00016	      0
+133-  5:	Chr3_fragment255_00015	Chr3_fragment256_00010	      0
+133-  6:	Chr3_fragment255_00016	Chr3_fragment256_00007	      0
+## Alignment 134: score=328.0 e_value=1.3e-07 N=7 Chr3&Chr3 minus
+134-  0:	Chr3_fragment262_00006	Chr3_fragment278_00023	 6e-137
+134-  1:	Chr3_fragment262_00011	Chr3_fragment278_00017	  4e-41
+134-  2:	Chr3_fragment262_00019	Chr3_fragment278_00016	      0
+134-  3:	Chr3_fragment262_00020	Chr3_fragment278_00015	  1e-61
+134-  4:	Chr3_fragment262_00024	Chr3_fragment278_00014	 9e-178
+134-  5:	Chr3_fragment262_00026	Chr3_fragment278_00013	      0
+134-  6:	Chr3_fragment262_00028	Chr3_fragment278_00006	      0
+## Alignment 135: score=323.0 e_value=1.1e-08 N=7 Chr3&Chr3 minus
+135-  0:	Chr3_fragment12_00016	Chr3_fragment14_00022	 2e-132
+135-  1:	Chr3_fragment13_00002	Chr3_fragment14_00021	      0
+135-  2:	Chr3_fragment13_00004	Chr3_fragment14_00020	      0
+135-  3:	Chr3_fragment13_00005	Chr3_fragment14_00018	 2e-125
+135-  4:	Chr3_fragment13_00009	Chr3_fragment14_00017	      0
+135-  5:	Chr3_fragment13_00013	Chr3_fragment14_00014	 3e-103
+135-  6:	Chr3_fragment13_00015	Chr3_fragment14_00013	 8e-109
+## Alignment 136: score=315.0 e_value=1.3e-07 N=7 Chr3&Chr3 minus
+136-  0:	Chr3_fragment198_00002	Chr3_fragment205_00024	  4e-96
+136-  1:	Chr3_fragment198_00005	Chr3_fragment205_00023	      0
+136-  2:	Chr3_fragment198_00013	Chr3_fragment205_00018	 5e-126
+136-  3:	Chr3_fragment199_00005	Chr3_fragment205_00010	      0
+136-  4:	Chr3_fragment200_00002	Chr3_fragment204_00063	      0
+136-  5:	Chr3_fragment200_00003	Chr3_fragment204_00062	 6e-142
+136-  6:	Chr3_fragment200_00004	Chr3_fragment204_00061	 2e-155
+## Alignment 137: score=281.0 e_value=8.8e-07 N=6 Chr3&Chr3 minus
+137-  0:	Chr3_fragment228_00044	Chr3_fragment229_00092	  3e-51
+137-  1:	Chr3_fragment228_00047	Chr3_fragment229_00091	      0
+137-  2:	Chr3_fragment228_00048	Chr3_fragment229_00089	      0
+137-  3:	Chr3_fragment228_00050	Chr3_fragment229_00088	 2e-119
+137-  4:	Chr3_fragment228_00051	Chr3_fragment229_00087	      0
+137-  5:	Chr3_fragment228_00068	Chr3_fragment229_00081	      0
+## Alignment 138: score=281.0 e_value=4e-06 N=6 Chr3&Chr3 minus
+138-  0:	Chr3_fragment86_00005	Chr3_fragment88_00044	 9e-116
+138-  1:	Chr3_fragment86_00011	Chr3_fragment88_00036	 6e-160
+138-  2:	Chr3_fragment86_00012	Chr3_fragment88_00035	      0
+138-  3:	Chr3_fragment86_00014	Chr3_fragment88_00029	      0
+138-  4:	Chr3_fragment86_00020	Chr3_fragment88_00022	 3e-140
+138-  5:	Chr3_fragment86_00021	Chr3_fragment88_00020	      0
+## Alignment 139: score=271.0 e_value=1e-06 N=6 Chr3&Chr3 minus
+139-  0:	Chr3_fragment258_00004	Chr3_fragment260_00007	 9e-129
+139-  1:	Chr3_fragment258_00009	Chr3_fragment260_00001	  1e-68
+139-  2:	Chr3_fragment258_00011	Chr3_fragment259_00035	      0
+139-  3:	Chr3_fragment258_00019	Chr3_fragment259_00029	      0
+139-  4:	Chr3_fragment258_00020	Chr3_fragment259_00026	      0
+139-  5:	Chr3_fragment259_00014	Chr3_fragment259_00023	  1e-30
+## Alignment 140: score=270.0 e_value=1.6e-09 N=6 Chr3&Chr3 minus
+140-  0:	Chr3_fragment266_00003	Chr3_fragment281_00016	 8e-129
+140-  1:	Chr3_fragment267_00015	Chr3_fragment280_00032	      0
+140-  2:	Chr3_fragment267_00018	Chr3_fragment280_00031	      0
+140-  3:	Chr3_fragment267_00021	Chr3_fragment280_00024	      0
+140-  4:	Chr3_fragment267_00022	Chr3_fragment280_00023	      0
+140-  5:	Chr3_fragment267_00023	Chr3_fragment280_00020	      0
+## Alignment 141: score=250.0 e_value=3.5e-08 N=6 Chr3&Chr3 minus
+141-  0:	Chr3_fragment85_00006	Chr3_fragment87_00053	      0
+141-  1:	Chr3_fragment85_00013	Chr3_fragment87_00048	 2e-175
+141-  2:	Chr3_fragment85_00014	Chr3_fragment87_00046	  5e-79
+141-  3:	Chr3_fragment85_00022	Chr3_fragment87_00042	      0
+141-  4:	Chr3_fragment85_00033	Chr3_fragment87_00022	 6e-136
+141-  5:	Chr3_fragment85_00044	Chr3_fragment87_00004	  1e-67
+## Alignment 142: score=462.0 e_value=5.2e-22 N=11 Chr3&Chr4 plus
+142-  0:	Chr3_fragment4_00093	Chr4_fragment375_00091	 7e-102
+142-  1:	Chr3_fragment4_00095	Chr4_fragment375_00103	  2e-89
+142-  2:	Chr3_fragment4_00096	Chr4_fragment375_00107	  2e-82
+142-  3:	Chr3_fragment4_00097	Chr4_fragment375_00119	 6e-141
+142-  4:	Chr3_fragment4_00110	Chr4_fragment375_00130	 1e-121
+142-  5:	Chr3_fragment4_00112	Chr4_fragment375_00134	 2e-101
+142-  6:	Chr3_fragment4_00113	Chr4_fragment375_00136	  3e-37
+142-  7:	Chr3_fragment4_00124	Chr4_fragment375_00138	 2e-120
+142-  8:	Chr3_fragment4_00129	Chr4_fragment375_00142	  4e-47
+142-  9:	Chr3_fragment4_00138	Chr4_fragment375_00147	 6e-147
+142- 10:	Chr3_fragment5_00016	Chr4_fragment376_00025	  2e-85
+## Alignment 143: score=257.0 e_value=1.7e-06 N=6 Chr3&Chr4 plus
+143-  0:	Chr3_fragment4_00123	Chr4_fragment375_00091	  1e-98
+143-  1:	Chr3_fragment4_00124	Chr4_fragment375_00101	 4e-121
+143-  2:	Chr3_fragment4_00133	Chr4_fragment375_00107	 7e-162
+143-  3:	Chr3_fragment4_00139	Chr4_fragment375_00116	 7e-157
+143-  4:	Chr3_fragment4_00145	Chr4_fragment375_00119	 6e-159
+143-  5:	Chr3_fragment5_00014	Chr4_fragment375_00124	  6e-93
+## Alignment 144: score=355.0 e_value=2.6e-15 N=9 Chr3&Chr4 minus
+144-  0:	Chr3_fragment4_00108	Chr4_fragment376_00032	  2e-70
+144-  1:	Chr3_fragment4_00109	Chr4_fragment376_00014	  7e-32
+144-  2:	Chr3_fragment4_00113	Chr4_fragment375_00147	 1e-109
+144-  3:	Chr3_fragment4_00114	Chr4_fragment375_00145	 4e-133
+144-  4:	Chr3_fragment4_00124	Chr4_fragment375_00129	  1e-78
+144-  5:	Chr3_fragment4_00131	Chr4_fragment375_00119	 1e-153
+144-  6:	Chr3_fragment4_00135	Chr4_fragment375_00103	 7e-155
+144-  7:	Chr3_fragment4_00137	Chr4_fragment375_00091	  4e-75
+144-  8:	Chr3_fragment5_00007	Chr4_fragment375_00080	  3e-64
+## Alignment 145: score=368.0 e_value=2.3e-12 N=9 Chr3&Chr5 minus
+145-  0:	Chr3_fragment300_00087	Chr5_fragment115_00063	  2e-53
+145-  1:	Chr3_fragment300_00090	Chr5_fragment115_00050	 9e-153
+145-  2:	Chr3_fragment300_00105	Chr5_fragment115_00037	  2e-63
+145-  3:	Chr3_fragment300_00107	Chr5_fragment115_00036	  5e-55
+145-  4:	Chr3_fragment300_00121	Chr5_fragment115_00016	 5e-179
+145-  5:	Chr3_fragment300_00125	Chr5_fragment115_00014	  2e-54
+145-  6:	Chr3_fragment300_00128	Chr5_fragment115_00006	  7e-28
+145-  7:	Chr3_fragment300_00131	Chr5_fragment115_00005	  6e-59
+145-  8:	Chr3_fragment300_00135	Chr5_fragment114_00003	  5e-41
+## Alignment 146: score=268.0 e_value=1.2e-08 N=6 Chr3&Chr5 minus
+146-  0:	Chr3_fragment300_00018	Chr5_fragment115_00143	      0
+146-  1:	Chr3_fragment300_00020	Chr5_fragment115_00141	  6e-59
+146-  2:	Chr3_fragment300_00038	Chr5_fragment115_00119	      0
+146-  3:	Chr3_fragment300_00047	Chr5_fragment115_00109	      0
+146-  4:	Chr3_fragment300_00048	Chr5_fragment115_00108	      0
+146-  5:	Chr3_fragment300_00050	Chr5_fragment115_00107	  7e-78
+## Alignment 147: score=521.0 e_value=4.8e-10 N=12 Chr3&Chr6 plus
+147-  0:	Chr3_fragment4_00085	Chr6_fragment14_00052	  5e-53
+147-  1:	Chr3_fragment4_00088	Chr6_fragment14_00059	      0
+147-  2:	Chr3_fragment4_00090	Chr6_fragment14_00066	 2e-156
+147-  3:	Chr3_fragment4_00099	Chr6_fragment14_00065	  9e-53
+147-  4:	Chr3_fragment4_00115	Chr6_fragment14_00072	  3e-89
+147-  5:	Chr3_fragment4_00116	Chr6_fragment14_00074	      0
+147-  6:	Chr3_fragment4_00128	Chr6_fragment14_00083	 2e-135
+147-  7:	Chr3_fragment4_00132	Chr6_fragment14_00086	 2e-156
+147-  8:	Chr3_fragment4_00134	Chr6_fragment14_00087	 3e-134
+147-  9:	Chr3_fragment4_00136	Chr6_fragment14_00098	  2e-85
+147- 10:	Chr3_fragment4_00144	Chr6_fragment14_00100	  5e-96
+147- 11:	Chr3_fragment5_00013	Chr6_fragment14_00105	  2e-88
+## Alignment 148: score=386.0 e_value=1.2e-11 N=9 Chr3&Chr6 plus
+148-  0:	Chr3_fragment4_00096	Chr6_fragment14_00048	  6e-84
+148-  1:	Chr3_fragment4_00104	Chr6_fragment14_00050	 5e-149
+148-  2:	Chr3_fragment4_00126	Chr6_fragment14_00053	      0
+148-  3:	Chr3_fragment4_00130	Chr6_fragment14_00055	 3e-106
+148-  4:	Chr3_fragment4_00131	Chr6_fragment14_00062	 2e-153
+148-  5:	Chr3_fragment4_00143	Chr6_fragment14_00072	  2e-89
+148-  6:	Chr3_fragment4_00144	Chr6_fragment14_00074	  5e-96
+148-  7:	Chr3_fragment5_00014	Chr6_fragment14_00078	      0
+148-  8:	Chr3_fragment5_00016	Chr6_fragment14_00079	  2e-85
+## Alignment 149: score=282.0 e_value=2e-10 N=6 Chr3&Chr6 plus
+149-  0:	Chr3_fragment351_00016	Chr6_fragment124_00041	      0
+149-  1:	Chr3_fragment351_00017	Chr6_fragment124_00042	      0
+149-  2:	Chr3_fragment351_00018	Chr6_fragment124_00043	      0
+149-  3:	Chr3_fragment351_00019	Chr6_fragment124_00044	 1e-114
+149-  4:	Chr3_fragment351_00020	Chr6_fragment124_00045	      0
+149-  5:	Chr3_fragment352_00012	Chr6_fragment125_00019	      0
+## Alignment 150: score=363.0 e_value=2e-08 N=9 Chr3&Chr6 minus
+150-  0:	Chr3_fragment4_00085	Chr6_fragment14_00101	  5e-53
+150-  1:	Chr3_fragment4_00088	Chr6_fragment14_00100	      0
+150-  2:	Chr3_fragment4_00089	Chr6_fragment14_00098	  2e-73
+150-  3:	Chr3_fragment4_00090	Chr6_fragment14_00093	 2e-156
+150-  4:	Chr3_fragment4_00102	Chr6_fragment14_00085	 7e-100
+150-  5:	Chr3_fragment4_00110	Chr6_fragment14_00074	 9e-121
+150-  6:	Chr3_fragment4_00116	Chr6_fragment14_00059	      0
+150-  7:	Chr3_fragment4_00138	Chr6_fragment14_00055	 2e-113
+150-  8:	Chr3_fragment5_00016	Chr6_fragment14_00049	  1e-61
+## Alignment 151: score=309.0 e_value=5.8e-08 N=7 Chr3&Chr6 minus
+151-  0:	Chr3_fragment300_00082	Chr6_fragment106_00003	      0
+151-  1:	Chr3_fragment300_00087	Chr6_fragment105_00080	      0
+151-  2:	Chr3_fragment300_00090	Chr6_fragment105_00072	  1e-24
+151-  3:	Chr3_fragment300_00092	Chr6_fragment105_00070	  4e-33
+151-  4:	Chr3_fragment300_00094	Chr6_fragment105_00067	  2e-88
+151-  5:	Chr3_fragment300_00105	Chr6_fragment105_00053	  2e-70
+151-  6:	Chr3_fragment300_00121	Chr6_fragment105_00039	 1e-168
+## Alignment 152: score=297.0 e_value=2.2e-07 N=6 Chr3&Chr6 minus
+152-  0:	Chr3_fragment368_00082	Chr6_fragment126_00036	  5e-52
+152-  1:	Chr3_fragment368_00084	Chr6_fragment126_00035	 3e-115
+152-  2:	Chr3_fragment368_00085	Chr6_fragment126_00034	  8e-71
+152-  3:	Chr3_fragment368_00086	Chr6_fragment126_00033	      0
+152-  4:	Chr3_fragment368_00088	Chr6_fragment126_00031	      0
+152-  5:	Chr3_fragment368_00090	Chr6_fragment126_00030	      0
+## Alignment 153: score=873.0 e_value=1.3e-31 N=19 Chr4&Chr4 plus
+153-  0:	Chr4_fragment77_00002	Chr4_fragment81_00017	 3e-155
+153-  1:	Chr4_fragment77_00007	Chr4_fragment81_00018	 2e-103
+153-  2:	Chr4_fragment77_00010	Chr4_fragment81_00020	  6e-77
+153-  3:	Chr4_fragment77_00018	Chr4_fragment81_00025	      0
+153-  4:	Chr4_fragment77_00021	Chr4_fragment81_00033	 7e-119
+153-  5:	Chr4_fragment77_00024	Chr4_fragment81_00036	 6e-158
+153-  6:	Chr4_fragment77_00026	Chr4_fragment81_00040	      0
+153-  7:	Chr4_fragment77_00028	Chr4_fragment81_00044	 8e-166
+153-  8:	Chr4_fragment77_00031	Chr4_fragment81_00046	      0
+153-  9:	Chr4_fragment77_00034	Chr4_fragment81_00049	  7e-83
+153- 10:	Chr4_fragment77_00036	Chr4_fragment81_00050	 5e-152
+153- 11:	Chr4_fragment77_00040	Chr4_fragment81_00056	  3e-89
+153- 12:	Chr4_fragment77_00044	Chr4_fragment81_00059	  1e-71
+153- 13:	Chr4_fragment77_00045	Chr4_fragment81_00062	 4e-110
+153- 14:	Chr4_fragment77_00052	Chr4_fragment81_00066	  3e-65
+153- 15:	Chr4_fragment77_00053	Chr4_fragment81_00068	  4e-91
+153- 16:	Chr4_fragment77_00055	Chr4_fragment81_00076	  2e-38
+153- 17:	Chr4_fragment77_00062	Chr4_fragment81_00088	 8e-103
+153- 18:	Chr4_fragment77_00065	Chr4_fragment81_00098	 9e-168
+## Alignment 154: score=285.0 e_value=3.3e-06 N=6 Chr4&Chr4 plus
+154-  0:	Chr4_fragment290_00039	Chr4_fragment310_00002	      0
+154-  1:	Chr4_fragment290_00045	Chr4_fragment310_00007	 1e-170
+154-  2:	Chr4_fragment290_00049	Chr4_fragment310_00010	  5e-65
+154-  3:	Chr4_fragment290_00057	Chr4_fragment310_00012	      0
+154-  4:	Chr4_fragment290_00058	Chr4_fragment310_00013	      0
+154-  5:	Chr4_fragment290_00059	Chr4_fragment310_00014	  1e-74
+## Alignment 155: score=275.0 e_value=5.5e-06 N=6 Chr4&Chr4 plus
+155-  0:	Chr4_fragment298_00001	Chr4_fragment307_00034	      0
+155-  1:	Chr4_fragment298_00008	Chr4_fragment307_00038	      0
+155-  2:	Chr4_fragment298_00016	Chr4_fragment307_00042	      0
+155-  3:	Chr4_fragment298_00017	Chr4_fragment307_00046	      0
+155-  4:	Chr4_fragment298_00020	Chr4_fragment307_00055	 4e-163
+155-  5:	Chr4_fragment298_00021	Chr4_fragment307_00057	      0
+## Alignment 156: score=270.0 e_value=2.9e-09 N=6 Chr4&Chr4 plus
+156-  0:	Chr4_fragment269_00009	Chr4_fragment279_00111	      0
+156-  1:	Chr4_fragment269_00010	Chr4_fragment279_00112	 1e-123
+156-  2:	Chr4_fragment269_00014	Chr4_fragment279_00113	      0
+156-  3:	Chr4_fragment269_00015	Chr4_fragment279_00115	 5e-121
+156-  4:	Chr4_fragment269_00016	Chr4_fragment279_00117	      0
+156-  5:	Chr4_fragment269_00042	Chr4_fragment280_00010	 2e-156
+## Alignment 157: score=268.0 e_value=1e-06 N=6 Chr4&Chr4 plus
+157-  0:	Chr4_fragment201_02697	Chr4_fragment201_02846	  1e-62
+157-  1:	Chr4_fragment201_02701	Chr4_fragment201_02860	  2e-07
+157-  2:	Chr4_fragment201_02702	Chr4_fragment201_02861	 3e-132
+157-  3:	Chr4_fragment201_02704	Chr4_fragment201_02862	  2e-17
+157-  4:	Chr4_fragment201_02711	Chr4_fragment201_02867	  1e-36
+157-  5:	Chr4_fragment201_02723	Chr4_fragment201_02880	  9e-27
+## Alignment 158: score=258.0 e_value=5.7e-06 N=6 Chr4&Chr4 plus
+158-  0:	Chr4_fragment120_00114	Chr4_fragment126_00049	      0
+158-  1:	Chr4_fragment121_00010	Chr4_fragment127_00012	      0
+158-  2:	Chr4_fragment121_00014	Chr4_fragment127_00017	      0
+158-  3:	Chr4_fragment121_00018	Chr4_fragment127_00021	 1e-119
+158-  4:	Chr4_fragment121_00025	Chr4_fragment127_00022	      0
+158-  5:	Chr4_fragment122_00002	Chr4_fragment127_00041	      0
+## Alignment 159: score=785.0 e_value=7.4e-27 N=18 Chr4&Chr4 minus
+159-  0:	Chr4_fragment246_00024	Chr4_fragment251_00028	      0
+159-  1:	Chr4_fragment246_00033	Chr4_fragment251_00026	  5e-64
+159-  2:	Chr4_fragment246_00048	Chr4_fragment251_00019	      0
+159-  3:	Chr4_fragment246_00059	Chr4_fragment251_00004	      0
+159-  4:	Chr4_fragment246_00061	Chr4_fragment251_00002	  1e-78
+159-  5:	Chr4_fragment246_00074	Chr4_fragment250_00044	      0
+159-  6:	Chr4_fragment246_00077	Chr4_fragment250_00041	 7e-149
+159-  7:	Chr4_fragment246_00078	Chr4_fragment250_00038	      0
+159-  8:	Chr4_fragment246_00088	Chr4_fragment250_00028	  3e-88
+159-  9:	Chr4_fragment246_00093	Chr4_fragment250_00023	  2e-68
+159- 10:	Chr4_fragment246_00094	Chr4_fragment250_00022	  9e-96
+159- 11:	Chr4_fragment246_00108	Chr4_fragment250_00012	      0
+159- 12:	Chr4_fragment248_00010	Chr4_fragment249_00024	  9e-81
+159- 13:	Chr4_fragment248_00011	Chr4_fragment249_00023	      0
+159- 14:	Chr4_fragment248_00015	Chr4_fragment249_00016	      0
+159- 15:	Chr4_fragment248_00016	Chr4_fragment249_00014	  4e-92
+159- 16:	Chr4_fragment248_00020	Chr4_fragment249_00010	      0
+159- 17:	Chr4_fragment249_00004	Chr4_fragment249_00009	 8e-153
+## Alignment 160: score=661.0 e_value=8.2e-25 N=14 Chr4&Chr4 minus
+160-  0:	Chr4_fragment31_00033	Chr4_fragment35_00022	      0
+160-  1:	Chr4_fragment31_00038	Chr4_fragment35_00019	      0
+160-  2:	Chr4_fragment31_00046	Chr4_fragment35_00013	 2e-111
+160-  3:	Chr4_fragment31_00047	Chr4_fragment35_00012	      0
+160-  4:	Chr4_fragment31_00049	Chr4_fragment35_00010	      0
+160-  5:	Chr4_fragment31_00051	Chr4_fragment35_00008	  8e-38
+160-  6:	Chr4_fragment31_00052	Chr4_fragment35_00006	      0
+160-  7:	Chr4_fragment31_00058	Chr4_fragment35_00003	      0
+160-  8:	Chr4_fragment32_00001	Chr4_fragment35_00001	      0
+160-  9:	Chr4_fragment32_00011	Chr4_fragment34_00023	      0
+160- 10:	Chr4_fragment32_00013	Chr4_fragment34_00018	      0
+160- 11:	Chr4_fragment32_00014	Chr4_fragment34_00017	 1e-103
+160- 12:	Chr4_fragment32_00016	Chr4_fragment34_00011	 2e-118
+160- 13:	Chr4_fragment32_00017	Chr4_fragment34_00010	 6e-108
+## Alignment 161: score=658.0 e_value=8.9e-27 N=15 Chr4&Chr4 minus
+161-  0:	Chr4_fragment280_00006	Chr4_fragment295_00055	      0
+161-  1:	Chr4_fragment280_00007	Chr4_fragment295_00054	      0
+161-  2:	Chr4_fragment280_00008	Chr4_fragment295_00053	      0
+161-  3:	Chr4_fragment280_00012	Chr4_fragment295_00046	  6e-99
+161-  4:	Chr4_fragment280_00016	Chr4_fragment295_00041	 2e-116
+161-  5:	Chr4_fragment280_00020	Chr4_fragment295_00034	      0
+161-  6:	Chr4_fragment280_00028	Chr4_fragment295_00031	  9e-87
+161-  7:	Chr4_fragment280_00032	Chr4_fragment295_00027	      0
+161-  8:	Chr4_fragment280_00037	Chr4_fragment295_00015	 5e-109
+161-  9:	Chr4_fragment281_00001	Chr4_fragment295_00008	      0
+161- 10:	Chr4_fragment281_00003	Chr4_fragment295_00007	      0
+161- 11:	Chr4_fragment281_00027	Chr4_fragment294_00010	 1e-167
+161- 12:	Chr4_fragment281_00034	Chr4_fragment293_00088	 1e-156
+161- 13:	Chr4_fragment281_00038	Chr4_fragment293_00076	  1e-33
+161- 14:	Chr4_fragment281_00042	Chr4_fragment293_00075	 2e-123
+## Alignment 162: score=627.0 e_value=6.2e-28 N=14 Chr4&Chr4 minus
+162-  0:	Chr4_fragment296_00060	Chr4_fragment310_00011	      0
+162-  1:	Chr4_fragment296_00062	Chr4_fragment309_00019	 7e-143
+162-  2:	Chr4_fragment296_00063	Chr4_fragment309_00018	  2e-67
+162-  3:	Chr4_fragment297_00002	Chr4_fragment309_00017	      0
+162-  4:	Chr4_fragment297_00005	Chr4_fragment309_00007	      0
+162-  5:	Chr4_fragment297_00019	Chr4_fragment308_00050	      0
+162-  6:	Chr4_fragment297_00021	Chr4_fragment308_00048	 3e-161
+162-  7:	Chr4_fragment297_00027	Chr4_fragment308_00044	      0
+162-  8:	Chr4_fragment297_00030	Chr4_fragment308_00034	      0
+162-  9:	Chr4_fragment297_00033	Chr4_fragment308_00023	  5e-86
+162- 10:	Chr4_fragment297_00034	Chr4_fragment308_00022	 3e-120
+162- 11:	Chr4_fragment297_00035	Chr4_fragment308_00019	 2e-113
+162- 12:	Chr4_fragment297_00038	Chr4_fragment308_00018	      0
+162- 13:	Chr4_fragment298_00001	Chr4_fragment308_00015	  4e-91
+## Alignment 163: score=534.0 e_value=1e-14 N=12 Chr4&Chr4 minus
+163-  0:	Chr4_fragment157_00043	Chr4_fragment165_00050	 3e-135
+163-  1:	Chr4_fragment157_00049	Chr4_fragment165_00045	  1e-62
+163-  2:	Chr4_fragment157_00057	Chr4_fragment165_00037	 3e-172
+163-  3:	Chr4_fragment157_00074	Chr4_fragment165_00033	      0
+163-  4:	Chr4_fragment157_00078	Chr4_fragment165_00027	      0
+163-  5:	Chr4_fragment157_00080	Chr4_fragment165_00025	  8e-76
+163-  6:	Chr4_fragment157_00085	Chr4_fragment165_00024	 1e-169
+163-  7:	Chr4_fragment158_00002	Chr4_fragment165_00021	  6e-85
+163-  8:	Chr4_fragment158_00005	Chr4_fragment165_00015	  3e-70
+163-  9:	Chr4_fragment158_00009	Chr4_fragment165_00011	      0
+163- 10:	Chr4_fragment158_00025	Chr4_fragment165_00005	      0
+163- 11:	Chr4_fragment158_00028	Chr4_fragment165_00001	 3e-118
+## Alignment 164: score=457.0 e_value=1.5e-15 N=10 Chr4&Chr4 minus
+164-  0:	Chr4_fragment142_00123	Chr4_fragment156_00050	      0
+164-  1:	Chr4_fragment142_00124	Chr4_fragment156_00049	      0
+164-  2:	Chr4_fragment142_00125	Chr4_fragment156_00048	      0
+164-  3:	Chr4_fragment142_00126	Chr4_fragment156_00035	      0
+164-  4:	Chr4_fragment142_00127	Chr4_fragment156_00034	      0
+164-  5:	Chr4_fragment143_00004	Chr4_fragment156_00022	 1e-113
+164-  6:	Chr4_fragment143_00008	Chr4_fragment156_00017	  4e-78
+164-  7:	Chr4_fragment143_00014	Chr4_fragment156_00014	 8e-129
+164-  8:	Chr4_fragment143_00016	Chr4_fragment156_00004	      0
+164-  9:	Chr4_fragment143_00019	Chr4_fragment156_00001	      0
+## Alignment 165: score=418.0 e_value=1.4e-10 N=9 Chr4&Chr4 minus
+165-  0:	Chr4_fragment265_00045	Chr4_fragment277_00018	  9e-26
+165-  1:	Chr4_fragment266_00007	Chr4_fragment277_00005	      0
+165-  2:	Chr4_fragment266_00009	Chr4_fragment277_00003	      0
+165-  3:	Chr4_fragment266_00017	Chr4_fragment276_00054	      0
+165-  4:	Chr4_fragment266_00023	Chr4_fragment276_00049	 5e-122
+165-  5:	Chr4_fragment266_00025	Chr4_fragment276_00045	      0
+165-  6:	Chr4_fragment266_00027	Chr4_fragment276_00044	  1e-97
+165-  7:	Chr4_fragment266_00029	Chr4_fragment276_00041	      0
+165-  8:	Chr4_fragment266_00032	Chr4_fragment276_00040	      0
+## Alignment 166: score=345.0 e_value=5.6e-06 N=8 Chr4&Chr4 minus
+166-  0:	Chr4_fragment235_00024	Chr4_fragment242_00011	 8e-117
+166-  1:	Chr4_fragment235_00035	Chr4_fragment242_00006	  9e-79
+166-  2:	Chr4_fragment236_00004	Chr4_fragment241_00026	 3e-134
+166-  3:	Chr4_fragment236_00007	Chr4_fragment241_00025	 1e-173
+166-  4:	Chr4_fragment237_00001	Chr4_fragment241_00022	      0
+166-  5:	Chr4_fragment237_00015	Chr4_fragment241_00012	 3e-131
+166-  6:	Chr4_fragment237_00024	Chr4_fragment240_00016	      0
+166-  7:	Chr4_fragment237_00027	Chr4_fragment240_00013	 4e-124
+## Alignment 167: score=334.0 e_value=4.3e-09 N=7 Chr4&Chr4 minus
+167-  0:	Chr4_fragment97_00009	Chr4_fragment97_00055	      0
+167-  1:	Chr4_fragment97_00016	Chr4_fragment97_00050	  2e-78
+167-  2:	Chr4_fragment97_00017	Chr4_fragment97_00049	  2e-77
+167-  3:	Chr4_fragment97_00022	Chr4_fragment97_00048	 2e-129
+167-  4:	Chr4_fragment97_00023	Chr4_fragment97_00046	      0
+167-  5:	Chr4_fragment97_00025	Chr4_fragment97_00045	      0
+167-  6:	Chr4_fragment97_00028	Chr4_fragment97_00040	      0
+## Alignment 168: score=296.0 e_value=2.8e-07 N=7 Chr4&Chr4 minus
+168-  0:	Chr4_fragment62_00003	Chr4_fragment66_00016	      0
+168-  1:	Chr4_fragment62_00006	Chr4_fragment66_00012	  6e-80
+168-  2:	Chr4_fragment62_00012	Chr4_fragment65_00059	      0
+168-  3:	Chr4_fragment62_00013	Chr4_fragment65_00053	  2e-99
+168-  4:	Chr4_fragment62_00017	Chr4_fragment65_00049	      0
+168-  5:	Chr4_fragment62_00022	Chr4_fragment65_00040	      0
+168-  6:	Chr4_fragment64_00019	Chr4_fragment65_00024	      0
+## Alignment 169: score=285.0 e_value=6.5e-06 N=6 Chr4&Chr4 minus
+169-  0:	Chr4_fragment58_00005	Chr4_fragment76_00067	 2e-104
+169-  1:	Chr4_fragment58_00006	Chr4_fragment76_00066	      0
+169-  2:	Chr4_fragment58_00008	Chr4_fragment76_00065	      0
+169-  3:	Chr4_fragment58_00012	Chr4_fragment76_00056	      0
+169-  4:	Chr4_fragment58_00018	Chr4_fragment76_00052	  2e-77
+169-  5:	Chr4_fragment58_00019	Chr4_fragment76_00049	  1e-93
+## Alignment 170: score=276.0 e_value=2.2e-11 N=6 Chr4&Chr4 minus
+170-  0:	Chr4_fragment122_00041	Chr4_fragment127_00062	  3e-91
+170-  1:	Chr4_fragment123_00010	Chr4_fragment127_00051	      0
+170-  2:	Chr4_fragment123_00011	Chr4_fragment127_00046	  1e-37
+170-  3:	Chr4_fragment123_00019	Chr4_fragment127_00045	 2e-110
+170-  4:	Chr4_fragment123_00020	Chr4_fragment127_00044	 3e-120
+170-  5:	Chr4_fragment123_00021	Chr4_fragment127_00043	      0
+## Alignment 171: score=265.0 e_value=5.3e-08 N=6 Chr4&Chr4 minus
+171-  0:	Chr4_fragment201_01243	Chr4_fragment201_01615	  3e-53
+171-  1:	Chr4_fragment201_01263	Chr4_fragment201_01596	  9e-54
+171-  2:	Chr4_fragment201_01277	Chr4_fragment201_01595	  5e-43
+171-  3:	Chr4_fragment201_01278	Chr4_fragment201_01592	 2e-133
+171-  4:	Chr4_fragment201_01279	Chr4_fragment201_01591	  6e-28
+171-  5:	Chr4_fragment201_01281	Chr4_fragment201_01589	 9e-166
+## Alignment 172: score=264.0 e_value=2.1e-08 N=6 Chr4&Chr4 minus
+172-  0:	Chr4_fragment88_00050	Chr4_fragment95_00007	 3e-104
+172-  1:	Chr4_fragment88_00054	Chr4_fragment93_00038	 9e-157
+172-  2:	Chr4_fragment88_00066	Chr4_fragment93_00030	      0
+172-  3:	Chr4_fragment88_00067	Chr4_fragment93_00029	 3e-106
+172-  4:	Chr4_fragment88_00069	Chr4_fragment93_00028	      0
+172-  5:	Chr4_fragment88_00071	Chr4_fragment93_00026	 7e-130
+## Alignment 173: score=263.0 e_value=1.9e-09 N=6 Chr4&Chr4 minus
+173-  0:	Chr4_fragment185_00002	Chr4_fragment191_00031	      0
+173-  1:	Chr4_fragment185_00008	Chr4_fragment191_00028	 3e-106
+173-  2:	Chr4_fragment185_00010	Chr4_fragment191_00023	      0
+173-  3:	Chr4_fragment185_00034	Chr4_fragment191_00011	  1e-85
+173-  4:	Chr4_fragment185_00035	Chr4_fragment191_00010	      0
+173-  5:	Chr4_fragment185_00041	Chr4_fragment191_00008	  4e-79
+## Alignment 174: score=609.0 e_value=3.3e-26 N=14 Chr4&Chr6 plus
+174-  0:	Chr4_fragment375_00109	Chr6_fragment14_00051	 3e-172
+174-  1:	Chr4_fragment375_00110	Chr6_fragment14_00053	      0
+174-  2:	Chr4_fragment375_00114	Chr6_fragment14_00059	 7e-162
+174-  3:	Chr4_fragment375_00132	Chr6_fragment14_00062	 3e-156
+174-  4:	Chr4_fragment375_00133	Chr6_fragment14_00072	 4e-121
+174-  5:	Chr4_fragment375_00137	Chr6_fragment14_00074	      0
+174-  6:	Chr4_fragment375_00139	Chr6_fragment14_00083	      0
+174-  7:	Chr4_fragment375_00143	Chr6_fragment14_00085	 4e-159
+174-  8:	Chr4_fragment375_00146	Chr6_fragment14_00089	 4e-147
+174-  9:	Chr4_fragment376_00030	Chr6_fragment14_00093	      0
+174- 10:	Chr4_fragment376_00025	Chr6_fragment14_00104	  2e-85
+174- 11:	Chr4_fragment376_00027	Chr6_fragment14_00106	  9e-45
+174- 12:	Chr4_fragment376_00028	Chr6_fragment14_00111	  3e-60
+174- 13:	Chr4_fragment376_00032	Chr6_fragment14_00112	  9e-83
+## Alignment 175: score=504.0 e_value=4e-07 N=11 Chr4&Chr6 plus
+175-  0:	Chr4_fragment375_00104	Chr6_fragment14_00053	      0
+175-  1:	Chr4_fragment375_00106	Chr6_fragment14_00059	 2e-147
+175-  2:	Chr4_fragment375_00112	Chr6_fragment14_00062	 3e-164
+175-  3:	Chr4_fragment375_00123	Chr6_fragment14_00072	 9e-131
+175-  4:	Chr4_fragment375_00124	Chr6_fragment14_00083	  1e-93
+175-  5:	Chr4_fragment375_00129	Chr6_fragment14_00085	  1e-80
+175-  6:	Chr4_fragment375_00134	Chr6_fragment14_00086	 5e-164
+175-  7:	Chr4_fragment375_00137	Chr6_fragment14_00089	      0
+175-  8:	Chr4_fragment375_00141	Chr6_fragment14_00093	 2e-164
+175-  9:	Chr4_fragment375_00144	Chr6_fragment14_00098	 8e-119
+175- 10:	Chr4_fragment375_00146	Chr6_fragment14_00100	 4e-147
+## Alignment 176: score=368.0 e_value=5.8e-15 N=9 Chr4&Chr6 plus
+176-  0:	Chr4_fragment375_00115	Chr6_fragment14_00052	  1e-57
+176-  1:	Chr4_fragment375_00131	Chr6_fragment14_00053	      0
+176-  2:	Chr4_fragment375_00136	Chr6_fragment14_00055	  2e-32
+176-  3:	Chr4_fragment375_00137	Chr6_fragment14_00059	      0
+176-  4:	Chr4_fragment375_00140	Chr6_fragment14_00072	  6e-50
+176-  5:	Chr4_fragment375_00146	Chr6_fragment14_00074	 4e-147
+176-  6:	Chr4_fragment376_00030	Chr6_fragment14_00086	      0
+176-  7:	Chr4_fragment376_00028	Chr6_fragment14_00092	  2e-60
+176-  8:	Chr4_fragment376_00032	Chr6_fragment14_00104	  9e-83
+## Alignment 177: score=350.0 e_value=3.6e-18 N=8 Chr4&Chr6 plus
+177-  0:	Chr4_fragment375_00140	Chr6_fragment14_00048	  8e-51
+177-  1:	Chr4_fragment375_00143	Chr6_fragment14_00051	 4e-167
+177-  2:	Chr4_fragment375_00144	Chr6_fragment14_00055	 3e-117
+177-  3:	Chr4_fragment375_00146	Chr6_fragment14_00059	 4e-147
+177-  4:	Chr4_fragment376_00030	Chr6_fragment14_00062	 9e-164
+177-  5:	Chr4_fragment376_00026	Chr6_fragment14_00067	  2e-47
+177-  6:	Chr4_fragment376_00028	Chr6_fragment14_00073	  3e-60
+177-  7:	Chr4_fragment376_00032	Chr6_fragment14_00079	  9e-83
+## Alignment 178: score=500.0 e_value=4.9e-14 N=12 Chr4&Chr7 plus
+178-  0:	Chr4_fragment158_00038	Chr7_fragment46_00012	 1e-149
+178-  1:	Chr4_fragment159_00008	Chr7_fragment46_00016	  5e-45
+178-  2:	Chr4_fragment160_00007	Chr7_fragment46_00021	 4e-124
+178-  3:	Chr4_fragment160_00012	Chr7_fragment46_00022	  5e-99
+178-  4:	Chr4_fragment160_00027	Chr7_fragment46_00023	  7e-57
+178-  5:	Chr4_fragment161_00005	Chr7_fragment47_00008	 7e-120
+178-  6:	Chr4_fragment161_00010	Chr7_fragment47_00009	 1e-126
+178-  7:	Chr4_fragment161_00035	Chr7_fragment47_00013	      0
+178-  8:	Chr4_fragment161_00036	Chr7_fragment47_00015	  1e-94
+178-  9:	Chr4_fragment161_00041	Chr7_fragment47_00016	      0
+178- 10:	Chr4_fragment161_00053	Chr7_fragment47_00019	 4e-169
+178- 11:	Chr4_fragment161_00054	Chr7_fragment47_00020	      0
+## Alignment 179: score=460.0 e_value=1.8e-12 N=10 Chr4&Chr7 plus
+179-  0:	Chr4_fragment317_00037	Chr7_fragment2_00013	  5e-72
+179-  1:	Chr4_fragment318_00001	Chr7_fragment2_00015	      0
+179-  2:	Chr4_fragment319_00001	Chr7_fragment3_00001	      0
+179-  3:	Chr4_fragment319_00006	Chr7_fragment3_00002	      0
+179-  4:	Chr4_fragment319_00014	Chr7_fragment3_00005	  1e-48
+179-  5:	Chr4_fragment319_00023	Chr7_fragment4_00001	  2e-35
+179-  6:	Chr4_fragment319_00026	Chr7_fragment4_00005	 1e-107
+179-  7:	Chr4_fragment319_00030	Chr7_fragment4_00011	      0
+179-  8:	Chr4_fragment319_00036	Chr7_fragment4_00012	  3e-65
+179-  9:	Chr4_fragment319_00038	Chr7_fragment4_00013	  3e-64
+## Alignment 180: score=385.0 e_value=4.9e-10 N=9 Chr4&Chr7 plus
+180-  0:	Chr4_fragment151_00055	Chr7_fragment47_00052	      0
+180-  1:	Chr4_fragment152_00011	Chr7_fragment47_00054	      0
+180-  2:	Chr4_fragment152_00020	Chr7_fragment47_00057	      0
+180-  3:	Chr4_fragment152_00022	Chr7_fragment47_00063	  2e-82
+180-  4:	Chr4_fragment152_00024	Chr7_fragment47_00066	 2e-179
+180-  5:	Chr4_fragment152_00042	Chr7_fragment47_00073	  5e-43
+180-  6:	Chr4_fragment152_00046	Chr7_fragment48_00002	      0
+180-  7:	Chr4_fragment152_00048	Chr7_fragment48_00007	      0
+180-  8:	Chr4_fragment152_00062	Chr7_fragment48_00010	 1e-147
+## Alignment 181: score=358.0 e_value=1.6e-10 N=8 Chr4&Chr7 plus
+181-  0:	Chr4_fragment208_00035	Chr7_fragment43_00003	 2e-149
+181-  1:	Chr4_fragment208_00037	Chr7_fragment43_00005	  5e-54
+181-  2:	Chr4_fragment208_00049	Chr7_fragment44_00002	  1e-63
+181-  3:	Chr4_fragment208_00050	Chr7_fragment44_00003	 6e-179
+181-  4:	Chr4_fragment208_00068	Chr7_fragment44_00008	  7e-86
+181-  5:	Chr4_fragment208_00070	Chr7_fragment44_00009	  1e-06
+181-  6:	Chr4_fragment208_00081	Chr7_fragment44_00013	  7e-97
+181-  7:	Chr4_fragment208_00084	Chr7_fragment44_00014	 4e-180
+## Alignment 182: score=309.0 e_value=1e-08 N=7 Chr4&Chr7 plus
+182-  0:	Chr4_fragment295_00041	Chr7_fragment37_00003	  6e-82
+182-  1:	Chr4_fragment295_00046	Chr7_fragment37_00004	  4e-65
+182-  2:	Chr4_fragment295_00054	Chr7_fragment37_00007	 1e-156
+182-  3:	Chr4_fragment296_00008	Chr7_fragment38_00010	      0
+182-  4:	Chr4_fragment296_00020	Chr7_fragment38_00013	      0
+182-  5:	Chr4_fragment296_00031	Chr7_fragment38_00014	      0
+182-  6:	Chr4_fragment296_00033	Chr7_fragment38_00015	      0
+## Alignment 183: score=307.0 e_value=4.5e-08 N=8 Chr4&Chr7 plus
+183-  0:	Chr4_fragment224_00010	Chr7_fragment28_00002	  2e-53
+183-  1:	Chr4_fragment224_00030	Chr7_fragment28_00007	      0
+183-  2:	Chr4_fragment224_00046	Chr7_fragment28_00013	  3e-74
+183-  3:	Chr4_fragment224_00060	Chr7_fragment28_00021	  5e-28
+183-  4:	Chr4_fragment225_00015	Chr7_fragment28_00034	      0
+183-  5:	Chr4_fragment225_00023	Chr7_fragment28_00035	 2e-148
+183-  6:	Chr4_fragment225_00033	Chr7_fragment28_00037	      0
+183-  7:	Chr4_fragment225_00045	Chr7_fragment28_00039	  8e-74
+## Alignment 184: score=299.0 e_value=3.4e-09 N=7 Chr4&Chr7 plus
+184-  0:	Chr4_fragment215_00020	Chr7_fragment25_00034	  3e-92
+184-  1:	Chr4_fragment216_00001	Chr7_fragment27_00001	      0
+184-  2:	Chr4_fragment216_00002	Chr7_fragment27_00002	      0
+184-  3:	Chr4_fragment216_00003	Chr7_fragment27_00008	  5e-72
+184-  4:	Chr4_fragment216_00004	Chr7_fragment27_00009	      0
+184-  5:	Chr4_fragment216_00013	Chr7_fragment27_00013	 5e-113
+184-  6:	Chr4_fragment217_00005	Chr7_fragment27_00016	  2e-73
+## Alignment 185: score=287.0 e_value=3.1e-09 N=7 Chr4&Chr7 plus
+185-  0:	Chr4_fragment14_00025	Chr7_fragment153_00012	 2e-121
+185-  1:	Chr4_fragment15_00005	Chr7_fragment153_00023	 3e-164
+185-  2:	Chr4_fragment15_00009	Chr7_fragment153_00024	  2e-90
+185-  3:	Chr4_fragment16_00001	Chr7_fragment153_00025	  3e-57
+185-  4:	Chr4_fragment16_00012	Chr7_fragment153_00027	      0
+185-  5:	Chr4_fragment16_00014	Chr7_fragment153_00049	      0
+185-  6:	Chr4_fragment17_00009	Chr7_fragment153_00052	      0
+## Alignment 186: score=280.0 e_value=2.5e-09 N=7 Chr4&Chr7 plus
+186-  0:	Chr4_fragment2_00035	Chr7_fragment141_00015	 1e-133
+186-  1:	Chr4_fragment2_00038	Chr7_fragment141_00019	 2e-146
+186-  2:	Chr4_fragment2_00057	Chr7_fragment141_00043	      0
+186-  3:	Chr4_fragment2_00073	Chr7_fragment141_00045	      0
+186-  4:	Chr4_fragment2_00078	Chr7_fragment141_00062	      0
+186-  5:	Chr4_fragment2_00082	Chr7_fragment141_00063	 5e-153
+186-  6:	Chr4_fragment2_00090	Chr7_fragment141_00074	 2e-109
+## Alignment 187: score=259.0 e_value=3e-06 N=6 Chr4&Chr7 plus
+187-  0:	Chr4_fragment363_00028	Chr7_fragment20_00002	      0
+187-  1:	Chr4_fragment363_00029	Chr7_fragment20_00007	      0
+187-  2:	Chr4_fragment363_00049	Chr7_fragment20_00012	      0
+187-  3:	Chr4_fragment363_00052	Chr7_fragment20_00013	 2e-171
+187-  4:	Chr4_fragment364_00006	Chr7_fragment21_00003	 2e-105
+187-  5:	Chr4_fragment364_00008	Chr7_fragment21_00005	      0
+## Alignment 188: score=259.0 e_value=7.9e-07 N=6 Chr4&Chr7 plus
+188-  0:	Chr4_fragment298_00030	Chr7_fragment38_00027	      0
+188-  1:	Chr4_fragment298_00036	Chr7_fragment38_00031	  2e-12
+188-  2:	Chr4_fragment298_00048	Chr7_fragment38_00032	      0
+188-  3:	Chr4_fragment299_00018	Chr7_fragment40_00002	      0
+188-  4:	Chr4_fragment299_00019	Chr7_fragment40_00003	      0
+188-  5:	Chr4_fragment299_00024	Chr7_fragment40_00005	  6e-94
+## Alignment 189: score=533.0 e_value=7.2e-22 N=13 Chr4&Chr7 minus
+189-  0:	Chr4_fragment126_00025	Chr7_fragment70_00011	      0
+189-  1:	Chr4_fragment126_00028	Chr7_fragment70_00010	  2e-47
+189-  2:	Chr4_fragment126_00044	Chr7_fragment70_00009	      0
+189-  3:	Chr4_fragment126_00046	Chr7_fragment70_00007	 2e-162
+189-  4:	Chr4_fragment126_00049	Chr7_fragment69_00040	 1e-114
+189-  5:	Chr4_fragment127_00001	Chr7_fragment69_00035	  5e-92
+189-  6:	Chr4_fragment127_00017	Chr7_fragment69_00029	      0
+189-  7:	Chr4_fragment127_00021	Chr7_fragment69_00026	 7e-111
+189-  8:	Chr4_fragment127_00041	Chr7_fragment69_00014	      0
+189-  9:	Chr4_fragment127_00065	Chr7_fragment69_00012	      0
+189- 10:	Chr4_fragment128_00005	Chr7_fragment69_00006	      0
+189- 11:	Chr4_fragment128_00022	Chr7_fragment69_00003	      0
+189- 12:	Chr4_fragment128_00024	Chr7_fragment69_00002	  7e-51
+## Alignment 190: score=515.0 e_value=1.7e-17 N=12 Chr4&Chr7 minus
+190-  0:	Chr4_fragment140_00005	Chr7_fragment65_00031	      0
+190-  1:	Chr4_fragment140_00019	Chr7_fragment65_00025	  8e-59
+190-  2:	Chr4_fragment140_00039	Chr7_fragment65_00023	  3e-69
+190-  3:	Chr4_fragment140_00042	Chr7_fragment65_00022	  5e-39
+190-  4:	Chr4_fragment140_00057	Chr7_fragment65_00019	 1e-142
+190-  5:	Chr4_fragment140_00060	Chr7_fragment65_00015	      0
+190-  6:	Chr4_fragment140_00063	Chr7_fragment65_00005	      0
+190-  7:	Chr4_fragment140_00065	Chr7_fragment65_00004	      0
+190-  8:	Chr4_fragment140_00066	Chr7_fragment65_00001	      0
+190-  9:	Chr4_fragment140_00077	Chr7_fragment63_00029	 3e-166
+190- 10:	Chr4_fragment140_00080	Chr7_fragment63_00028	  1e-83
+190- 11:	Chr4_fragment140_00091	Chr7_fragment63_00023	  4e-94
+## Alignment 191: score=461.0 e_value=2.8e-17 N=11 Chr4&Chr7 minus
+191-  0:	Chr4_fragment120_00073	Chr7_fragment71_00007	      0
+191-  1:	Chr4_fragment120_00075	Chr7_fragment71_00006	  2e-30
+191-  2:	Chr4_fragment120_00086	Chr7_fragment70_00033	      0
+191-  3:	Chr4_fragment120_00087	Chr7_fragment70_00027	      0
+191-  4:	Chr4_fragment120_00095	Chr7_fragment70_00026	      0
+191-  5:	Chr4_fragment120_00114	Chr7_fragment69_00040	 3e-114
+191-  6:	Chr4_fragment121_00002	Chr7_fragment69_00037	      0
+191-  7:	Chr4_fragment121_00005	Chr7_fragment69_00035	      0
+191-  8:	Chr4_fragment121_00014	Chr7_fragment69_00029	      0
+191-  9:	Chr4_fragment121_00018	Chr7_fragment69_00026	 1e-111
+191- 10:	Chr4_fragment122_00002	Chr7_fragment69_00014	      0
+## Alignment 192: score=438.0 e_value=5.2e-14 N=10 Chr4&Chr7 minus
+192-  0:	Chr4_fragment218_00005	Chr7_fragment27_00015	 4e-112
+192-  1:	Chr4_fragment219_00009	Chr7_fragment27_00014	  1e-84
+192-  2:	Chr4_fragment220_00006	Chr7_fragment27_00013	 8e-117
+192-  3:	Chr4_fragment220_00008	Chr7_fragment27_00009	      0
+192-  4:	Chr4_fragment220_00010	Chr7_fragment27_00008	  3e-72
+192-  5:	Chr4_fragment220_00017	Chr7_fragment27_00002	 4e-175
+192-  6:	Chr4_fragment220_00019	Chr7_fragment27_00001	      0
+192-  7:	Chr4_fragment220_00029	Chr7_fragment26_00013	  3e-74
+192-  8:	Chr4_fragment221_00008	Chr7_fragment26_00012	      0
+192-  9:	Chr4_fragment221_00013	Chr7_fragment26_00010	 7e-142
+## Alignment 193: score=353.0 e_value=2.1e-08 N=8 Chr4&Chr7 minus
+193-  0:	Chr4_fragment78_00034	Chr7_fragment92_00060	      0
+193-  1:	Chr4_fragment78_00037	Chr7_fragment92_00055	      0
+193-  2:	Chr4_fragment78_00045	Chr7_fragment92_00054	      0
+193-  3:	Chr4_fragment78_00046	Chr7_fragment92_00051	  1e-95
+193-  4:	Chr4_fragment78_00049	Chr7_fragment92_00045	      0
+193-  5:	Chr4_fragment78_00052	Chr7_fragment92_00034	      0
+193-  6:	Chr4_fragment79_00006	Chr7_fragment92_00028	 9e-139
+193-  7:	Chr4_fragment79_00010	Chr7_fragment92_00024	 2e-160
+## Alignment 194: score=352.0 e_value=3.1e-11 N=8 Chr4&Chr7 minus
+194-  0:	Chr4_fragment81_00015	Chr7_fragment90_00031	  7e-70
+194-  1:	Chr4_fragment81_00017	Chr7_fragment90_00029	  4e-62
+194-  2:	Chr4_fragment81_00018	Chr7_fragment90_00028	  3e-64
+194-  3:	Chr4_fragment81_00033	Chr7_fragment90_00025	  3e-93
+194-  4:	Chr4_fragment81_00044	Chr7_fragment90_00022	 3e-142
+194-  5:	Chr4_fragment81_00049	Chr7_fragment90_00011	  1e-39
+194-  6:	Chr4_fragment81_00059	Chr7_fragment90_00001	  2e-13
+194-  7:	Chr4_fragment81_00062	Chr7_fragment89_00032	  2e-57
+## Alignment 195: score=339.0 e_value=1.2e-09 N=8 Chr4&Chr7 minus
+195-  0:	Chr4_fragment134_00020	Chr7_fragment68_00052	      0
+195-  1:	Chr4_fragment134_00041	Chr7_fragment68_00046	  4e-93
+195-  2:	Chr4_fragment134_00042	Chr7_fragment68_00044	      0
+195-  3:	Chr4_fragment135_00005	Chr7_fragment68_00042	 5e-118
+195-  4:	Chr4_fragment135_00021	Chr7_fragment68_00041	  3e-55
+195-  5:	Chr4_fragment135_00025	Chr7_fragment68_00040	  2e-98
+195-  6:	Chr4_fragment135_00031	Chr7_fragment68_00038	      0
+195-  7:	Chr4_fragment136_00001	Chr7_fragment68_00032	      0
+## Alignment 196: score=336.0 e_value=5.7e-11 N=8 Chr4&Chr7 minus
+196-  0:	Chr4_fragment77_00002	Chr7_fragment90_00029	  1e-61
+196-  1:	Chr4_fragment77_00007	Chr7_fragment90_00028	  7e-66
+196-  2:	Chr4_fragment77_00021	Chr7_fragment90_00025	  4e-92
+196-  3:	Chr4_fragment77_00028	Chr7_fragment90_00022	 3e-108
+196-  4:	Chr4_fragment77_00034	Chr7_fragment90_00011	  2e-39
+196-  5:	Chr4_fragment77_00044	Chr7_fragment90_00001	  1e-13
+196-  6:	Chr4_fragment77_00045	Chr7_fragment89_00032	  1e-58
+196-  7:	Chr4_fragment77_00064	Chr7_fragment89_00016	  5e-34
+## Alignment 197: score=327.0 e_value=4.4e-09 N=8 Chr4&Chr7 minus
+197-  0:	Chr4_fragment177_00045	Chr7_fragment54_00010	      0
+197-  1:	Chr4_fragment178_00011	Chr7_fragment54_00009	      0
+197-  2:	Chr4_fragment178_00019	Chr7_fragment54_00007	      0
+197-  3:	Chr4_fragment178_00027	Chr7_fragment54_00005	  7e-46
+197-  4:	Chr4_fragment179_00015	Chr7_fragment53_00012	  4e-53
+197-  5:	Chr4_fragment180_00005	Chr7_fragment53_00005	  8e-51
+197-  6:	Chr4_fragment180_00008	Chr7_fragment53_00002	  4e-77
+197-  7:	Chr4_fragment180_00009	Chr7_fragment52_00033	      0
+## Alignment 198: score=322.0 e_value=7.4e-13 N=8 Chr4&Chr7 minus
+198-  0:	Chr4_fragment233_00001	Chr7_fragment42_00036	 2e-164
+198-  1:	Chr4_fragment233_00002	Chr7_fragment42_00035	      0
+198-  2:	Chr4_fragment233_00018	Chr7_fragment42_00033	      0
+198-  3:	Chr4_fragment233_00020	Chr7_fragment42_00032	  1e-79
+198-  4:	Chr4_fragment233_00042	Chr7_fragment42_00024	  1e-48
+198-  5:	Chr4_fragment233_00063	Chr7_fragment42_00014	      0
+198-  6:	Chr4_fragment233_00074	Chr7_fragment42_00007	 9e-138
+198-  7:	Chr4_fragment233_00086	Chr7_fragment42_00005	      0
+## Alignment 199: score=320.0 e_value=1.2e-08 N=7 Chr4&Chr7 minus
+199-  0:	Chr4_fragment168_00022	Chr7_fragment51_00024	      0
+199-  1:	Chr4_fragment168_00031	Chr7_fragment51_00021	 2e-143
+199-  2:	Chr4_fragment168_00035	Chr7_fragment51_00020	 1e-136
+199-  3:	Chr4_fragment168_00038	Chr7_fragment51_00014	 4e-104
+199-  4:	Chr4_fragment168_00048	Chr7_fragment51_00010	  3e-64
+199-  5:	Chr4_fragment168_00054	Chr7_fragment51_00005	 3e-113
+199-  6:	Chr4_fragment168_00055	Chr7_fragment51_00004	  4e-43
+## Alignment 200: score=309.0 e_value=9.7e-09 N=8 Chr4&Chr7 minus
+200-  0:	Chr4_fragment75_00002	Chr7_fragment101_00065	 4e-180
+200-  1:	Chr4_fragment75_00021	Chr7_fragment101_00052	 2e-119
+200-  2:	Chr4_fragment76_00005	Chr7_fragment101_00028	      0
+200-  3:	Chr4_fragment76_00009	Chr7_fragment101_00015	  5e-82
+200-  4:	Chr4_fragment76_00013	Chr7_fragment100_00038	      0
+200-  5:	Chr4_fragment76_00014	Chr7_fragment100_00033	      0
+200-  6:	Chr4_fragment76_00017	Chr7_fragment100_00027	      0
+200-  7:	Chr4_fragment76_00023	Chr7_fragment100_00026	      0
+## Alignment 201: score=307.0 e_value=2.5e-09 N=8 Chr4&Chr7 minus
+201-  0:	Chr4_fragment55_00015	Chr7_fragment108_00016	      0
+201-  1:	Chr4_fragment56_00021	Chr7_fragment107_00016	  2e-82
+201-  2:	Chr4_fragment56_00034	Chr7_fragment107_00009	  2e-48
+201-  3:	Chr4_fragment56_00041	Chr7_fragment106_00007	 7e-167
+201-  4:	Chr4_fragment56_00044	Chr7_fragment105_00033	  1e-33
+201-  5:	Chr4_fragment56_00065	Chr7_fragment105_00026	  1e-45
+201-  6:	Chr4_fragment56_00066	Chr7_fragment105_00024	 2e-167
+201-  7:	Chr4_fragment56_00068	Chr7_fragment105_00009	 3e-138
+## Alignment 202: score=303.0 e_value=4.8e-07 N=7 Chr4&Chr7 minus
+202-  0:	Chr4_fragment276_00026	Chr7_fragment31_00001	  9e-58
+202-  1:	Chr4_fragment276_00027	Chr7_fragment30_00007	 2e-120
+202-  2:	Chr4_fragment276_00031	Chr7_fragment30_00005	  1e-66
+202-  3:	Chr4_fragment276_00040	Chr7_fragment30_00003	  2e-90
+202-  4:	Chr4_fragment276_00057	Chr7_fragment29_00042	  1e-48
+202-  5:	Chr4_fragment277_00015	Chr7_fragment29_00039	      0
+202-  6:	Chr4_fragment277_00021	Chr7_fragment29_00037	  1e-47
+## Alignment 203: score=297.0 e_value=1.1e-08 N=7 Chr4&Chr7 minus
+203-  0:	Chr4_fragment230_00013	Chr7_fragment5_00016	      0
+203-  1:	Chr4_fragment230_00026	Chr7_fragment5_00014	 5e-149
+203-  2:	Chr4_fragment230_00045	Chr7_fragment5_00013	      0
+203-  3:	Chr4_fragment230_00069	Chr7_fragment5_00010	 1e-103
+203-  4:	Chr4_fragment230_00070	Chr7_fragment5_00008	  7e-36
+203-  5:	Chr4_fragment230_00071	Chr7_fragment5_00007	      0
+203-  6:	Chr4_fragment230_00073	Chr7_fragment5_00006	      0
+## Alignment 204: score=276.0 e_value=1.1e-06 N=7 Chr4&Chr7 minus
+204-  0:	Chr4_fragment82_00053	Chr7_fragment80_00058	  6e-57
+204-  1:	Chr4_fragment82_00069	Chr7_fragment80_00055	      0
+204-  2:	Chr4_fragment83_00005	Chr7_fragment80_00051	 1e-167
+204-  3:	Chr4_fragment83_00009	Chr7_fragment80_00048	      0
+204-  4:	Chr4_fragment83_00013	Chr7_fragment80_00040	  2e-47
+204-  5:	Chr4_fragment83_00022	Chr7_fragment80_00037	  4e-35
+204-  6:	Chr4_fragment83_00039	Chr7_fragment80_00011	 5e-176
+## Alignment 205: score=274.0 e_value=5.5e-07 N=7 Chr4&Chr7 minus
+205-  0:	Chr4_fragment53_00034	Chr7_fragment113_00050	 5e-133
+205-  1:	Chr4_fragment53_00037	Chr7_fragment113_00039	      0
+205-  2:	Chr4_fragment53_00042	Chr7_fragment113_00033	  6e-48
+205-  3:	Chr4_fragment54_00013	Chr7_fragment113_00010	  3e-98
+205-  4:	Chr4_fragment55_00002	Chr7_fragment113_00004	  2e-78
+205-  5:	Chr4_fragment55_00016	Chr7_fragment112_00035	      0
+205-  6:	Chr4_fragment56_00005	Chr7_fragment112_00013	 3e-139
+## Alignment 206: score=269.0 e_value=4.7e-07 N=7 Chr4&Chr7 minus
+206-  0:	Chr4_fragment327_00003	Chr7_fragment14_00001	      0
+206-  1:	Chr4_fragment327_00004	Chr7_fragment13_00028	      0
+206-  2:	Chr4_fragment327_00023	Chr7_fragment13_00023	  1e-61
+206-  3:	Chr4_fragment328_00009	Chr7_fragment13_00017	      0
+206-  4:	Chr4_fragment328_00024	Chr7_fragment13_00014	      0
+206-  5:	Chr4_fragment328_00034	Chr7_fragment13_00013	      0
+206-  6:	Chr4_fragment330_00004	Chr7_fragment13_00010	  3e-41
+## Alignment 207: score=267.0 e_value=1.8e-08 N=6 Chr4&Chr7 minus
+207-  0:	Chr4_fragment138_00009	Chr7_fragment68_00002	      0
+207-  1:	Chr4_fragment138_00010	Chr7_fragment67_00007	  2e-56
+207-  2:	Chr4_fragment138_00023	Chr7_fragment67_00003	      0
+207-  3:	Chr4_fragment138_00038	Chr7_fragment66_00039	  1e-52
+207-  4:	Chr4_fragment138_00040	Chr7_fragment66_00038	 3e-154
+207-  5:	Chr4_fragment138_00045	Chr7_fragment66_00037	      0
+## Alignment 208: score=261.0 e_value=3e-06 N=7 Chr4&Chr7 minus
+208-  0:	Chr4_fragment115_00083	Chr7_fragment73_00020	 1e-157
+208-  1:	Chr4_fragment116_00008	Chr7_fragment73_00013	      0
+208-  2:	Chr4_fragment117_00001	Chr7_fragment73_00001	 1e-148
+208-  3:	Chr4_fragment117_00009	Chr7_fragment72_00034	  2e-81
+208-  4:	Chr4_fragment119_00012	Chr7_fragment72_00024	 4e-128
+208-  5:	Chr4_fragment119_00032	Chr7_fragment72_00020	  1e-21
+208-  6:	Chr4_fragment120_00005	Chr7_fragment71_00012	      0
+## Alignment 209: score=260.0 e_value=7.7e-09 N=6 Chr4&Chr7 minus
+209-  0:	Chr4_fragment279_00073	Chr7_fragment31_00061	      0
+209-  1:	Chr4_fragment279_00094	Chr7_fragment31_00053	 2e-173
+209-  2:	Chr4_fragment279_00097	Chr7_fragment31_00052	 9e-139
+209-  3:	Chr4_fragment279_00098	Chr7_fragment31_00049	  3e-45
+209-  4:	Chr4_fragment279_00111	Chr7_fragment31_00047	 1e-157
+209-  5:	Chr4_fragment279_00113	Chr7_fragment31_00041	 3e-180
+## Alignment 210: score=250.0 e_value=2.2e-06 N=6 Chr4&Chr7 minus
+210-  0:	Chr4_fragment315_00044	Chr7_fragment7_00016	  3e-43
+210-  1:	Chr4_fragment315_00046	Chr7_fragment7_00013	 1e-100
+210-  2:	Chr4_fragment315_00052	Chr7_fragment7_00012	      0
+210-  3:	Chr4_fragment315_00062	Chr7_fragment7_00010	      0
+210-  4:	Chr4_fragment315_00076	Chr7_fragment7_00009	  8e-94
+210-  5:	Chr4_fragment315_00098	Chr7_fragment7_00003	  2e-59
+## Alignment 211: score=568.0 e_value=4.7e-24 N=12 Chr5&Chr5 minus
+211-  0:	Chr5_fragment58_00001	Chr5_fragment86_00034	  8e-88
+211-  1:	Chr5_fragment58_00002	Chr5_fragment86_00030	      0
+211-  2:	Chr5_fragment58_00003	Chr5_fragment86_00028	      0
+211-  3:	Chr5_fragment58_00004	Chr5_fragment86_00027	 5e-124
+211-  4:	Chr5_fragment58_00005	Chr5_fragment86_00026	      0
+211-  5:	Chr5_fragment58_00016	Chr5_fragment86_00019	      0
+211-  6:	Chr5_fragment58_00019	Chr5_fragment86_00016	 2e-112
+211-  7:	Chr5_fragment58_00020	Chr5_fragment86_00015	      0
+211-  8:	Chr5_fragment58_00021	Chr5_fragment86_00014	  1e-91
+211-  9:	Chr5_fragment58_00031	Chr5_fragment86_00010	  3e-70
+211- 10:	Chr5_fragment58_00032	Chr5_fragment86_00009	      0
+211- 11:	Chr5_fragment58_00038	Chr5_fragment86_00001	      0
+## Alignment 212: score=558.0 e_value=6.5e-21 N=12 Chr5&Chr5 minus
+212-  0:	Chr5_fragment116_00001	Chr5_fragment119_00025	      0
+212-  1:	Chr5_fragment116_00006	Chr5_fragment119_00022	 3e-135
+212-  2:	Chr5_fragment116_00008	Chr5_fragment119_00021	      0
+212-  3:	Chr5_fragment116_00009	Chr5_fragment119_00020	      0
+212-  4:	Chr5_fragment116_00012	Chr5_fragment119_00015	      0
+212-  5:	Chr5_fragment116_00013	Chr5_fragment119_00014	      0
+212-  6:	Chr5_fragment116_00014	Chr5_fragment119_00013	      0
+212-  7:	Chr5_fragment116_00015	Chr5_fragment119_00011	      0
+212-  8:	Chr5_fragment116_00016	Chr5_fragment119_00008	      0
+212-  9:	Chr5_fragment116_00017	Chr5_fragment119_00004	      0
+212- 10:	Chr5_fragment116_00021	Chr5_fragment118_00023	 9e-177
+212- 11:	Chr5_fragment118_00007	Chr5_fragment118_00008	  3e-44
+## Alignment 213: score=485.0 e_value=4.4e-13 N=10 Chr5&Chr5 minus
+213-  0:	Chr5_fragment106_00002	Chr5_fragment107_00016	  1e-76
+213-  1:	Chr5_fragment106_00003	Chr5_fragment107_00014	 6e-161
+213-  2:	Chr5_fragment106_00005	Chr5_fragment107_00013	      0
+213-  3:	Chr5_fragment106_00008	Chr5_fragment107_00011	      0
+213-  4:	Chr5_fragment106_00010	Chr5_fragment107_00007	      0
+213-  5:	Chr5_fragment106_00014	Chr5_fragment107_00005	      0
+213-  6:	Chr5_fragment106_00016	Chr5_fragment107_00004	 3e-159
+213-  7:	Chr5_fragment106_00017	Chr5_fragment107_00003	 6e-142
+213-  8:	Chr5_fragment106_00018	Chr5_fragment107_00002	  1e-85
+213-  9:	Chr5_fragment106_00024	Chr5_fragment107_00001	      0
+## Alignment 214: score=392.0 e_value=8.8e-12 N=9 Chr5&Chr5 minus
+214-  0:	Chr5_fragment27_00054	Chr5_fragment28_00032	  8e-86
+214-  1:	Chr5_fragment27_00055	Chr5_fragment28_00029	 1e-160
+214-  2:	Chr5_fragment27_00057	Chr5_fragment28_00027	      0
+214-  3:	Chr5_fragment27_00063	Chr5_fragment28_00021	  3e-75
+214-  4:	Chr5_fragment27_00069	Chr5_fragment28_00019	      0
+214-  5:	Chr5_fragment27_00082	Chr5_fragment28_00012	      0
+214-  6:	Chr5_fragment27_00091	Chr5_fragment28_00007	      0
+214-  7:	Chr5_fragment27_00092	Chr5_fragment28_00005	      0
+214-  8:	Chr5_fragment27_00117	Chr5_fragment27_00133	 1e-175
+## Alignment 215: score=362.0 e_value=1.9e-10 N=9 Chr5&Chr5 minus
+215-  0:	Chr5_fragment16_00254	Chr5_fragment25_00011	      0
+215-  1:	Chr5_fragment17_00011	Chr5_fragment23_00005	  8e-92
+215-  2:	Chr5_fragment17_00017	Chr5_fragment23_00004	      0
+215-  3:	Chr5_fragment17_00025	Chr5_fragment23_00001	 1e-129
+215-  4:	Chr5_fragment17_00032	Chr5_fragment22_00015	      0
+215-  5:	Chr5_fragment17_00055	Chr5_fragment22_00005	      0
+215-  6:	Chr5_fragment17_00064	Chr5_fragment22_00003	      0
+215-  7:	Chr5_fragment18_00014	Chr5_fragment21_00013	      0
+215-  8:	Chr5_fragment18_00020	Chr5_fragment21_00006	      0
+## Alignment 216: score=338.0 e_value=1.6e-08 N=7 Chr5&Chr5 minus
+216-  0:	Chr5_fragment71_00003	Chr5_fragment72_00014	      0
+216-  1:	Chr5_fragment71_00004	Chr5_fragment72_00013	  6e-91
+216-  2:	Chr5_fragment71_00007	Chr5_fragment72_00008	      0
+216-  3:	Chr5_fragment71_00013	Chr5_fragment72_00006	      0
+216-  4:	Chr5_fragment71_00015	Chr5_fragment72_00004	      0
+216-  5:	Chr5_fragment71_00016	Chr5_fragment72_00003	      0
+216-  6:	Chr5_fragment71_00019	Chr5_fragment72_00001	      0
+## Alignment 217: score=297.0 e_value=2.2e-06 N=6 Chr5&Chr5 minus
+217-  0:	Chr5_fragment132_00001	Chr5_fragment133_00008	      0
+217-  1:	Chr5_fragment132_00003	Chr5_fragment133_00007	      0
+217-  2:	Chr5_fragment132_00004	Chr5_fragment133_00006	      0
+217-  3:	Chr5_fragment132_00005	Chr5_fragment133_00005	      0
+217-  4:	Chr5_fragment132_00006	Chr5_fragment133_00003	      0
+217-  5:	Chr5_fragment132_00007	Chr5_fragment133_00002	 2e-118
+## Alignment 218: score=257.0 e_value=8.6e-07 N=6 Chr5&Chr5 minus
+218-  0:	Chr5_fragment16_00202	Chr5_fragment26_00072	  1e-51
+218-  1:	Chr5_fragment16_00227	Chr5_fragment26_00063	 2e-173
+218-  2:	Chr5_fragment16_00228	Chr5_fragment26_00061	 8e-104
+218-  3:	Chr5_fragment16_00229	Chr5_fragment26_00060	      0
+218-  4:	Chr5_fragment16_00242	Chr5_fragment26_00052	      0
+218-  5:	Chr5_fragment16_00249	Chr5_fragment26_00049	      0
+## Alignment 219: score=1634.0 e_value=4.6e-76 N=37 Chr5&Chr6 plus
+219-  0:	Chr5_fragment137_00020	Chr6_fragment119_00037	      0
+219-  1:	Chr5_fragment137_00021	Chr6_fragment119_00038	 1e-133
+219-  2:	Chr5_fragment138_00001	Chr6_fragment119_00059	      0
+219-  3:	Chr5_fragment138_00005	Chr6_fragment119_00062	      0
+219-  4:	Chr5_fragment138_00011	Chr6_fragment119_00066	  9e-98
+219-  5:	Chr5_fragment138_00013	Chr6_fragment119_00070	      0
+219-  6:	Chr5_fragment138_00015	Chr6_fragment119_00075	      0
+219-  7:	Chr5_fragment138_00016	Chr6_fragment119_00076	  2e-93
+219-  8:	Chr5_fragment138_00017	Chr6_fragment119_00079	  4e-39
+219-  9:	Chr5_fragment138_00021	Chr6_fragment119_00084	      0
+219- 10:	Chr5_fragment138_00036	Chr6_fragment119_00095	      0
+219- 11:	Chr5_fragment138_00038	Chr6_fragment119_00096	  5e-55
+219- 12:	Chr5_fragment138_00040	Chr6_fragment119_00097	 2e-175
+219- 13:	Chr5_fragment138_00049	Chr6_fragment119_00099	      0
+219- 14:	Chr5_fragment138_00058	Chr6_fragment119_00102	      0
+219- 15:	Chr5_fragment138_00064	Chr6_fragment119_00108	  5e-39
+219- 16:	Chr5_fragment138_00068	Chr6_fragment119_00112	      0
+219- 17:	Chr5_fragment138_00071	Chr6_fragment119_00120	  7e-70
+219- 18:	Chr5_fragment138_00078	Chr6_fragment119_00124	 3e-162
+219- 19:	Chr5_fragment138_00099	Chr6_fragment120_00006	      0
+219- 20:	Chr5_fragment140_00003	Chr6_fragment120_00017	      0
+219- 21:	Chr5_fragment140_00004	Chr6_fragment120_00018	  1e-16
+219- 22:	Chr5_fragment140_00007	Chr6_fragment120_00019	 5e-102
+219- 23:	Chr5_fragment141_00003	Chr6_fragment120_00021	      0
+219- 24:	Chr5_fragment141_00004	Chr6_fragment120_00022	 4e-175
+219- 25:	Chr5_fragment143_00001	Chr6_fragment121_00021	      0
+219- 26:	Chr5_fragment143_00005	Chr6_fragment121_00023	  1e-67
+219- 27:	Chr5_fragment143_00009	Chr6_fragment121_00025	      0
+219- 28:	Chr5_fragment143_00010	Chr6_fragment121_00027	 8e-143
+219- 29:	Chr5_fragment143_00011	Chr6_fragment121_00028	  1e-12
+219- 30:	Chr5_fragment143_00015	Chr6_fragment121_00029	      0
+219- 31:	Chr5_fragment143_00017	Chr6_fragment121_00031	      0
+219- 32:	Chr5_fragment143_00023	Chr6_fragment121_00038	      0
+219- 33:	Chr5_fragment143_00032	Chr6_fragment122_00009	      0
+219- 34:	Chr5_fragment144_00008	Chr6_fragment122_00021	  4e-86
+219- 35:	Chr5_fragment144_00012	Chr6_fragment122_00022	 6e-120
+219- 36:	Chr5_fragment144_00023	Chr6_fragment122_00028	      0
+## Alignment 220: score=1524.0 e_value=1.2e-70 N=35 Chr5&Chr6 plus
+220-  0:	Chr5_fragment113_00003	Chr6_fragment104_00001	      0
+220-  1:	Chr5_fragment113_00005	Chr6_fragment104_00005	  3e-23
+220-  2:	Chr5_fragment114_00005	Chr6_fragment104_00030	      0
+220-  3:	Chr5_fragment114_00006	Chr6_fragment104_00035	  2e-71
+220-  4:	Chr5_fragment114_00010	Chr6_fragment105_00001	 3e-146
+220-  5:	Chr5_fragment114_00011	Chr6_fragment105_00002	 5e-170
+220-  6:	Chr5_fragment114_00017	Chr6_fragment105_00009	  3e-69
+220-  7:	Chr5_fragment114_00023	Chr6_fragment105_00011	  3e-31
+220-  8:	Chr5_fragment115_00008	Chr6_fragment105_00033	  2e-40
+220-  9:	Chr5_fragment115_00015	Chr6_fragment105_00038	  1e-79
+220- 10:	Chr5_fragment115_00016	Chr6_fragment105_00039	      0
+220- 11:	Chr5_fragment115_00017	Chr6_fragment105_00045	  5e-66
+220- 12:	Chr5_fragment115_00029	Chr6_fragment105_00049	  4e-61
+220- 13:	Chr5_fragment115_00031	Chr6_fragment105_00052	  3e-64
+220- 14:	Chr5_fragment115_00037	Chr6_fragment105_00053	  1e-73
+220- 15:	Chr5_fragment115_00044	Chr6_fragment105_00056	  4e-76
+220- 16:	Chr5_fragment115_00045	Chr6_fragment105_00063	      0
+220- 17:	Chr5_fragment115_00050	Chr6_fragment105_00072	  8e-33
+220- 18:	Chr5_fragment115_00053	Chr6_fragment105_00074	  1e-87
+220- 19:	Chr5_fragment115_00059	Chr6_fragment105_00077	      0
+220- 20:	Chr5_fragment115_00060	Chr6_fragment105_00079	  4e-98
+220- 21:	Chr5_fragment115_00063	Chr6_fragment105_00080	  1e-54
+220- 22:	Chr5_fragment115_00085	Chr6_fragment107_00012	 6e-127
+220- 23:	Chr5_fragment115_00090	Chr6_fragment107_00014	 8e-124
+220- 24:	Chr5_fragment115_00091	Chr6_fragment107_00015	  2e-86
+220- 25:	Chr5_fragment115_00096	Chr6_fragment107_00021	  3e-80
+220- 26:	Chr5_fragment115_00102	Chr6_fragment107_00027	      0
+220- 27:	Chr5_fragment115_00103	Chr6_fragment107_00028	      0
+220- 28:	Chr5_fragment115_00113	Chr6_fragment108_00003	  7e-61
+220- 29:	Chr5_fragment115_00119	Chr6_fragment108_00007	      0
+220- 30:	Chr5_fragment115_00127	Chr6_fragment108_00012	 7e-176
+220- 31:	Chr5_fragment115_00141	Chr6_fragment108_00031	  2e-60
+220- 32:	Chr5_fragment115_00144	Chr6_fragment108_00042	  1e-55
+220- 33:	Chr5_fragment115_00148	Chr6_fragment108_00045	 4e-163
+220- 34:	Chr5_fragment115_00152	Chr6_fragment108_00051	  1e-42
+## Alignment 221: score=1209.0 e_value=4.4e-54 N=28 Chr5&Chr6 plus
+221-  0:	Chr5_fragment106_00027	Chr6_fragment98_00036	      0
+221-  1:	Chr5_fragment107_00003	Chr6_fragment98_00045	  2e-77
+221-  2:	Chr5_fragment107_00005	Chr6_fragment99_00004	      0
+221-  3:	Chr5_fragment107_00007	Chr6_fragment99_00006	 3e-126
+221-  4:	Chr5_fragment107_00014	Chr6_fragment99_00010	 8e-149
+221-  5:	Chr5_fragment107_00016	Chr6_fragment99_00013	  4e-26
+221-  6:	Chr5_fragment107_00022	Chr6_fragment99_00017	      0
+221-  7:	Chr5_fragment107_00031	Chr6_fragment99_00024	  1e-76
+221-  8:	Chr5_fragment108_00003	Chr6_fragment99_00032	      0
+221-  9:	Chr5_fragment108_00019	Chr6_fragment99_00038	      0
+221- 10:	Chr5_fragment108_00026	Chr6_fragment99_00042	      0
+221- 11:	Chr5_fragment109_00002	Chr6_fragment99_00051	      0
+221- 12:	Chr5_fragment109_00004	Chr6_fragment99_00057	      0
+221- 13:	Chr5_fragment109_00011	Chr6_fragment99_00062	      0
+221- 14:	Chr5_fragment109_00012	Chr6_fragment99_00063	      0
+221- 15:	Chr5_fragment109_00014	Chr6_fragment99_00066	      0
+221- 16:	Chr5_fragment109_00016	Chr6_fragment99_00074	      0
+221- 17:	Chr5_fragment109_00023	Chr6_fragment99_00079	 5e-157
+221- 18:	Chr5_fragment109_00038	Chr6_fragment100_00005	  5e-82
+221- 19:	Chr5_fragment109_00040	Chr6_fragment100_00008	  7e-64
+221- 20:	Chr5_fragment109_00063	Chr6_fragment101_00008	  3e-38
+221- 21:	Chr5_fragment109_00064	Chr6_fragment101_00013	  2e-38
+221- 22:	Chr5_fragment109_00068	Chr6_fragment101_00014	  7e-30
+221- 23:	Chr5_fragment110_00007	Chr6_fragment102_00005	      0
+221- 24:	Chr5_fragment110_00009	Chr6_fragment102_00009	      0
+221- 25:	Chr5_fragment110_00018	Chr6_fragment103_00009	  1e-89
+221- 26:	Chr5_fragment110_00019	Chr6_fragment103_00016	      0
+221- 27:	Chr5_fragment110_00020	Chr6_fragment103_00017	      0
+## Alignment 222: score=502.0 e_value=6.4e-16 N=11 Chr5&Chr6 plus
+222-  0:	Chr5_fragment102_00052	Chr6_fragment88_00024	  9e-54
+222-  1:	Chr5_fragment102_00054	Chr6_fragment88_00025	      0
+222-  2:	Chr5_fragment102_00059	Chr6_fragment88_00027	 6e-176
+222-  3:	Chr5_fragment102_00061	Chr6_fragment88_00028	      0
+222-  4:	Chr5_fragment103_00019	Chr6_fragment90_00001	      0
+222-  5:	Chr5_fragment103_00024	Chr6_fragment91_00003	  5e-55
+222-  6:	Chr5_fragment103_00027	Chr6_fragment91_00008	  1e-68
+222-  7:	Chr5_fragment103_00029	Chr6_fragment91_00010	      0
+222-  8:	Chr5_fragment103_00030	Chr6_fragment91_00011	      0
+222-  9:	Chr5_fragment103_00035	Chr6_fragment91_00013	      0
+222- 10:	Chr5_fragment104_00008	Chr6_fragment91_00018	 3e-142
+## Alignment 223: score=463.0 e_value=1.4e-13 N=10 Chr5&Chr6 plus
+223-  0:	Chr5_fragment128_00001	Chr6_fragment116_00013	  4e-61
+223-  1:	Chr5_fragment128_00008	Chr6_fragment116_00014	      0
+223-  2:	Chr5_fragment128_00018	Chr6_fragment116_00021	  2e-75
+223-  3:	Chr5_fragment128_00020	Chr6_fragment116_00022	      0
+223-  4:	Chr5_fragment128_00026	Chr6_fragment116_00023	      0
+223-  5:	Chr5_fragment128_00027	Chr6_fragment116_00025	  1e-56
+223-  6:	Chr5_fragment129_00006	Chr6_fragment116_00026	      0
+223-  7:	Chr5_fragment129_00010	Chr6_fragment116_00031	      0
+223-  8:	Chr5_fragment129_00012	Chr6_fragment116_00032	      0
+223-  9:	Chr5_fragment129_00015	Chr6_fragment116_00036	 2e-132
+## Alignment 224: score=421.0 e_value=5.4e-13 N=9 Chr5&Chr6 plus
+224-  0:	Chr5_fragment146_00024	Chr6_fragment124_00014	      0
+224-  1:	Chr5_fragment146_00027	Chr6_fragment124_00021	 1e-109
+224-  2:	Chr5_fragment146_00028	Chr6_fragment124_00022	 4e-127
+224-  3:	Chr5_fragment146_00033	Chr6_fragment124_00025	 3e-103
+224-  4:	Chr5_fragment146_00035	Chr6_fragment124_00027	  7e-72
+224-  5:	Chr5_fragment146_00036	Chr6_fragment124_00029	  5e-96
+224-  6:	Chr5_fragment146_00037	Chr6_fragment124_00032	 3e-116
+224-  7:	Chr5_fragment146_00038	Chr6_fragment124_00036	      0
+224-  8:	Chr5_fragment146_00051	Chr6_fragment124_00039	      0
+## Alignment 225: score=386.0 e_value=1.5e-10 N=9 Chr5&Chr6 plus
+225-  0:	Chr5_fragment64_00032	Chr6_fragment64_00005	  4e-77
+225-  1:	Chr5_fragment64_00037	Chr6_fragment64_00008	      0
+225-  2:	Chr5_fragment64_00038	Chr6_fragment64_00010	      0
+225-  3:	Chr5_fragment66_00009	Chr6_fragment64_00024	  3e-89
+225-  4:	Chr5_fragment66_00011	Chr6_fragment64_00028	 5e-160
+225-  5:	Chr5_fragment67_00019	Chr6_fragment64_00049	  1e-92
+225-  6:	Chr5_fragment68_00016	Chr6_fragment65_00010	      0
+225-  7:	Chr5_fragment69_00001	Chr6_fragment65_00013	      0
+225-  8:	Chr5_fragment69_00005	Chr6_fragment65_00015	 4e-175
+## Alignment 226: score=367.0 e_value=4.3e-10 N=8 Chr5&Chr6 plus
+226-  0:	Chr5_fragment131_00001	Chr6_fragment117_00008	  6e-91
+226-  1:	Chr5_fragment131_00003	Chr6_fragment117_00009	 7e-111
+226-  2:	Chr5_fragment131_00006	Chr6_fragment117_00010	  3e-97
+226-  3:	Chr5_fragment131_00007	Chr6_fragment117_00015	      0
+226-  4:	Chr5_fragment131_00014	Chr6_fragment117_00028	      0
+226-  5:	Chr5_fragment131_00015	Chr6_fragment117_00031	  3e-69
+226-  6:	Chr5_fragment131_00023	Chr6_fragment117_00041	 2e-115
+226-  7:	Chr5_fragment131_00027	Chr6_fragment117_00042	      0
+## Alignment 227: score=337.0 e_value=6.4e-11 N=8 Chr5&Chr6 plus
+227-  0:	Chr5_fragment100_00027	Chr6_fragment86_00001	  6e-89
+227-  1:	Chr5_fragment100_00033	Chr6_fragment86_00008	      0
+227-  2:	Chr5_fragment100_00046	Chr6_fragment86_00010	  3e-57
+227-  3:	Chr5_fragment100_00061	Chr6_fragment86_00017	  3e-75
+227-  4:	Chr5_fragment100_00074	Chr6_fragment86_00018	  1e-77
+227-  5:	Chr5_fragment100_00081	Chr6_fragment86_00037	 4e-158
+227-  6:	Chr5_fragment100_00083	Chr6_fragment86_00039	  1e-89
+227-  7:	Chr5_fragment101_00001	Chr6_fragment86_00040	      0
+## Alignment 228: score=324.0 e_value=1.2e-11 N=8 Chr5&Chr6 plus
+228-  0:	Chr5_fragment62_00012	Chr6_fragment61_00045	 7e-139
+228-  1:	Chr5_fragment62_00013	Chr6_fragment62_00008	 7e-110
+228-  2:	Chr5_fragment62_00015	Chr6_fragment62_00017	  3e-58
+228-  3:	Chr5_fragment62_00016	Chr6_fragment62_00019	 6e-141
+228-  4:	Chr5_fragment62_00023	Chr6_fragment62_00025	      0
+228-  5:	Chr5_fragment63_00006	Chr6_fragment62_00051	 1e-175
+228-  6:	Chr5_fragment63_00007	Chr6_fragment62_00056	  1e-82
+228-  7:	Chr5_fragment64_00010	Chr6_fragment62_00080	 5e-175
+## Alignment 229: score=307.0 e_value=7.5e-10 N=7 Chr5&Chr6 plus
+229-  0:	Chr5_fragment77_00117	Chr6_fragment72_00005	 9e-178
+229-  1:	Chr5_fragment77_00120	Chr6_fragment73_00001	      0
+229-  2:	Chr5_fragment77_00128	Chr6_fragment73_00006	 2e-117
+229-  3:	Chr5_fragment77_00135	Chr6_fragment73_00007	      0
+229-  4:	Chr5_fragment77_00137	Chr6_fragment73_00008	  5e-28
+229-  5:	Chr5_fragment77_00138	Chr6_fragment73_00011	 9e-166
+229-  6:	Chr5_fragment77_00151	Chr6_fragment73_00036	  2e-32
+## Alignment 230: score=299.0 e_value=5.8e-07 N=7 Chr5&Chr6 plus
+230-  0:	Chr5_fragment6_00001	Chr6_fragment8_00029	 2e-176
+230-  1:	Chr5_fragment6_00008	Chr6_fragment8_00045	      0
+230-  2:	Chr5_fragment6_00009	Chr6_fragment8_00049	  7e-81
+230-  3:	Chr5_fragment6_00013	Chr6_fragment9_00004	  4e-78
+230-  4:	Chr5_fragment6_00014	Chr6_fragment9_00012	      0
+230-  5:	Chr5_fragment6_00015	Chr6_fragment9_00018	      0
+230-  6:	Chr5_fragment6_00024	Chr6_fragment10_00007	  5e-07
+## Alignment 231: score=1702.0 e_value=5.8e-83 N=39 Chr5&Chr6 minus
+231-  0:	Chr5_fragment119_00008	Chr6_fragment115_00003	  8e-70
+231-  1:	Chr5_fragment119_00031	Chr6_fragment113_00008	  7e-90
+231-  2:	Chr5_fragment119_00037	Chr6_fragment113_00007	  9e-94
+231-  3:	Chr5_fragment120_00004	Chr6_fragment113_00002	      0
+231-  4:	Chr5_fragment120_00005	Chr6_fragment113_00001	 4e-123
+231-  5:	Chr5_fragment120_00010	Chr6_fragment111_00002	      0
+231-  6:	Chr5_fragment120_00033	Chr6_fragment110_00066	  8e-73
+231-  7:	Chr5_fragment120_00035	Chr6_fragment110_00065	  5e-40
+231-  8:	Chr5_fragment120_00036	Chr6_fragment110_00064	      0
+231-  9:	Chr5_fragment120_00043	Chr6_fragment110_00061	      0
+231- 10:	Chr5_fragment120_00053	Chr6_fragment110_00048	      0
+231- 11:	Chr5_fragment120_00055	Chr6_fragment110_00047	      0
+231- 12:	Chr5_fragment120_00061	Chr6_fragment110_00038	      0
+231- 13:	Chr5_fragment120_00065	Chr6_fragment110_00025	 6e-117
+231- 14:	Chr5_fragment121_00002	Chr6_fragment110_00024	  2e-32
+231- 15:	Chr5_fragment121_00011	Chr6_fragment110_00022	      0
+231- 16:	Chr5_fragment121_00020	Chr6_fragment110_00014	  1e-86
+231- 17:	Chr5_fragment123_00011	Chr6_fragment110_00004	  3e-89
+231- 18:	Chr5_fragment123_00012	Chr6_fragment109_00048	 1e-135
+231- 19:	Chr5_fragment124_00017	Chr6_fragment109_00040	  2e-89
+231- 20:	Chr5_fragment124_00024	Chr6_fragment109_00031	      0
+231- 21:	Chr5_fragment125_00004	Chr6_fragment109_00026	  1e-67
+231- 22:	Chr5_fragment125_00007	Chr6_fragment109_00023	      0
+231- 23:	Chr5_fragment125_00009	Chr6_fragment109_00021	  2e-56
+231- 24:	Chr5_fragment125_00025	Chr6_fragment109_00017	  3e-66
+231- 25:	Chr5_fragment125_00031	Chr6_fragment109_00011	      0
+231- 26:	Chr5_fragment125_00035	Chr6_fragment109_00010	 1e-173
+231- 27:	Chr5_fragment125_00036	Chr6_fragment109_00005	      0
+231- 28:	Chr5_fragment125_00040	Chr6_fragment109_00002	      0
+231- 29:	Chr5_fragment125_00049	Chr6_fragment108_00076	      0
+231- 30:	Chr5_fragment125_00050	Chr6_fragment108_00075	  6e-65
+231- 31:	Chr5_fragment125_00051	Chr6_fragment108_00074	      0
+231- 32:	Chr5_fragment125_00056	Chr6_fragment108_00070	  2e-88
+231- 33:	Chr5_fragment125_00058	Chr6_fragment108_00069	  1e-81
+231- 34:	Chr5_fragment125_00060	Chr6_fragment108_00064	      0
+231- 35:	Chr5_fragment125_00065	Chr6_fragment108_00063	 2e-173
+231- 36:	Chr5_fragment125_00066	Chr6_fragment108_00057	      0
+231- 37:	Chr5_fragment125_00069	Chr6_fragment108_00053	      0
+231- 38:	Chr5_fragment125_00074	Chr6_fragment108_00051	  2e-40
+## Alignment 232: score=818.0 e_value=3.2e-29 N=19 Chr5&Chr6 minus
+232-  0:	Chr5_fragment134_00040	Chr6_fragment118_00068	      0
+232-  1:	Chr5_fragment134_00044	Chr6_fragment118_00060	  5e-08
+232-  2:	Chr5_fragment134_00048	Chr6_fragment118_00058	  9e-32
+232-  3:	Chr5_fragment134_00050	Chr6_fragment118_00055	  7e-98
+232-  4:	Chr5_fragment135_00001	Chr6_fragment118_00051	 7e-107
+232-  5:	Chr5_fragment135_00007	Chr6_fragment118_00050	  4e-58
+232-  6:	Chr5_fragment135_00010	Chr6_fragment118_00047	  3e-39
+232-  7:	Chr5_fragment135_00011	Chr6_fragment118_00046	      0
+232-  8:	Chr5_fragment135_00012	Chr6_fragment118_00045	  4e-92
+232-  9:	Chr5_fragment135_00023	Chr6_fragment118_00039	      0
+232- 10:	Chr5_fragment135_00028	Chr6_fragment118_00035	 3e-140
+232- 11:	Chr5_fragment135_00034	Chr6_fragment118_00032	 8e-105
+232- 12:	Chr5_fragment135_00035	Chr6_fragment118_00024	 1e-161
+232- 13:	Chr5_fragment135_00060	Chr6_fragment118_00013	      0
+232- 14:	Chr5_fragment135_00081	Chr6_fragment118_00003	  3e-64
+232- 15:	Chr5_fragment136_00011	Chr6_fragment117_00049	 2e-122
+232- 16:	Chr5_fragment137_00006	Chr6_fragment117_00045	      0
+232- 17:	Chr5_fragment137_00017	Chr6_fragment117_00043	  2e-40
+232- 18:	Chr5_fragment137_00018	Chr6_fragment117_00037	  6e-60
+## Alignment 233: score=583.0 e_value=2.6e-24 N=15 Chr5&Chr6 minus
+233-  0:	Chr5_fragment88_00059	Chr6_fragment58_00013	 3e-174
+233-  1:	Chr5_fragment88_00064	Chr6_fragment57_00027	  5e-52
+233-  2:	Chr5_fragment88_00089	Chr6_fragment57_00010	  5e-71
+233-  3:	Chr5_fragment88_00090	Chr6_fragment57_00003	 4e-136
+233-  4:	Chr5_fragment88_00091	Chr6_fragment56_00037	      0
+233-  5:	Chr5_fragment88_00114	Chr6_fragment56_00023	  2e-63
+233-  6:	Chr5_fragment89_00002	Chr6_fragment56_00020	  1e-77
+233-  7:	Chr5_fragment89_00004	Chr6_fragment56_00018	 4e-163
+233-  8:	Chr5_fragment89_00010	Chr6_fragment56_00003	 1e-139
+233-  9:	Chr5_fragment89_00035	Chr6_fragment55_00045	      0
+233- 10:	Chr5_fragment89_00039	Chr6_fragment55_00035	      0
+233- 11:	Chr5_fragment89_00040	Chr6_fragment55_00034	 1e-138
+233- 12:	Chr5_fragment89_00060	Chr6_fragment55_00008	  8e-71
+233- 13:	Chr5_fragment89_00065	Chr6_fragment55_00003	 2e-176
+233- 14:	Chr5_fragment89_00075	Chr6_fragment54_00003	  1e-52
+## Alignment 234: score=493.0 e_value=2.2e-15 N=11 Chr5&Chr6 minus
+234-  0:	Chr5_fragment82_00014	Chr6_fragment84_00033	      0
+234-  1:	Chr5_fragment83_00001	Chr6_fragment84_00031	 3e-172
+234-  2:	Chr5_fragment83_00006	Chr6_fragment84_00028	 7e-166
+234-  3:	Chr5_fragment83_00016	Chr6_fragment84_00024	 6e-180
+234-  4:	Chr5_fragment83_00020	Chr6_fragment84_00017	  6e-82
+234-  5:	Chr5_fragment83_00028	Chr6_fragment84_00016	 4e-162
+234-  6:	Chr5_fragment83_00029	Chr6_fragment84_00015	      0
+234-  7:	Chr5_fragment83_00044	Chr6_fragment84_00009	  2e-90
+234-  8:	Chr5_fragment83_00049	Chr6_fragment84_00004	  1e-63
+234-  9:	Chr5_fragment83_00054	Chr6_fragment83_00020	 9e-170
+234- 10:	Chr5_fragment83_00055	Chr6_fragment83_00018	 1e-101
+## Alignment 235: score=401.0 e_value=1.1e-09 N=9 Chr5&Chr6 minus
+235-  0:	Chr5_fragment131_00029	Chr6_fragment119_00031	  4e-98
+235-  1:	Chr5_fragment131_00031	Chr6_fragment119_00030	      0
+235-  2:	Chr5_fragment132_00009	Chr6_fragment119_00021	  9e-66
+235-  3:	Chr5_fragment133_00006	Chr6_fragment119_00017	      0
+235-  4:	Chr5_fragment133_00008	Chr6_fragment119_00016	      0
+235-  5:	Chr5_fragment133_00023	Chr6_fragment119_00011	  9e-73
+235-  6:	Chr5_fragment133_00025	Chr6_fragment119_00007	  1e-47
+235-  7:	Chr5_fragment134_00001	Chr6_fragment118_00083	  2e-98
+235-  8:	Chr5_fragment134_00004	Chr6_fragment118_00079	 2e-124
+## Alignment 236: score=360.0 e_value=2.6e-09 N=8 Chr5&Chr6 minus
+236-  0:	Chr5_fragment116_00016	Chr6_fragment115_00003	  2e-70
+236-  1:	Chr5_fragment118_00002	Chr6_fragment114_00014	      0
+236-  2:	Chr5_fragment118_00007	Chr6_fragment114_00010	  2e-52
+236-  3:	Chr5_fragment118_00015	Chr6_fragment114_00009	 4e-146
+236-  4:	Chr5_fragment118_00016	Chr6_fragment114_00007	  1e-91
+236-  5:	Chr5_fragment118_00019	Chr6_fragment114_00006	  3e-72
+236-  6:	Chr5_fragment118_00022	Chr6_fragment114_00002	  3e-64
+236-  7:	Chr5_fragment119_00004	Chr6_fragment114_00001	      0
+## Alignment 237: score=327.0 e_value=5.9e-08 N=8 Chr5&Chr6 minus
+237-  0:	Chr5_fragment51_00032	Chr6_fragment84_00078	  2e-50
+237-  1:	Chr5_fragment51_00037	Chr6_fragment84_00076	      0
+237-  2:	Chr5_fragment51_00054	Chr6_fragment84_00064	  3e-29
+237-  3:	Chr5_fragment51_00079	Chr6_fragment84_00062	 6e-177
+237-  4:	Chr5_fragment53_00001	Chr6_fragment84_00060	      0
+237-  5:	Chr5_fragment53_00010	Chr6_fragment84_00056	 9e-125
+237-  6:	Chr5_fragment53_00021	Chr6_fragment84_00051	  5e-88
+237-  7:	Chr5_fragment53_00031	Chr6_fragment84_00043	  8e-61
+## Alignment 238: score=275.0 e_value=4.4e-06 N=6 Chr5&Chr6 minus
+238-  0:	Chr5_fragment106_00002	Chr6_fragment99_00013	  4e-26
+238-  1:	Chr5_fragment106_00003	Chr6_fragment99_00010	  2e-82
+238-  2:	Chr5_fragment106_00010	Chr6_fragment99_00006	 3e-125
+238-  3:	Chr5_fragment106_00014	Chr6_fragment99_00004	      0
+238-  4:	Chr5_fragment106_00017	Chr6_fragment98_00045	  9e-84
+238-  5:	Chr5_fragment106_00028	Chr6_fragment98_00035	      0
+## Alignment 239: score=468.0 e_value=1.1e-16 N=10 Chr6&Chr6 plus
+239-  0:	Chr6_fragment34_00077	Chr6_fragment38_00006	 2e-116
+239-  1:	Chr6_fragment34_00079	Chr6_fragment38_00013	  6e-77
+239-  2:	Chr6_fragment34_00080	Chr6_fragment38_00015	      0
+239-  3:	Chr6_fragment34_00087	Chr6_fragment38_00018	      0
+239-  4:	Chr6_fragment34_00088	Chr6_fragment38_00022	      0
+239-  5:	Chr6_fragment34_00089	Chr6_fragment38_00023	      0
+239-  6:	Chr6_fragment34_00096	Chr6_fragment38_00024	      0
+239-  7:	Chr6_fragment34_00101	Chr6_fragment38_00029	      0
+239-  8:	Chr6_fragment34_00105	Chr6_fragment38_00035	 1e-180
+239-  9:	Chr6_fragment34_00106	Chr6_fragment38_00036	      0
+## Alignment 240: score=760.0 e_value=1.1e-44 N=17 Chr6&Chr6 minus
+240-  0:	Chr6_fragment32_00075	Chr6_fragment36_00112	 7e-144
+240-  1:	Chr6_fragment32_00085	Chr6_fragment36_00107	      0
+240-  2:	Chr6_fragment32_00088	Chr6_fragment36_00105	      0
+240-  3:	Chr6_fragment32_00089	Chr6_fragment36_00104	  2e-82
+240-  4:	Chr6_fragment32_00091	Chr6_fragment36_00101	  2e-81
+240-  5:	Chr6_fragment32_00095	Chr6_fragment36_00095	      0
+240-  6:	Chr6_fragment32_00097	Chr6_fragment36_00094	 6e-154
+240-  7:	Chr6_fragment32_00099	Chr6_fragment36_00091	      0
+240-  8:	Chr6_fragment32_00100	Chr6_fragment36_00090	 6e-154
+240-  9:	Chr6_fragment32_00101	Chr6_fragment36_00089	  1e-52
+240- 10:	Chr6_fragment32_00119	Chr6_fragment36_00081	      0
+240- 11:	Chr6_fragment32_00120	Chr6_fragment36_00075	      0
+240- 12:	Chr6_fragment32_00142	Chr6_fragment36_00067	 7e-103
+240- 13:	Chr6_fragment32_00146	Chr6_fragment36_00059	 2e-121
+240- 14:	Chr6_fragment32_00147	Chr6_fragment36_00058	  7e-82
+240- 15:	Chr6_fragment32_00149	Chr6_fragment36_00057	      0
+240- 16:	Chr6_fragment32_00168	Chr6_fragment36_00043	      0
+## Alignment 241: score=707.0 e_value=5.5e-21 N=15 Chr6&Chr6 minus
+241-  0:	Chr6_fragment63_00001	Chr6_fragment65_00010	      0
+241-  1:	Chr6_fragment63_00006	Chr6_fragment65_00008	      0
+241-  2:	Chr6_fragment63_00007	Chr6_fragment65_00006	  8e-73
+241-  3:	Chr6_fragment63_00008	Chr6_fragment65_00004	      0
+241-  4:	Chr6_fragment63_00009	Chr6_fragment65_00001	      0
+241-  5:	Chr6_fragment63_00012	Chr6_fragment64_00048	  5e-15
+241-  6:	Chr6_fragment63_00016	Chr6_fragment64_00044	 5e-131
+241-  7:	Chr6_fragment63_00020	Chr6_fragment64_00043	      0
+241-  8:	Chr6_fragment63_00022	Chr6_fragment64_00036	      0
+241-  9:	Chr6_fragment63_00034	Chr6_fragment64_00028	      0
+241- 10:	Chr6_fragment63_00038	Chr6_fragment64_00025	      0
+241- 11:	Chr6_fragment63_00041	Chr6_fragment64_00023	  1e-81
+241- 12:	Chr6_fragment63_00043	Chr6_fragment64_00021	      0
+241- 13:	Chr6_fragment63_00046	Chr6_fragment64_00020	 1e-117
+241- 14:	Chr6_fragment63_00049	Chr6_fragment64_00018	      0
+## Alignment 242: score=409.0 e_value=1.3e-10 N=9 Chr6&Chr6 minus
+242-  0:	Chr6_fragment15_00066	Chr6_fragment18_00057	      0
+242-  1:	Chr6_fragment15_00072	Chr6_fragment18_00052	      0
+242-  2:	Chr6_fragment16_00001	Chr6_fragment18_00036	      0
+242-  3:	Chr6_fragment16_00003	Chr6_fragment18_00034	      0
+242-  4:	Chr6_fragment16_00009	Chr6_fragment18_00030	  2e-77
+242-  5:	Chr6_fragment16_00011	Chr6_fragment18_00029	  1e-96
+242-  6:	Chr6_fragment16_00012	Chr6_fragment18_00028	      0
+242-  7:	Chr6_fragment16_00022	Chr6_fragment18_00024	      0
+242-  8:	Chr6_fragment16_00024	Chr6_fragment18_00018	      0
+## Alignment 243: score=381.0 e_value=4.6e-09 N=8 Chr6&Chr6 minus
+243-  0:	Chr6_fragment60_00001	Chr6_fragment61_00024	      0
+243-  1:	Chr6_fragment60_00005	Chr6_fragment61_00015	      0
+243-  2:	Chr6_fragment60_00007	Chr6_fragment61_00012	 2e-137
+243-  3:	Chr6_fragment60_00009	Chr6_fragment61_00011	  2e-88
+243-  4:	Chr6_fragment60_00010	Chr6_fragment61_00009	 1e-126
+243-  5:	Chr6_fragment60_00011	Chr6_fragment61_00005	 2e-128
+243-  6:	Chr6_fragment60_00014	Chr6_fragment61_00003	      0
+243-  7:	Chr6_fragment60_00017	Chr6_fragment61_00001	 3e-116
+## Alignment 244: score=260.0 e_value=9.1e-06 N=6 Chr6&Chr6 minus
+244-  0:	Chr6_fragment14_00043	Chr6_fragment15_00002	  4e-82
+244-  1:	Chr6_fragment14_00049	Chr6_fragment14_00112	  1e-61
+244-  2:	Chr6_fragment14_00052	Chr6_fragment14_00110	  5e-58
+244-  3:	Chr6_fragment14_00069	Chr6_fragment14_00101	  5e-58
+244-  4:	Chr6_fragment14_00070	Chr6_fragment14_00100	      0
+244-  5:	Chr6_fragment14_00087	Chr6_fragment14_00091	  5e-76
+## Alignment 245: score=347.0 e_value=1.7e-06 N=7 Chr6&Chr7 plus
+245-  0:	Chr6_fragment1_00001	Chr7_fragment151_00003	  4e-86
+245-  1:	Chr6_fragment1_00002	Chr7_fragment151_00004	      0
+245-  2:	Chr6_fragment1_00004	Chr7_fragment151_00005	  1e-54
+245-  3:	Chr6_fragment1_00005	Chr7_fragment151_00006	      0
+245-  4:	Chr6_fragment1_00006	Chr7_fragment151_00007	  4e-88
+245-  5:	Chr6_fragment1_00007	Chr7_fragment151_00008	      0
+245-  6:	Chr6_fragment1_00008	Chr7_fragment151_00011	 3e-110
+## Alignment 246: score=450.0 e_value=1.6e-13 N=10 Chr7&Chr7 plus
+246-  0:	Chr7_fragment37_00002	Chr7_fragment151_00030	      0
+246-  1:	Chr7_fragment37_00004	Chr7_fragment151_00032	  9e-53
+246-  2:	Chr7_fragment37_00007	Chr7_fragment151_00034	 2e-127
+246-  3:	Chr7_fragment38_00004	Chr7_fragment151_00037	  2e-93
+246-  4:	Chr7_fragment38_00010	Chr7_fragment151_00044	      0
+246-  5:	Chr7_fragment38_00015	Chr7_fragment151_00050	 6e-140
+246-  6:	Chr7_fragment38_00027	Chr7_fragment151_00065	  9e-89
+246-  7:	Chr7_fragment39_00002	Chr7_fragment151_00069	      0
+246-  8:	Chr7_fragment40_00002	Chr7_fragment151_00071	      0
+246-  9:	Chr7_fragment40_00003	Chr7_fragment151_00072	      0
+## Alignment 247: score=429.0 e_value=2.7e-13 N=9 Chr7&Chr7 plus
+247-  0:	Chr7_fragment114_00012	Chr7_fragment117_00019	  2e-98
+247-  1:	Chr7_fragment114_00017	Chr7_fragment117_00025	  6e-93
+247-  2:	Chr7_fragment114_00025	Chr7_fragment117_00029	  1e-92
+247-  3:	Chr7_fragment114_00027	Chr7_fragment117_00030	      0
+247-  4:	Chr7_fragment114_00028	Chr7_fragment117_00032	  1e-82
+247-  5:	Chr7_fragment114_00029	Chr7_fragment117_00033	      0
+247-  6:	Chr7_fragment114_00031	Chr7_fragment117_00036	      0
+247-  7:	Chr7_fragment114_00032	Chr7_fragment117_00037	      0
+247-  8:	Chr7_fragment114_00037	Chr7_fragment117_00041	      0
+## Alignment 248: score=376.0 e_value=5.7e-09 N=8 Chr7&Chr7 plus
+248-  0:	Chr7_fragment86_00008	Chr7_fragment88_00003	      0
+248-  1:	Chr7_fragment86_00009	Chr7_fragment88_00007	      0
+248-  2:	Chr7_fragment86_00014	Chr7_fragment88_00009	  2e-89
+248-  3:	Chr7_fragment86_00017	Chr7_fragment88_00012	  2e-77
+248-  4:	Chr7_fragment86_00018	Chr7_fragment88_00014	 3e-143
+248-  5:	Chr7_fragment86_00024	Chr7_fragment88_00016	      0
+248-  6:	Chr7_fragment86_00028	Chr7_fragment88_00019	  2e-75
+248-  7:	Chr7_fragment86_00035	Chr7_fragment88_00025	      0
+## Alignment 249: score=318.0 e_value=1.7e-08 N=7 Chr7&Chr7 minus
+249-  0:	Chr7_fragment144_00007	Chr7_fragment145_00042	 1e-178
+249-  1:	Chr7_fragment144_00008	Chr7_fragment145_00034	 9e-164
+249-  2:	Chr7_fragment144_00011	Chr7_fragment145_00033	  8e-40
+249-  3:	Chr7_fragment144_00013	Chr7_fragment145_00032	      0
+249-  4:	Chr7_fragment144_00015	Chr7_fragment145_00031	  3e-90
+249-  5:	Chr7_fragment144_00022	Chr7_fragment145_00024	  6e-84
+249-  6:	Chr7_fragment145_00006	Chr7_fragment145_00008	  1e-60
