@@ -1,6 +1,0 @@
-#NEXUS
-BEGIN TREES;
-
-	UTREE 1 = ((Ananas_comosus: 1.136936, Musa_acuminata: 1.136936) [&95%HPD={1.07367, 1.22368}]: 0.050868, (((((((Angraecum_sesquipedale: 0.183069, Phalaenopsis_equestris: 0.183069) [&95%HPD={0.123034, 0.247076}]: 0.107039, Cymbidium_ensifolium: 0.290108) [&95%HPD={0.20628, 0.380548}]: 0.039252, Dendrobium_catenatum: 0.329360) [&95%HPD={0.237896, 0.429107}]: 0.109358, Gastrodia_elata: 0.438717) [&95%HPD={0.327905, 0.557666}]: 0.155283, Vanilla_planifolia: 0.594001) [&95%HPD={0.469133, 0.733853}]: 0.073060, Apostasia_Shenzhenica: 0.667060) [&95%HPD={0.531788, 0.808302}]: 0.393099, (Iris_pallida: 0.824274, (Aloe: 0.675766, (Allium_cepa: 0.615221, (Agave_tequilana: 0.534019, (((Asparagus_kiusianus: 0.072980, Asparagus_officinalis: 0.072980) [&95%HPD={0.0450163, 0.102644}]: 0.066525, Asparagus_setaceus: 0.139505) [&95%HPD={0.0907535, 0.190626}]: 0.334721, Dracaena_cambodiana: 0.474226) [&95%HPD={0.398755, 0.54168}]: 0.059793) [&95%HPD={0.457566, 0.599085}]: 0.081201) [&95%HPD={0.535637, 0.673692}]: 0.060545) [&95%HPD={0.594124, 0.732853}]: 0.148508) [&95%HPD={0.727713, 0.910492}]: 0.235885) [&95%HPD={0.954037, 1.17801}]: 0.127645) [&95%HPD={1.09698, 1.27897}];
-
-END;
