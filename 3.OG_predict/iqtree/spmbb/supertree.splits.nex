@@ -1,0 +1,63 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=17;
+TAXLABELS
+[1] 'Agave_tequilana'
+[2] 'Allium_cepa'
+[3] 'Aloe'
+[4] 'Ananas_comosus'
+[5] 'Angraecum_sesquipedale'
+[6] 'Apostasia_Shenzhenica'
+[7] 'Asparagus_kiusianus'
+[8] 'Asparagus_officinalis'
+[9] 'Asparagus_setaceus'
+[10] 'Cymbidium_ensifolium'
+[11] 'Dendrobium_catenatum'
+[12] 'Dracaena_cambodiana'
+[13] 'Gastrodia_elata'
+[14] 'Iris_pallida'
+[15] 'Phalaenopsis_equestris'
+[16] 'Vanilla_planifolia'
+[17] 'Musa_acuminata'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=17 nsplits=31;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 3,
+	100	 4,
+	100	 17,
+	100	 4 17,
+	100	 5,
+	100	 15,
+	100	 5 15,
+	100	 10,
+	100	 5 10 15,
+	100	 11,
+	100	 5 10 11 15,
+	100	 13,
+	100	 5 10 11 13 15,
+	100	 16,
+	100	 5 10 11 13 15 16,
+	100	 6,
+	100	 5 6 10 11 13 15 16,
+	100	 1 2 3 7 8 9 12 14,
+	100	 14,
+	100	 1 2 3 7 8 9 12,
+	100	 1 2 7 8 9 12,
+	100	 1 7 8 9 12,
+	100	 7,
+	100	 8,
+	100	 7 8,
+	100	 9,
+	100	 7 8 9,
+	100	 12,
+	100	 7 8 9 12,
+	100	 1,
+;
+END; [Splits]
+
